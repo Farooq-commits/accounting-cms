@@ -17,12 +17,17 @@ use App\Http\Controllers\MemberPay;
 use App\Http\Controllers\InsuranceCutomer2;
 use App\Http\Controllers\TaxCalculatorController;
 use App\Http\Controllers\PayRunController;
+use App\Http\Controllers\TaxFormController;
+
 
 
 
 
 
 // routes here
+
+Route::get('Tax/Form', [TaxFormController::class, 'create'])->name('taxForm.create');
+
 
 Route::get('Obamacare/first', [ObamacareController::class, 'obama1'])->name('obama1.create');
 Route::get('Obamacare/income', [ObamacareController::class, 'obamaIncome'])->name('obamaIncome.create');

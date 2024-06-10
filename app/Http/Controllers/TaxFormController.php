@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class TaxFormController extends Controller
+{
+    
+
+    public function create(){
+        return view('tax_forms.taxForm');
+    }
+
+
+}

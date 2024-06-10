@@ -460,6 +460,25 @@
         </li>
         @endcan
 
+        @can('tax form')
+        <li class="nav-item menu-items">
+          <a class="nav-link" data-toggle="collapse" href="#auth3266" aria-expanded="false" aria-controls="auth3266">
+            <span class="menu-icon">
+              <i class="mdi mdi-book"></i>
+            </span>
+            <span class="menu-title">Tax Forms</span>
+            <i class="menu-arrow"></i>
+          </a>
+          <div class="collapse" id="auth3266">
+            <ul class="nav flex-column sub-menu">
+              
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Tax/Form') }}"> Tax Form </a></li>
+      
+            </ul>
+          </div>
+        </li>
+        @endcan
+
         @can('calculator')
         <li class="nav-item menu-items">
           <a class="nav-link" data-toggle="collapse" href="#auth1234" aria-expanded="false" aria-controls="auth1234">
