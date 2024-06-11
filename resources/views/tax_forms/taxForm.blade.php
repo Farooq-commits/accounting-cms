@@ -69,408 +69,652 @@
             </div>
         </div>
 
-        <!-- address card -->
+
+        {{-- step2 card --}}
         <div class="card" id="Step2" style="display: none">
             <div class="card-body">
-                <h4 class="card-title">Sources of Income </h4>
-                <p class="card-description"> Income Details</p>
-                <input type="hidden" name="total_address" value="3">
+                <h4 class="card-title">Choose Your Sources of Income</h4>
+                {{-- <p class="card-description"> </p> --}}
 
-                <div class="table-responsive">
-                    <table class="table table-bordered">
-                        <tbody>
-                            <tr>
-                                <td>
-                                    <h6 class="card-title">Sources</h6>
-                                </td>
-
-                                <td>
-                                    <h6 class="card-title">Total Annual Amount</h6>
-                                </td>
-                                <td>
-                                    <h6 class="card-title">total WHT </h6>
-                                </td>
-                                <td>
-                                    <h6 class="card-title"> Other Amount </h6>
-                                </td>
-                                <td>
-                                    <h6 class="card-title">Other Tax </h6>
-                                </td>
-                                <td>
-                                    <h6 class="card-title"> </h6>
-                                </td>
-                            </tr>
-                            <!-- row the end -->
-
-
-
-
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Salary Only </h6>
-                                    <input type="hidden" name="type_of_address2" value="nameIncome">
-
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" type="text" name="income">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" type="text" name="taxHeld">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        {{-- <input class="typeahead" type="text" name="pa_country2"> --}}
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        {{-- <input class="typeahead" type="text" name="pa_zip_code2"> --}}
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Pension </h6>
-                                    <input type="hidden" name="type_of_address3" value="Business">
-
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" type="text" name="pa_street_address3">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" type="text" name="pa_city3">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Pension from all other sources "
-                                            type="text" name="pa_country3">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Any Tax Withheld " type="text"
-                                            name="pa_zip_code3">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <!-- <input class="typeahead" type="text" name="own"> -->
-                                        {{-- <select class="typeahead form-control" name="pa_rent_or_own3">
-                                            <option value="Yes">Yes</option>
-                                            <option value="No">No</option>
-                                        </select> --}}
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Commissions </h6>
-                                    <input type="hidden" name="type_of_address2" value="nameIncome">
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Total Annual Commissions" type="text"
-                                            name="income">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" type="text" name="taxHeld">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        {{-- <input class="typeahead" type="text" name="pa_country2"> --}}
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        {{-- <input class="typeahead" type="text" name="pa_zip_code2"> --}}
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Freelance Pakistan </h6>
-                                    <input type="hidden" name="nameIncome" value="nameIncome">
-
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Total Income " type="text" name="income">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Any Tax Withheld " type="text"
-                                            name="taxHeld">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Total Expense to Earn Income " type="text"
-                                            name="pa_country2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Type of Activity " type="text"
-                                            name="pa_zip_code2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Freelance Abroad </h6>
-                                    <input type="hidden" name="nameIncome" value="nameIncome">
-
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Total Income " type="text" name="income">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Any Tax Withheld " type="text"
-                                            name="taxHeld">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Total Expense to Earn Income " type="text"
-                                            name="pa_country2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Type of Activity " type="text"
-                                            name="pa_zip_code2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-                            <!-- row -->
-                            <tr>
-                                <td>
-                                    <br>
-                                    <h6>Rental Income </h6>
-                                    <input type="hidden" name="nameIncome" value="nameIncome">
-
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Rental Agricultural  " type="text" name="income">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Any Tax Withheld " type="text"
-                                            name="taxHeld">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Rental Income Non- Agricultural Total Expense to Earn Income " type="text"
-                                            name="pa_country2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-                                        <input class="typeahead" placeholder="Any Tax Withheld " type="text"
-                                            name="pa_zip_code2">
-                                    </div>
-                                </td>
-                                <td>
-                                    <div id="">
-
-                                    </div>
-                                </td>
-                            </tr>
-                            <!-- row end -->
-
-
-
-
-                        </tbody>
-                    </table>
-                </div>
-                {{-- table end --}}
-
-                <br><br>
-
-                <div class="row">
-                    <div class="col-md-4">
+                <!-- Salary Section -->
+                <div class="row" id="salary-section">
+                    <div class="col-md-6">
                         <div class="form-group">
-                            <label for="bank_profit_total">Total Profit</label>
-                            <input type="text" class="form-control" id="bank_profit_total" name="bank_profit_total">
-                        </div>
-                        <div class="form-group">
-                            <label for="bank_profit_tax_withheld">Total Tax Withheld</label>
-                            <input type="text" class="form-control" id="bank_profit_tax_withheld" name="bank_profit_tax_withheld">
-                        </div>
-                        <div class="form-group">
-                            <label for="bank_name">Name of Bank</label>
-                            <input type="text" class="form-control" id="bank_name" name="bank_name">
-                        </div>
-                        <div class="form-group">
-                            <label for="bank_branch_address">Branch Address</label>
-                            <input type="text" class="form-control" id="bank_branch_address" name="bank_branch_address">
+                            <label>Salary</label>
+                            <div>
+                                <input type="radio" id="salary_yes" name="salary" value="yes"
+                                    onclick="toggleSalaryFields(true)">
+                                <label for="salary_yes">Yes</label>
+                                <input type="radio" id="salary_no" name="salary" value="no"
+                                    onclick="toggleSalaryFields(false)">
+                                <label for="salary_no">No</label>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="form-group">
-                            <label for="bank_iban">IBAN</label>
-                            <input type="text" class="form-control" id="bank_iban" name="bank_iban">
-                        </div>
-                        <div class="form-group">
-                            <label for="bank_account_type">Account Type</label>
-                            <input type="text" class="form-control" id="bank_account_type" name="bank_account_type">
-                        </div>
-                        <div class="form-group">
-                            <label for="bank_other_profit">Are you receiving profit from any other bank?</label>
-                            <input type="text" class="form-control" id="bank_other_profit" name="bank_other_profit">
-                        </div>
-                        <div class="form-group">
-                            <label for="stock_dividend_total">Total Dividend Income</label>
-                            <input type="text" class="form-control" id="stock_dividend_total" name="stock_dividend_total">
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="form-group">
-                            <label for="stock_dividend_tax_withheld">Total Tax Withheld</label>
-                            <input type="text" class="form-control" id="stock_dividend_tax_withheld" name="stock_dividend_tax_withheld">
-                        </div>
-                        <div class="form-group">
-                            <label for="certificate_income_total">Total Income</label>
-                            <input type="text" class="form-control" id="certificate_income_total" name="certificate_income_total">
-                        </div>
-                        <div class="form-group">
-                            <label for="certificate_tax_withheld">Tax Withheld</label>
-                            <input type="text" class="form-control" id="certificate_tax_withheld" name="certificate_tax_withheld">
-                        </div>
-                        <div class="form-group">
-                            <label for="certificate_details">Details</label>
-                            <textarea class="form-control" id="certificate_details" name="certificate_details"></textarea>
+                    <div id="salary-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_annual_salary">Total Annual Salary</label>
+                                    <input type="text" class="form-control" name="total_annual_salary">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_salary_tax_withheld">Total Salary Tax Withheld</label>
+                                    <input type="text" class="form-control" name="total_salary_tax_withheld">
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
-                <br><br>
 
-                <div class="row">
-                    <div class="col-md-3">
+                <!-- Pension Section -->
+                <div class="row" id="pension-section">
+                    <div class="col-md-6">
                         <div class="form-group">
-                            <label for="asset_profit_loss">Profit/Loss from Sale of Assets</label>
-                            <input type="text" class="form-control" id="asset_profit_loss" name="asset_profit_loss">
+                            <label>Pension</label>
+                            <div>
+                                <input type="radio" id="pension_yes" name="pension" value="yes"
+                                    onclick="togglePensionFields(true)">
+                                <label for="pension_yes">Yes</label>
+                                <input type="radio" id="pension_no" name="pension" value="no"
+                                    onclick="togglePensionFields(false)">
+                                <label for="pension_no">No</label>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_type">Type of Asset Sold</label>
-                            <input type="text" class="form-control" id="asset_type" name="asset_type">
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_ownership_duration">How long did you own the asset before selling</label>
-                            <input type="text" class="form-control" id="asset_ownership_duration" name="asset_ownership_duration">
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_sale_amount">Amount of Sale</label>
-                            <input type="text" class="form-control" id="asset_sale_amount" name="asset_sale_amount">
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_sale_date">Date of Sale</label>
-                            <input type="date" class="form-control" id="asset_sale_date" name="asset_sale_date">
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_purchase_amount">Amount this asset was purchased for</label>
-                            <input type="text" class="form-control" id="asset_purchase_amount" name="asset_purchase_amount">
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_purchase_date">Date of Purchase</label>
-                            <input type="date" class="form-control" id="asset_purchase_date" name="asset_purchase_date">
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="form-group">
-                            <label for="asset_tax_paid">Any Tax Paid at the time of Sale</label>
-                            <input type="text" class="form-control" id="asset_tax_paid" name="asset_tax_paid">
+                    <div id="pension-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="annual_pension_one_source">Annual Pension - One Source</label>
+                                    <input type="text" class="form-control" name="annual_pension_one_source">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="pension_another_source">Pension from Another Source</label>
+                                    <input type="text" class="form-control" name="pension_another_source">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pension_tax_withheld">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="pension_tax_withheld">
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-md-3">
+
+                <!-- Commissions Section -->
+                <div class="row" id="commissions-section">
+                    <div class="col-md-6">
                         <div class="form-group">
-                            <label for="other_assets_sold">Did you sell any other Asset this tax year?</label>
-                            <select class="form-control" id="other_assets_sold" name="other_assets_sold">
-                                <option value="No">No</option>
-                                <option value="Yes">Yes</option>
-                            </select>
+                            <label>Commissions</label>
+                            <div>
+                                <input type="radio" id="commissions_yes" name="commissions" value="yes"
+                                    onclick="toggleCommissionsFields(true)">
+                                <label for="commissions_yes">Yes</label>
+                                <input type="radio" id="commissions_no" name="commissions" value="no"
+                                    onclick="toggleCommissionsFields(false)">
+                                <label for="commissions_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="commissions-type-field" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="type_of_commission">Type of Commission</label>
+                                    <input type="text" class="form-control" name="type_of_commission">
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
+
+                <!-- Life Commission Section -->
+                <div class="row" id="life-commission-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Life</label>
+                            <div>
+                                <input type="radio" id="life_commission_yes" name="life_commission" value="yes"
+                                    onclick="toggleLifeCommissionFields(true)">
+                                <label for="life_commission_yes">Yes</label>
+                                <input type="radio" id="life_commission_no" name="life_commission" value="no"
+                                    onclick="toggleLifeCommissionFields(false)">
+                                <label for="life_commission_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="life-commission-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_annual_commissions_life">Total Annual Commissions</label>
+                                    <input type="text" class="form-control" name="total_annual_commissions_life">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_life">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_life">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Non Life Commission Section -->
+                <div class="row" id="non-life-commission-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Non Life</label>
+                            <div>
+                                <input type="radio" id="non_life_commission_yes" name="non_life_commission" value="yes"
+                                    onclick="toggleNonLifeCommissionFields(true)">
+                                <label for="non_life_commission_yes">Yes</label>
+                                <input type="radio" id="non_life_commission_no" name="non_life_commission" value="no"
+                                    onclick="toggleNonLifeCommissionFields(false)">
+                                <label for="non_life_commission_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="non-life-commission-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_annual_commissions_non_life">Total Annual Commissions</label>
+                                    <input type="text" class="form-control" name="total_annual_commissions_non_life">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_non_life">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_non_life">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advertising Commission Section -->
+                <div class="row" id="advertising-commission-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Advertising</label>
+                            <div>
+                                <input type="radio" id="advertising_commission_yes" name="advertising_commission"
+                                    value="yes" onclick="toggleAdvertisingCommissionFields(true)">
+                                <label for="advertising_commission_yes">Yes</label>
+                                <input type="radio" id="advertising_commission_no" name="advertising_commission"
+                                    value="no" onclick="toggleAdvertisingCommissionFields(false)">
+                                <label for="advertising_commission_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="advertising-commission-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_annual_commissions_advertising">Total Annual Commissions</label>
+                                    <input type="text" class="form-control" name="total_annual_commissions_advertising">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_advertising">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_advertising">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Commission Section -->
+                <div class="row" id="other-commission-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Other</label>
+                            <div>
+                                <input type="radio" id="other_commission_yes" name="other_commission" value="yes"
+                                    onclick="toggleOtherCommissionFields(true)">
+                                <label for="other_commission_yes">Yes</label>
+                                <input type="radio" id="other_commission_no" name="other_commission" value="no"
+                                    onclick="toggleOtherCommissionFields(false)">
+                                <label for="other_commission_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="other-commission-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_annual_commissions_other">Total Annual Commissions</label>
+                                    <input type="text" class="form-control" name="total_annual_commissions_other">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_other">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_other">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Freelancer Section -->
+                <div class="row" id="freelancer-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Freelancer</label>
+                            <div>
+                                <input type="radio" id="freelancer_yes" name="freelancer" value="yes"
+                                    onclick="toggleFreelancerFields(true)">
+                                <label for="freelancer_yes">Yes</label>
+                                <input type="radio" id="freelancer_no" name="freelancer" value="no"
+                                    onclick="toggleFreelancerFields(false)">
+                                <label for="freelancer_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="freelancer-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_income_pakistan">Total Income - From Pakistan</label>
+                                    <input type="text" class="form-control" name="total_income_pakistan">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_foreign_income">Total Foreign Income</label>
+                                    <input type="text" class="form-control" name="total_foreign_income">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Rental Income Section -->
+                <div class="row" id="rental-income-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Rental Income</label>
+                            <div>
+                                <input type="radio" id="rental_income_yes" name="rental_income" value="yes"
+                                    onclick="toggleRentalIncomeFields(true)">
+                                <label for="rental_income_yes">Yes</label>
+                                <input type="radio" id="rental_income_no" name="rental_income" value="no"
+                                    onclick="toggleRentalIncomeFields(false)">
+                                <label for="rental_income_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="rental-income-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="agricultural_rental_income">Agricultural Rental Income</label>
+                                    <input type="text" class="form-control" name="agricultural_rental_income">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_agricultural_rental">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_agricultural_rental">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="other_rental_income">Other Rental Income</label>
+                                    <input type="text" class="form-control" name="other_rental_income">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_other_rental">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_other_rental">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profit from Bank Section -->
+                <div class="row" id="profit-bank-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Profit from Bank</label>
+                            <div>
+                                <input type="radio" id="profit_bank_yes" name="profit_bank" value="yes"
+                                    onclick="toggleProfitBankFields(true)">
+                                <label for="profit_bank_yes">Yes</label>
+                                <input type="radio" id="profit_bank_no" name="profit_bank" value="no"
+                                    onclick="toggleProfitBankFields(false)">
+                                <label for="profit_bank_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="profit-bank-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="bank_name">Bank Name</label>
+                                    <input type="text" class="form-control" name="bank_name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bank_address">Bank Address</label>
+                                    <input type="text" class="form-control" name="bank_address">
+                                </div>
+                                <div class="form-group">
+                                    <label for="iban">IBAN</label>
+                                    <input type="text" class="form-control" name="iban">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_amount_profit_bank">Total Amount of Profit</label>
+                                    <input type="text" class="form-control" name="total_amount_profit_bank">
+                                </div>
+                                <div class="form-group">
+                                    <label for="tax_withheld_bank">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_bank">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profit from Another Bank Section -->
+                <div class="row" id="profit-another-bank-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Profit from Another Bank</label>
+                            <div>
+                                <input type="radio" id="profit_another_bank_yes" name="profit_another_bank" value="yes"
+                                    onclick="toggleProfitAnotherBankFields(true)">
+                                <label for="profit_another_bank_yes">Yes</label>
+                                <input type="radio" id="profit_another_bank_no" name="profit_another_bank" value="no"
+                                    onclick="toggleProfitAnotherBankFields(false)">
+                                <label for="profit_another_bank_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="profit-another-bank-fields" style="display: none;">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="another_bank_name">Bank Name</label>
+                                <input type="text" class="form-control" name="another_bank_name">
+                            </div>
+                            <div class="form-group">
+                                <label for="another_bank_address">Bank Address</label>
+                                <input type="text" class="form-control" name="another_bank_address">
+                            </div>
+                            <div class="form-group">
+                                <label for="another_iban">IBAN</label>
+                                <input type="text" class="form-control" name="another_iban">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="total_amount_profit_another_bank">Total Amount of Profit</label>
+                                <input type="text" class="form-control" name="total_amount_profit_another_bank">
+                            </div>
+                            <div class="form-group">
+                                <label for="tax_withheld_another_bank">Amount of Tax Withheld</label>
+                                <input type="text" class="form-control" name="tax_withheld_another_bank">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Profit from Dividends Section -->
+                <div class="row" id="profit-dividends-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Profit from Dividends</label>
+                            <div>
+                                <input type="radio" id="profit_dividends_yes" name="profit_dividends" value="yes"
+                                    onclick="toggleProfitDividendsFields(true)">
+                                <label for="profit_dividends_yes">Yes</label>
+                                <input type="radio" id="profit_dividends_no" name="profit_dividends" value="no"
+                                    onclick="toggleProfitDividendsFields(false)">
+                                <label for="profit_dividends_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="profit-dividends-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="total_amount_dividend">Total Amount of Dividend</label>
+                                    <input type="text" class="form-control" name="total_amount_dividend">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_dividend">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_dividend">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profit/Loss from Asset Sale Section -->
+                <div class="row" id="asset-sale-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Profit/Loss from Asset Sale</label>
+                            <div>
+                                <input type="radio" id="asset_sale_yes" name="asset_sale" value="yes"
+                                    onclick="toggleAssetSaleFields(true)">
+                                <label for="asset_sale_yes">Yes</label>
+                                <input type="radio" id="asset_sale_no" name="asset_sale" value="no"
+                                    onclick="toggleAssetSaleFields(false)">
+                                <label for="asset_sale_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="asset-sale-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="type_of_asset_sold">Type of Asset Sold</label>
+                                    <input type="text" class="form-control" name="type_of_asset_sold">
+                                </div>
+                                <div class="form-group">
+                                    <label for="date_of_purchase">Date of Purchase</label>
+                                    <input type="date" class="form-control" name="date_of_purchase">
+                                </div>
+                                <div class="form-group">
+                                    <label for="date_of_sale">Date of Sale</label>
+                                    <input type="date" class="form-control" name="date_of_sale">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="amount_of_profit">Amount of Profit</label>
+                                    <input type="text" class="form-control" name="amount_of_profit">
+                                </div>
+                                <div class="form-group">
+                                    <label for="amount_of_loss">Amount of Loss</label>
+                                    <input type="text" class="form-control" name="amount_of_loss">
+                                </div>
+                                <div class="form-group">
+                                    <label for="tax_withheld_asset_sale">Any Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_asset_sale">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profit from Bonds/Funds/Certificates Section -->
+                <div class="row" id="profit-bonds-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Profit from Bonds/Funds/Certificates</label>
+                            <div>
+                                <input type="radio" id="profit_bonds_yes" name="profit_bonds" value="yes"
+                                    onclick="toggleProfitBondsFields(true)">
+                                <label for="profit_bonds_yes">Yes</label>
+                                <input type="radio" id="profit_bonds_no" name="profit_bonds" value="no"
+                                    onclick="toggleProfitBondsFields(false)">
+                                <label for="profit_bonds_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="profit-bonds-fields" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="name_of_bond">Name of Bond/Fund/Certificate</label>
+                                    <input type="text" class="form-control" name="name_of_bond">
+                                </div>
+                                <div class="form-group">
+                                    <label for="total_amount_profit_bonds">Total Amount of Profit</label>
+                                    <input type="text" class="form-control" name="total_amount_profit_bonds">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="tax_withheld_bonds">Amount of Tax Withheld</label>
+                                    <input type="text" class="form-control" name="tax_withheld_bonds">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <script>
+                    function toggleSalaryFields(show) {
+                    var salaryFields = document.getElementById('salary-fields');
+                    var salaryFieldsTax = document.getElementById('salary-fields-tax');
+                    if (show) {
+                        salaryFields.style.display = 'block';
+                        salaryFieldsTax.style.display = 'block';
+                    } else {
+                        salaryFields.style.display = 'none';
+                        salaryFieldsTax.style.display = 'none';
+                    }
+                }
+            
+                function togglePensionFields(show) {
+                    var pensionFields = document.getElementById('pension-fields');
+                    var pensionFieldsAnother = document.getElementById('pension-fields-another');
+                    if (show) {
+                        pensionFields.style.display = 'block';
+                        pensionFieldsAnother.style.display = 'block';
+                    } else {
+                        pensionFields.style.display = 'none';
+                        pensionFieldsAnother.style.display = 'none';
+                    }
+                }
+            
+                function toggleCommissionsFields(show) {
+                    var commissionsTypeField = document.getElementById('commissions-type-field');
+                    if (show) {
+                        commissionsTypeField.style.display = 'block';
+                    } else {
+                        commissionsTypeField.style.display = 'none';
+                    }
+                }
+            
+                function toggleLifeCommissionFields(show) {
+                    var lifeCommissionFields = document.getElementById('life-commission-fields');
+                    if (show) {
+                        lifeCommissionFields.style.display = 'block';
+                    } else {
+                        lifeCommissionFields.style.display = 'none';
+                    }
+                }
+            
+                function toggleNonLifeCommissionFields(show) {
+                    var nonLifeCommissionFields = document.getElementById('non-life-commission-fields');
+                    if (show) {
+                        nonLifeCommissionFields.style.display = 'block';
+                    } else {
+                        nonLifeCommissionFields.style.display = 'none';
+                    }
+                }
+            
+                function toggleAdvertisingCommissionFields(show) {
+                    var advertisingCommissionFields = document.getElementById('advertising-commission-fields');
+                    if (show) {
+                        advertisingCommissionFields.style.display = 'block';
+                    } else {
+                        advertisingCommissionFields.style.display = 'none';
+                    }
+                }
+                function toggleOtherCommissionFields(show) {
+                    var otherCommissionFields = document.getElementById('other-commission-fields');
+                    if (show) {
+                        otherCommissionFields.style.display = 'block';
+                    } else {
+                        otherCommissionFields.style.display = 'none';
+                    }
+                }
+
+                function toggleFreelancerFields(show) {
+                    var freelancerFields = document.getElementById('freelancer-fields');
+                    if (show) {
+                        freelancerFields.style.display = 'block';
+                    } else {
+                        freelancerFields.style.display = 'none';
+                    }
+                }
+
+                function toggleRentalIncomeFields(show) {
+                    var rentalIncomeFields = document.getElementById('rental-income-fields');
+                    if (show) {
+                        rentalIncomeFields.style.display = 'block';
+                    } else {
+                        rentalIncomeFields.style.display = 'none';
+                    }
+                }
+
+                function toggleProfitBankFields(show) {
+                    var fields = document.getElementById('profit-bank-fields');
+                    fields.style.display = show ? 'block' : 'none';
+                }
+
+                function toggleProfitAnotherBankFields(show) {
+                    var fields = document.getElementById('profit-another-bank-fields');
+                    fields.style.display = show ? 'block' : 'none';
+                }
+
+                function toggleProfitDividendsFields(show) {
+                    var fields = document.getElementById('profit-dividends-fields');
+                    fields.style.display = show ? 'block' : 'none';
+                }
+
+                function toggleAssetSaleFields(show) {
+                    var fields = document.getElementById('asset-sale-fields');
+                    fields.style.display = show ? 'block' : 'none';
+                }
+
+                function toggleProfitBondsFields(show) {
+                    var fields = document.getElementById('profit-bonds-fields');
+                    fields.style.display = show ? 'block' : 'none';
+                }
+
+
+                </script>
+
 
 
 
@@ -478,868 +722,53 @@
                 <br>
                 <div class="col-12 grid-margin">
                     <button type="button" id="btn2" class="btn btn-primary mr-2">Next </button>
-
                 </div>
 
             </div>
         </div>
-        <!-- address card end -->
+        {{-- step2 card end --}}
+
 
 
         {{-- step3 card --}}
-    <div class="card" id="Step3" style="display: none">
-      <div class="card-body">
-        <h4 class="card-title">If you want to take advantage on the taxes you already paid click them</h4>
-        {{-- <p class="card-description">   </p> --}}
+        <div class="card" id="Step3" style="display: none">
+            <div class="card-body">
+                <h4 class="card-title">Step 3</h4>
+                {{-- <p class="card-description"> </p> --}}
 
-        <div class="row" id="telephone-fields">
-            <p class="card-description"> Telephone Card</p>
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="telephone_bill_amount">Receipt Value</label>
-                    <input type="text" class="form-control" name="telephone_bill_amount[]">
+
+
+
+                <br>
+                <div class="col-12 grid-margin">
+                    <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
                 </div>
-                <div class="form-group">
-                    <label for="telephone_tax_deducted">Tax Deducted</label>
-                    <input type="text" class="form-control" name="telephone_tax_deducted[]">
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="telephone_consumer_number">Reference/Consumer Number</label>
-                    <input type="text" class="form-control" name="telephone_consumer_number[]">
-                </div>
-                <div class="form-group">
-                    <label for="telephone_utility_type">Utility Type: Telephone</label>
-                    <input type="text" class="form-control" name="telephone_utility_type[]" value="Telephone" >
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="telephone_utility_company">Utility Company: PTCL etc</label>
-                    <input type="text" class="form-control" name="telephone_utility_company[]">
-                </div>
-                {{-- <div class="form-group">
-                    <label for="another_telephone">Do you have another Telephone?</label>
-                    <select class="form-control" name="another_telephone[]">
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div> --}}
-            </div>
-            <div class="col-md-3">
-                <button type="button" class="btn btn-primary mt-4" onclick="addMoreTelephoneFields()">Add Another Telephone </button>
+
             </div>
         </div>
-        
-        <script>
-            function addMoreTelephoneFields() {
-                var original = document.getElementById('telephone-fields');
-                var clone = original.cloneNode(true);
-        
-                // Clear the input values in the cloned node
-                var inputs = clone.querySelectorAll('input');
-                inputs.forEach(input => input.value = '');
-        
-                var selects = clone.querySelectorAll('select');
-                selects.forEach(select => select.value = 'no');
-        
-                // Append the clone after the original
-                original.parentNode.appendChild(clone);
-            }
-        </script>
-        
-        <br>
+        {{-- step3 card end --}}
 
-        <div class="row" id="prepaid-telephone-fields">
-            <p class="card-description"> Telephone Card</p>
 
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="prepaid_receipt_value">Receipt Value</label>
-                    <input type="text" class="form-control" name="prepaid_receipt_value[]">
-                </div>
-                <div class="form-group">
-                    <label for="prepaid_tax_deducted">Tax Deducted</label>
-                    <input type="text" class="form-control" name="prepaid_tax_deducted[]">
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="prepaid_consumer_number">Reference/Consumer Number</label>
-                    <input type="text" class="form-control" name="prepaid_consumer_number[]">
-                </div>
-                <div class="form-group">
-                    <label for="prepaid_utility_type">Utility Type: Telephone</label>
-                    <input type="text" class="form-control" name="prepaid_utility_type[]" value="Telephone Card" >
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="form-group">
-                    <label for="prepaid_utility_company">Utility Company: PTCL etc</label>
-                    <input type="text" class="form-control" name="prepaid_utility_company[]">
-                </div>
-                {{-- <div class="form-group">
-                    <label for="another_prepaid_card">Do you have another Telephone Card?</label>
-                    <select class="form-control" name="another_prepaid_card[]">
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div> --}}
-            </div>
-            <div class="col-md-3">
-                <button type="button" class="btn btn-primary mt-4" onclick="addMorePrepaidTelephoneFields()">Add Another Telephone Card</button>
-            </div>
-        </div>
-        
-        <script>
-            function addMorePrepaidTelephoneFields() {
-                var original = document.getElementById('prepaid-telephone-fields');
-                var clone = original.cloneNode(true);
-        
-                // Clear the input values in the cloned node
-                var inputs = clone.querySelectorAll('input');
-                inputs.forEach(input => input.value = '');
-        
-                var selects = clone.querySelectorAll('select');
-                selects.forEach(select => select.value = 'no');
-        
-                // Append the clone after the original
-                original.parentNode.appendChild(clone);
-            }
-        </script>
-<br> 
 
-<div class="row" id="prepaid-internet-fields">
-    <p class="card-description"> Commercial/Residential</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="internet_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="internet_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="internet_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="internet_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="internet_consumer_number">Reference/Consumer Number</label>
-            <input type="text" class="form-control" name="internet_consumer_number[]">
-        </div>
-        <div class="form-group">
-            <label for="internet_service_provider">Service Provider</label>
-            <input type="text" class="form-control" name="internet_service_provider[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="internet_usage_type">Commercial/Residential</label>
-            <select class="form-control" name="internet_usage_type[]">
-                <option value="commercial">Commercial</option>
-                <option value="residential">Residential</option>
-            </select>
-        </div>
-        {{-- <div class="form-group">
-            <label for="another_internet_card">Do you have another Prepaid Internet Connection?</label>
-            <select class="form-control" name="another_internet_card[]">
-                <option value="yes">Yes</option>
-                <option value="no">No</option>
-            </select>
-        </div> --}}
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMorePrepaidInternetFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMorePrepaidInternetFields() {
-        var original = document.getElementById('prepaid-internet-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'no');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-
-<br>
-
-<div class="row" id="cell-phone-fields">
-    <p class="card-description">Cell Phone (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="cell_annual_bill">Annual Bill</label>
-            <input type="text" class="form-control" name="cell_annual_bill[]">
-        </div>
-        <div class="form-group">
-            <label for="cell_annual_tax_paid">Annual Tax Paid</label>
-            <input type="text" class="form-control" name="cell_annual_tax_paid[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="cell_number">Number</label>
-            <input type="text" class="form-control" name="cell_number[]">
-        </div>
-        <div class="form-group">
-            <label for="cell_service_provider">Service Provider</label>
-            <input type="text" class="form-control" name="cell_service_provider[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <!-- Empty column for alignment purposes -->
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreCellPhoneFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreCellPhoneFields() {
-        var original = document.getElementById('cell-phone-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="internet-fields">
-    <p class="card-description">Internet (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="internet_annual_bill">Annual Bill</label>
-            <input type="text" class="form-control" name="internet_annual_bill[]">
-        </div>
-        <div class="form-group">
-            <label for="internet_annual_tax_paid">Annual Tax Paid</label>
-            <input type="text" class="form-control" name="internet_annual_tax_paid[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="internet_number">Number</label>
-            <input type="text" class="form-control" name="internet_number[]">
-        </div>
-        <div class="form-group">
-            <label for="internet_service_provider">Service Provider</label>
-            <input type="text" class="form-control" name="internet_service_provider[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <!-- Empty column for alignment purposes -->
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreInternetFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreInternetFields() {
-        var original = document.getElementById('internet-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="vehicle-tax-fields">
-    <p class="card-description">Private Vehicle Tax</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="vehicle_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="vehicle_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_registration_number">Registration Number</label>
-            <input type="text" class="form-control" name="vehicle_registration_number[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_make_year">Make Year</label>
-            <input type="text" class="form-control" name="vehicle_make_year[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_model">Model</label>
-            <input type="text" class="form-control" name="vehicle_model[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_engine_capacity">Engine Capacity</label>
-            <input type="text" class="form-control" name="vehicle_engine_capacity[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreVehicleTaxFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreVehicleTaxFields() {
-        var original = document.getElementById('vehicle-tax-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="commercial-vehicle-tax-fields">
-    <p class="card-description">Commercial Vehicle Tax (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_vehicle_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="commercial_vehicle_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="commercial_vehicle_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="commercial_vehicle_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_vehicle_registration_number">Registration Number</label>
-            <input type="text" class="form-control" name="commercial_vehicle_registration_number[]">
-        </div>
-        <div class="form-group">
-            <label for="commercial_vehicle_make_year">Make Year</label>
-            <input type="text" class="form-control" name="commercial_vehicle_make_year[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_vehicle_model">Model</label>
-            <input type="text" class="form-control" name="commercial_vehicle_model[]">
-        </div>
-        <div class="form-group">
-            <label for="commercial_vehicle_engine_capacity">Engine Capacity</label>
-            <input type="text" class="form-control" name="commercial_vehicle_engine_capacity[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreCommercialVehicleTaxFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreCommercialVehicleTaxFields() {
-        var original = document.getElementById('commercial-vehicle-tax-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="motor-vehicle-registration-fields">
-    <p class="card-description">Motor Vehicle Registration Fee (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="vehicle_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="vehicle_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_registration_number">Registration Number</label>
-            <input type="text" class="form-control" name="vehicle_registration_number[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_make_year">Make Year</label>
-            <input type="text" class="form-control" name="vehicle_make_year[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_model">Model</label>
-            <input type="text" class="form-control" name="vehicle_model[]">
-        </div>
-        <div class="form-group">
-            <label for="vehicle_engine_capacity">Engine Capacity</label>
-            <input type="text" class="form-control" name="vehicle_engine_capacity[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="vehicle_type">Commercial/Private</label>
-            <select class="form-control" name="vehicle_type[]">
-                <option value="commercial">Commercial</option>
-                <option value="private">Private</option>
-            </select>
-        </div>
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreMotorVehicleRegistrationFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreMotorVehicleRegistrationFields() {
-        var original = document.getElementById('motor-vehicle-registration-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'private');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="motor-vehicle-transfer-fields">
-    <p class="card-description">Motor Vehicle Transfer Fee (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="transfer_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="transfer_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="transfer_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="transfer_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="transfer_registration_number">Registration Number</label>
-            <input type="text" class="form-control" name="transfer_registration_number[]">
-        </div>
-        <div class="form-group">
-            <label for="transfer_make_year">Make Year</label>
-            <input type="text" class="form-control" name="transfer_make_year[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="transfer_model">Model</label>
-            <input type="text" class="form-control" name="transfer_model[]">
-        </div>
-        <div class="form-group">
-            <label for="transfer_engine_capacity">Engine Capacity</label>
-            <input type="text" class="form-control" name="transfer_engine_capacity[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="transfer_vehicle_type">Commercial/Private</label>
-            <select class="form-control" name="transfer_vehicle_type[]">
-                <option value="commercial">Commercial</option>
-                <option value="private">Private</option>
-            </select>
-        </div>
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreMotorVehicleTransferFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreMotorVehicleTransferFields() {
-        var original = document.getElementById('motor-vehicle-transfer-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'private');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="electricity-bill-commercial-fields">
-    <p class="card-description">Electricity Bill Commercial (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="commercial_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="commercial_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="commercial_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_consumer_number">Reference/Consumer Number</label>
-            <input type="text" class="form-control" name="commercial_consumer_number[]">
-        </div>
-        <div class="form-group">
-            <label for="commercial_utility_type">Utility Type</label>
-            <select class="form-control" name="commercial_utility_type[]">
-                <option value="electricity">Electricity</option>
-                <option value="gas">Gas</option>
-                <!-- Add more options if needed -->
-            </select>
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="commercial_utility_company">Utility Company</label>
-            <input type="text" class="form-control" name="commercial_utility_company[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreElectricityBillCommercialFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreElectricityBillCommercialFields() {
-        var original = document.getElementById('electricity-bill-commercial-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'electricity');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="electricity-bill-residential-fields">
-    <p class="card-description">Electricity Bill Residential (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="residential_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="residential_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="residential_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="residential_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="residential_consumer_number">Reference/Consumer Number</label>
-            <input type="text" class="form-control" name="residential_consumer_number[]">
-        </div>
-        <div class="form-group">
-            <label for="residential_utility_type">Utility Type</label>
-            <select class="form-control" name="residential_utility_type[]">
-                <option value="electricity">Electricity</option>
-                <option value="gas">Gas</option>
-                <!-- Add more options if needed -->
-            </select>
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="residential_utility_company">Utility Company</label>
-            <input type="text" class="form-control" name="residential_utility_company[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreElectricityBillResidentialFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreElectricityBillResidentialFields() {
-        var original = document.getElementById('electricity-bill-residential-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'electricity');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="immovable-property-fields">
-    <p class="card-description">Rent on Immovable Property (must be in your name)</p>
-
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="property_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="property_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="property_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="property_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="property_address">Address</label>
-            <input type="text" class="form-control" name="property_address[]">
-        </div>
-        <div class="form-group">
-            <label for="property_type">Residential/Commercial</label>
-            <select class="form-control" name="property_type[]">
-                <option value="residential">Residential</option>
-                <option value="commercial">Commercial</option>
-            </select>
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="property_area">Area</label>
-            <input type="text" class="form-control" name="property_area[]">
-        </div>
-        <div class="form-group">
-            <label for="property_city">City</label>
-            <input type="text" class="form-control" name="property_city[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreImmovablePropertyFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreImmovablePropertyFields() {
-        var original = document.getElementById('immovable-property-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'residential');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-<div class="row" id="immovable-transfer-fields">
-    <p class="card-description">Purchase/Transfer of Immovable (must be in your name)</p>
-
-    <div class="col-md-4">
-        <div class="form-group">
-            <label for="transfer_receipt_value">Receipt Value</label>
-            <input type="text" class="form-control" name="transfer_receipt_value[]">
-        </div>
-        <div class="form-group">
-            <label for="transfer_tax_deducted">Tax Deducted</label>
-            <input type="text" class="form-control" name="transfer_tax_deducted[]">
-        </div>
-    </div>
-    <div class="col-md-4">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreImmovableTransferFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreImmovableTransferFields() {
-        var original = document.getElementById('immovable-transfer-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
-<br>
-
-
-
-      </div>
-
-      <div class="col-12 grid-margin">
-        <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
-
-    </div>
-    </div>
-    {{-- step3 card end --}}
-
-    {{-- step4 card --}}
+        {{-- step4 card --}}
         <div class="card" id="Step4" style="display: none">
             <div class="card-body">
-              <h4 class="card-title">Loans/Advances</h4>
-              {{-- <p class="card-description">   </p> --}}
-      
-              <div class="row" id="loan-fields">
-                <div class="col-md-3">
-                    <div class="form-group">
-                        <label for="loan_amount">Amount</label>
-                        <input type="text" class="form-control" name="loan_amount[]">
-                    </div>
-                    <div class="form-group">
-                        <label for="loan_cnic">CNIC</label>
-                        <input type="text" class="form-control" name="loan_cnic[]">
-                    </div>
+                <h4 class="card-title">Loans/Advances</h4>
+                {{-- <p class="card-description"> </p> --}}
+
+
+                <br>
+                <div class="col-12 grid-margin">
+                    <button type="button" id="btn4" class="btn btn-primary mr-2">Next </button>
                 </div>
-                <div class="col-md-3">
-                    <div class="form-group">
-                        <label for="loan_date">Date</label>
-                        <input type="date" class="form-control" name="loan_date[]">
-                    </div>
-                    <div class="form-group">
-                        <label for="another_loan_date">Another Loan Date</label>
-                        <input type="date" class="form-control" name="another_loan_date[]">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="form-group">
-                        <label for="another_loan">Did you borrow another Loan/advance?</label>
-                        <select class="form-control" name="another_loan[]">
-                            <option value="yes">Yes</option>
-                            <option value="no">No</option>
-                        </select>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <button type="button" class="btn btn-primary mt-4" onclick="addMoreLoanFields()">Add More</button>
-                </div>
+
             </div>
-            
-            <script>
-                function addMoreLoanFields() {
-                    var original = document.getElementById('loan-fields');
-                    var clone = original.cloneNode(true);
-            
-                    // Clear the input values in the cloned node
-                    var inputs = clone.querySelectorAll('input');
-                    inputs.forEach(input => input.value = '');
-            
-                    var selects = clone.querySelectorAll('select');
-                    selects.forEach(select => select.value = 'no');
-            
-                    // Append the clone after the original
-                    original.parentNode.appendChild(clone);
-                }
-            </script>
-
-<div class="row" id="loan-given-fields">
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="loan_given_amount">Amount</label>
-            <input type="text" class="form-control" name="loan_given_amount[]">
         </div>
-        <div class="form-group">
-            <label for="loan_given_name">Name</label>
-            <input type="text" class="form-control" name="loan_given_name[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="loan_given_cnic">CNIC</label>
-            <input type="text" class="form-control" name="loan_given_cnic[]">
-        </div>
-        <div class="form-group">
-            <label for="loan_given_date">Date</label>
-            <input type="date" class="form-control" name="loan_given_date[]">
-        </div>
-    </div>
-    <div class="col-md-3">
-        <div class="form-group">
-            <label for="another_loan_given">Did you give another Loan/advance?</label>
-            <select class="form-control" name="another_loan_given[]">
-                <option value="yes">Yes</option>
-                <option value="no">No</option>
-            </select>
-        </div>
-    </div>
-    <div class="col-md-3">
-        <button type="button" class="btn btn-primary mt-4" onclick="addMoreLoanGivenFields()">Add More</button>
-    </div>
-</div>
-
-<script>
-    function addMoreLoanGivenFields() {
-        var original = document.getElementById('loan-given-fields');
-        var clone = original.cloneNode(true);
-
-        // Clear the input values in the cloned node
-        var inputs = clone.querySelectorAll('input');
-        inputs.forEach(input => input.value = '');
-
-        var selects = clone.querySelectorAll('select');
-        selects.forEach(select => select.value = 'no');
-
-        // Append the clone after the original
-        original.parentNode.appendChild(clone);
-    }
-</script>
+        {{-- step4 card end --}}
 
 
 
-      
-           
-      
-            </div>
 
-
-            
-
-            <br>
-            <div class="col-12 grid-margin">
-                <button type="button" id="btn4" class="btn btn-primary mr-2">Next </button>
-    
-            </div>
-
-          </div>
-      {{-- step4 card end --}}
 
 
 
@@ -1365,6 +794,6 @@
 
         });
     </script>
-    
+
 
     @endsection
