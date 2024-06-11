@@ -3,7 +3,7 @@
 
 
 <div class="content-wrapper">
-    <form action="{{ url('Quotes/4')}}" method="Get" enctype="multipart/form-data">
+    <form action="{{ url('Tax/Form')}}" method="Get" enctype="multipart/form-data">
         @csrf
 
         <div class="card my-2" id="cloneILPContainer">
@@ -888,7 +888,7 @@
     
                     <br>
                     <div class="col-12 grid-margin">
-                        <button type="button" id="btn5" class="btn btn-primary mr-2">Next </button>
+                        <button type="submit" id="btn5" class="btn btn-primary mr-2">Submit </button>
                     </div>
     
                 </div>
