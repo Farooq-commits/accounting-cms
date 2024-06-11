@@ -11,6 +11,10 @@ class TaxFormController extends Controller
     public function create(){
         return view('tax_forms.taxForm');
     }
+    
+    public function Employee(){
+        return view('tax_forms.employee');
+    }
 
 
 }
