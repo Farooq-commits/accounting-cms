@@ -17,16 +17,7 @@
                 <div class="row">
 
                     <div class="col-md-6">
-                        {{-- <div class="form-group">
-                            <label for="category">Choose Your Category</label>
-                            <select class="form-control" id="category" name="category">
-                                <option value="salaried_person">Salaried Person</option>
-                                <option value="sole_proprietorship">Sole Proprietorship</option>
-                                <option value="freelancer">Freelancer</option>
-                                <option value="commission_agent">Commission Agent</option>
-                                <option value="first_time_filer">First Time Filer</option>
-                            </select>
-                        </div> --}}
+                      
 
                         <div class="form-group">
                             <label for="name">Name</label>
