@@ -17,7 +17,7 @@
                 <div class="row">
 
                     <div class="col-md-6">
-                        <div class="form-group">
+                        {{-- <div class="form-group">
                             <label for="category">Choose Your Category</label>
                             <select class="form-control" id="category" name="category">
                                 <option value="salaried_person">Salaried Person</option>
@@ -26,7 +26,8 @@
                                 <option value="commission_agent">Commission Agent</option>
                                 <option value="first_time_filer">First Time Filer</option>
                             </select>
-                        </div>
+                        </div> --}}
+
                         <div class="form-group">
                             <label for="name">Name</label>
                             <input type="text" class="form-control" id="name" name="name">
@@ -35,7 +36,14 @@
                             <label for="cell_number">Cell Number</label>
                             <input type="text" class="form-control" id="cell_number" name="cell_number">
                         </div>
+
+                        <div class="form-group">
+                            <label for="fbr_password">FBR/ IRIS Password</label>
+                            <input type="password" class="form-control" id="fbr_password" name="fbr_password">
+                        </div>
+
                     </div>
+
                     <div class="col-md-6">
                         <div class="form-group">
                             <label for="email">Email</label>
@@ -45,10 +53,8 @@
                             <label for="cnic">CNIC</label>
                             <input type="text" class="form-control" id="cnic" name="cnic">
                         </div>
-                        <div class="form-group">
-                            <label for="fbr_password">FBR/ IRIS Password</label>
-                            <input type="password" class="form-control" id="fbr_password" name="fbr_password">
-                        </div>
+                       
+
                     </div>
 
                 </div>
