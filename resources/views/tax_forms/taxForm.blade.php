@@ -733,9 +733,89 @@
         {{-- step3 card --}}
         <div class="card" id="Step3" style="display: none">
             <div class="card-body">
-                <h4 class="card-title">Step 3</h4>
+                <h4 class="card-title">Assets Bought</h4>
                 {{-- <p class="card-description"> </p> --}}
 
+                <br>
+                <!-- Assets Bought this Tax Year Section -->
+                <div class="row" id="assets-bought-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Assets Bought this Tax Year</label>
+                            <div>
+                                <input type="radio" id="assets_bought_yes" name="assets_bought" value="yes" onclick="toggleAssetsBoughtFields(true)">
+                                <label for="assets_bought_yes">Yes</label>
+                                <input type="radio" id="assets_bought_no" name="assets_bought" value="no" onclick="toggleAssetsBoughtFields(false)">
+                                <label for="assets_bought_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="assets-bought-fields" style="display: none;">
+                        <div id="assets-beginning-section" style="display: none;">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="beginning_value">Value of assets beginning of this Tax Year</label>
+                                    <input type="number" class="form-control" name="beginning_value">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="asset-fields-container">
+                            <div class="row asset-fields">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="asset_type">Describe Type of Asset</label>
+                                        <input type="text" class="form-control" name="asset_type[]">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="purchase_date">Date of purchase</label>
+                                        <input type="date" class="form-control" name="purchase_date[]">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="asset_value">Asset Value Amount</label>
+                                        <input type="number" class="form-control" name="asset_value[]">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <button type="button" class="btn btn-primary mt-4" onclick="addMoreAssetFields()">Add More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                    function toggleAssetsBoughtFields(show) {
+                        var fields = document.getElementById('assets-bought-fields');
+                        var beginningSection = document.getElementById('assets-beginning-section');
+                        fields.style.display = show ? 'block' : 'none';
+                        beginningSection.style.display = show ? 'block' : 'none';
+
+                        if (!show) {
+                            clearAssetFields();
+                        }
+                    }
+
+                    function addMoreAssetFields() {
+                        var container = document.getElementById('asset-fields-container');
+                        var original = document.querySelector('.asset-fields').cloneNode(true);
+
+                        // Clear the input values in the cloned node
+                        var inputs = original.querySelectorAll('input');
+                        inputs.forEach(input => input.value = '');
+
+                        container.appendChild(original);
+                    }
+
+                    function clearAssetFields() {
+                        var container = document.getElementById('asset-fields-container');
+                        container.innerHTML = '';
+                        addMoreAssetFields(); // Add one initial set of fields
+                    }
+                </script>
 
 
 
@@ -753,8 +833,24 @@
         {{-- step4 card --}}
         <div class="card" id="Step4" style="display: none">
             <div class="card-body">
-                <h4 class="card-title">Loans/Advances</h4>
+                <h4 class="card-title">Bank Accounts Balance</h4>
                 {{-- <p class="card-description"> </p> --}}
+
+                <!-- Bank Accounts Balance Section -->
+                <div class="row" id="bank-accounts-balance-section">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="beginning_balance">Balance of all bank accounts beginning of this Tax Year (July 1)</label>
+                            <input type="number" class="form-control" name="beginning_balance" id="beginning_balance">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="end_balance">Balance of all bank accounts end of this Tax Year (June 30th)</label>
+                            <input type="number" class="form-control" name="end_balance" id="end_balance">
+                        </div>
+                    </div>
+                </div>
 
 
                 <br>
@@ -765,6 +861,33 @@
             </div>
         </div>
         {{-- step4 card end --}}
+
+        {{-- step5 card --}}
+            <div class="card" id="Step5" style="display: none">
+                <div class="card-body">
+                    <h4 class="card-title">Abroad Funds</h4>
+                    {{-- <p class="card-description"> </p> --}}
+    
+                    <!-- Funds from Friends or Family Abroad Section -->
+                    <div class="row" id="funds-from-abroad-section">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="funds_received_abroad">Did you receive any funds from friends or family abroad?</label>
+                                <input type="number" class="form-control" name="funds_received_abroad" id="funds_received_abroad">
+                            </div>
+                        </div>
+                    </div>
+
+    
+    
+                    <br>
+                    <div class="col-12 grid-margin">
+                        <button type="button" id="btn5" class="btn btn-primary mr-2">Next </button>
+                    </div>
+    
+                </div>
+            </div>
+        {{-- step5 card end --}}
 
 
 
@@ -790,6 +913,11 @@
             $("#btn3").click(function() {
                 $("#Step3").hide();
                 $("#Step4").show();
+            });
+
+            $("#btn4").click(function() {
+                $("#Step4").hide();
+                $("#Step5").show();
             });
 
         });
