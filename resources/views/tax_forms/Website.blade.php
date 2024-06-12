@@ -217,7 +217,7 @@
 
                 <br>
                 <div class="col-12 grid-margin">
-                    <button type="button" id="btn3" class="btn btn-primary mr-2">Submit </button>
+                    <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
                 </div>
 
             </div>
@@ -350,7 +350,7 @@
 
                 <br>
                 <div class="col-12 grid-margin">
-                    <button type="submit" id="btn5" class="btn btn-primary mr-2">Next </button>
+                    <button type="submit" id="btn5" class="btn btn-primary mr-2">Submit </button>
                 </div>
 
             </div>
