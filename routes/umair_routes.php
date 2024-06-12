@@ -28,6 +28,7 @@ use App\Http\Controllers\TaxFormController;
 
 Route::get('Tax/Form', [TaxFormController::class, 'create'])->name('taxForm.create');
 Route::get('Employee/Benefits', [TaxFormController::class, 'Employee'])->name('Employee-Benefits.create');
+Route::get('Accounting/Form', [TaxFormController::class, 'Accounting'])->name('Accounting-Form.create');
 
 
 

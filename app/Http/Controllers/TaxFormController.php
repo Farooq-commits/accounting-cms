@@ -15,6 +15,11 @@ class TaxFormController extends Controller
     public function Employee(){
         return view('tax_forms.employee');
     }
+    
+    public function Accounting(){
+        return view('tax_forms.Accounting');
+    }
+
 
 
 }
