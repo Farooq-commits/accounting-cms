@@ -2,6 +2,7 @@
 @section('content')
 
 
+
 <div class="content-wrapper">
     <form action="{{ url('Tax/Form')}}" method="Get" enctype="multipart/form-data">
         @csrf
@@ -77,13 +78,13 @@
                 <div class="row" id="salary-section">
                     <div class="col-md-6">
                         <div class="form-group">
-                            <label>Salary</label>
-                            <div>
-                                <button type="button" id="salary_button" class="btn btn-primary"
-                                        onclick="toggleSalaryFields()">Add Income</button>
+                            <div class="d-flex align-items-center">
+                                <input type="radio" id="salary_yes" name="salary_yes" value="yes" onclick="toggleSalaryFields()">
+                                <label class="ml-2">Salary</label>
                             </div>
                         </div>
                     </div>
+                
                     <div id="salary-fields" style="display: none;">
                         <div class="row">
                             <div class="col-md-6">
@@ -106,13 +107,13 @@
                 <div class="row" id="pension-section">
                     <div class="col-md-6">
                         <div class="form-group">
-                            <label>Pension</label>
-                            <div>
-                                <button type="button" id="pension_button" class="btn btn-primary"
-                                        onclick="togglePensionFields()">Add Income</button>
+                            <div class="d-flex align-items-center">
+                                <input type="radio" id="pension_yes" name="pension" value="yes" onclick="togglePensionFields()">
+                                <label class="ml-2">Pension</label>
                             </div>
                         </div>
                     </div>
+
                     <div id="pension-fields" style="display: none;">
                         <div class="row">
                             <div class="col-md-6">
@@ -139,11 +140,12 @@
                 <div class="row" id="commissions-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="commissions_button" name="commissions_button" value="yes" onclick="toggleCommissionsFields()">
                             <label>Commissions</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="commissions_button" class="btn btn-primary"
                                         onclick="toggleCommissionsFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="commissions-type-field" style="display: none;">
@@ -162,11 +164,13 @@
                 <div class="row" id="life-commission-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="life_commission_button" name="life_commission_button" value="yes" onclick="toggleLifeCommissionFields()">
                             <label>Life</label>
-                            <div>
+
+                            {{-- <div>
                                 <button type="button" id="life_commission_button" class="btn btn-primary"
                                         onclick="toggleLifeCommissionFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="life-commission-fields" style="display: none;">
@@ -192,11 +196,12 @@
                 <div class="row" id="non-life-commission-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="non_life_commission_button" name="non_life_commission_button" value="yes" onclick="toggleNonLifeCommissionFields()">
                             <label>Non Life</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="non_life_commission_button" class="btn btn-primary"
                                         onclick="toggleNonLifeCommissionFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="non-life-commission-fields" style="display: none;">
@@ -221,11 +226,12 @@
                 <div class="row" id="advertising-commission-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="advertising_commission_button" name="advertising_commission_button" value="yes" onclick="toggleAdvertisingCommissionFields()">
                             <label>Advertising</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="advertising_commission_button" class="btn btn-primary"
                                         onclick="toggleAdvertisingCommissionFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="advertising-commission-fields" style="display: none;">
@@ -250,11 +256,12 @@
                 <div class="row" id="other-commission-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="other_commission_button" name="other_commission_button" value="yes" onclick="toggleOtherCommissionFields()">
                             <label>Other</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="other_commission_button" class="btn btn-primary"
                                         onclick="toggleOtherCommissionFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                 
@@ -280,11 +287,12 @@
                 <div class="row" id="freelancer-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="freelancer_button" name="freelancer_button" value="yes" onclick="toggleFreelancerFields()">
                             <label>Freelancer</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="freelancer_button" class="btn btn-primary"
                                         onclick="toggleFreelancerFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="freelancer-fields" style="display: none;">
@@ -310,11 +318,12 @@
                 <div class="row" id="rental-income-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="rental_income_button" name="rental_income_button" value="yes" onclick="toggleRentalIncomeFields()">
                             <label>Rental Income</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="rental_income_button" class="btn btn-primary"
                                         onclick="toggleRentalIncomeFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="rental-income-fields" style="display: none;">
@@ -353,11 +362,12 @@
                 <div class="row" id="profit-bank-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="profit_bank_button" name="profit_bank_button" value="yes" onclick="toggleProfitBankFields()">
                             <label>Profit from Bank</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="profit_bank_button" class="btn btn-primary"
                                         onclick="toggleProfitBankFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="profit-bank-fields" style="display: none;">
@@ -394,11 +404,12 @@
                 <div class="row" id="profit-another-bank-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="profit_another_bank_button" name="profit_another_bank_button" value="yes" onclick="toggleProfitAnotherBankFields()">
                             <label>Profit from Another Bank</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="profit_another_bank_button" class="btn btn-primary"
                                         onclick="toggleProfitAnotherBankFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                 <div id="profit-another-bank-fields" style="display: none;">
@@ -435,11 +446,12 @@
                 <div class="row" id="profit-dividends-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="profit_dividends_button" name="profit_dividends_button" value="yes" onclick="toggleProfitDividendsFields()">
                             <label>Profit from Dividends</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="profit_dividends_button" class="btn btn-primary"
                                     onclick="toggleProfitDividendsFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="profit-dividends-fields" style="display: none;">
@@ -464,11 +476,12 @@
                 <div class="row" id="asset-sale-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="asset_sale_button" name="asset_sale_button" value="yes" onclick="toggleAssetSaleFields()">
                             <label>Profit/Loss from Asset Sale</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="asset_sale_button" class="btn btn-primary"
                                     onclick="toggleAssetSaleFields()">Add Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="asset-sale-fields" style="display: none;">
@@ -509,11 +522,12 @@
                 <div class="row" id="profit-bonds-section">
                     <div class="col-md-6">
                         <div class="form-group">
+                            <input type="radio" id="profit_bonds_button" name="profit_bonds_button" value="yes" onclick="toggleProfitBondsFields()">
                             <label>Profit from Bonds/Funds/Certificates</label>
-                            <div>
+                            {{-- <div>
                                 <button type="button" id="profit_bonds_button" class="btn btn-primary"
                                     onclick="toggleProfitBondsFields()">Add Profit Income</button>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                     <div id="profit-bonds-fields" style="display: none;">
@@ -556,130 +570,190 @@
                 function toggleSalaryFields() {
                     var fields = document.getElementById('salary-fields');
                     var salaryFieldsTax = document.getElementById('salary-fields-tax');
+                    var radioButton = document.getElementById('salary_yes');
+                    
+
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
+
                         salaryFieldsTax.style.display = 'block';
+
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                         salaryFieldsTax.style.display = 'none';
+
                     }
                 }
             
                 function togglePensionFields() {
                     var fields = document.getElementById('pension-fields');
+                    var radioButton = document.getElementById('pension_yes');
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
             
                 function toggleCommissionsFields() {
                     var fields = document.getElementById('commissions-type-field');
+                    var radioButton = document.getElementById('commissions_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
                             
                 function toggleLifeCommissionFields() {
                     var fields = document.getElementById('life-commission-fields');
-                    if (fields.style.display === 'none' || fields.style.display === '') {
+                    var radioButton = document.getElementById('life_commission_button');
+
+                      if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
             
                 function toggleNonLifeCommissionFields() {
                     var fields = document.getElementById('non-life-commission-fields');
+                    var radioButton = document.getElementById('non_life_commission_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
             
                 function toggleAdvertisingCommissionFields() {
                     var fields = document.getElementById('advertising-commission-fields');
+                    var radioButton = document.getElementById('advertising_commission_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleOtherCommissionFields() {
                     var fields = document.getElementById('other-commission-fields');
+                    var radioButton = document.getElementById('other_commission_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleFreelancerFields() {
                     var fields = document.getElementById('freelancer-fields');
+                    var radioButton = document.getElementById('freelancer_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleRentalIncomeFields() {
                     var fields = document.getElementById('rental-income-fields');
+                    var radioButton = document.getElementById('rental_income_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleProfitBankFields() {
                     var fields = document.getElementById('profit-bank-fields');
+                    var radioButton = document.getElementById('profit_bank_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleProfitAnotherBankFields() {
                     var fields = document.getElementById('profit-another-bank-fields');
+                    var radioButton = document.getElementById('profit_another_bank_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
 
                 function toggleProfitDividendsFields() {
                     var fields = document.getElementById('profit-dividends-fields');
+                    var radioButton = document.getElementById('profit_dividends_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleAssetSaleFields() {
                     var fields = document.getElementById('asset-sale-fields');
+                    var radioButton = document.getElementById('asset_sale_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
                 function toggleProfitBondsFields() {
                     var fields = document.getElementById('profit-bonds-fields');
+                    var radioButton = document.getElementById('profit_bonds_button');
+
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        radioButton.checked = false;
                     }
                 }
 
