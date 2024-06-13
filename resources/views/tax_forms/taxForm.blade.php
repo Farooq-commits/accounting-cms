@@ -536,7 +536,7 @@
                     <div class="col-md-6">
                         <div class="form-group">
                             <input type="radio" id="profit_bonds_button" name="profit_bonds_button" value="yes" onclick="toggleProfitBondsFields()">
-                            <label>Profit from Bonds/Funds/Certificates</label>
+                            <label>Profit : Bonds/Funds/Certificates</label>
                             {{-- <div>
                                 <button type="button" id="profit_bonds_button" class="btn btn-primary"
                                     onclick="toggleProfitBondsFields()">Add Profit Income</button>
