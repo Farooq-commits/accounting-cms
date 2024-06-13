@@ -533,16 +533,18 @@
 
                 <!-- Profit from Bonds/Funds/Certificates Section -->
                 <div class="row" id="profit-bonds-section">
-                    <div class="col-md-8">
-                        <div class="form-group">
+                    <div class="col-md-6">
+                        <div class="form-group d-flex align-items-center">
                             <input type="radio" id="profit_bonds_button" name="profit_bonds_button" value="yes" onclick="toggleProfitBondsFields()">
-                            <label>Profit : Bonds/Funds/Certificates</label>
-                            {{-- <div>
-                                <button type="button" id="profit_bonds_button" class="btn btn-primary"
-                                    onclick="toggleProfitBondsFields()">Add Profit Income</button>
-                            </div> --}}
+                            <label class="custom-margin">Profit : Bonds/Funds/Certificates</label>
                         </div>
                     </div>
+                    
+                    <style>
+                        .custom-margin {
+                            margin-left: 5px; /* Adjust the value as needed */
+                        }
+                    </style>
                     <div id="profit-bonds-fields" style="display: none;">
                         <div class="row">
                             <div class="col-md-6">
