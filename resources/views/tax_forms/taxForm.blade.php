@@ -148,21 +148,24 @@
                             </div> --}}
                         </div>
                     </div>
+
                     <div id="commissions-type-field" style="display: none;">
-                        <div class="row">
+                    <p class="card-description ml-2"> Type of Commission </p>
+
+                        {{-- <div class="row">
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="type_of_commission">Type of Commission</label>
                                     <input type="text" class="form-control" name="type_of_commission">
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
+                        </div> --}}
 
-                <!-- Life Commission Section -->
+                        {{-- new fields --}}
+
+                        <!-- Life Commission Section -->
                 <div class="row" id="life-commission-section">
-                    <div class="col-md-6">
+                    <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="life_commission_button" name="life_commission_button" value="yes" onclick="toggleLifeCommissionFields()">
                             <label>Life</label>
@@ -191,10 +194,9 @@
                     </div>
                 </div>
 
-
-                <!-- Non Life Commission Section -->
-                <div class="row" id="non-life-commission-section">
-                    <div class="col-md-6">
+                 <!-- Non Life Commission Section -->
+                 <div class="row" id="non-life-commission-section">
+                    <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="non_life_commission_button" name="non_life_commission_button" value="yes" onclick="toggleNonLifeCommissionFields()">
                             <label>Non Life</label>
@@ -224,7 +226,7 @@
 
                 <!-- Advertising Commission Section -->
                 <div class="row" id="advertising-commission-section">
-                    <div class="col-md-6">
+                    <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="advertising_commission_button" name="advertising_commission_button" value="yes" onclick="toggleAdvertisingCommissionFields()">
                             <label>Advertising</label>
@@ -254,7 +256,7 @@
 
                 <!-- Other Commission Section -->
                 <div class="row" id="other-commission-section">
-                    <div class="col-md-6">
+                    <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="other_commission_button" name="other_commission_button" value="yes" onclick="toggleOtherCommissionFields()">
                             <label>Other</label>
@@ -283,6 +285,17 @@
                     </div>
                 </div>
 
+
+
+
+                        {{-- new fields end--}}
+
+                    </div>
+                </div>
+
+                
+
+               
                 <!-- Freelancer Section -->
                 <div class="row" id="freelancer-section">
                     <div class="col-md-6">
