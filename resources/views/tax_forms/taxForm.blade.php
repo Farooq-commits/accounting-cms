@@ -142,14 +142,11 @@
                         <div class="form-group">
                             <input type="radio" id="commissions_button" name="commissions_button" value="yes" onclick="toggleCommissionsFields()">
                             <label>Commissions</label>
-                            {{-- <div>
-                                <button type="button" id="commissions_button" class="btn btn-primary"
-                                        onclick="toggleCommissionsFields()">Add Income</button>
-                            </div> --}}
+                          
                         </div>
                     </div>
 
-                    <div id="commissions-type-field" style="display: none;">
+                <div id="commissions-type-field" style="display: none;">
                     <p class="card-description ml-2"> Type of Commission </p>
 
                         {{-- <div class="row">
@@ -164,7 +161,7 @@
                         {{-- new fields --}}
 
                         <!-- Life Commission Section -->
-                <div class="row" id="life-commission-section">
+                    <div class="row" id="life-commission-section">
                     <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="life_commission_button" name="life_commission_button" value="yes" onclick="toggleLifeCommissionFields()">
@@ -190,12 +187,13 @@
                                     <input type="text" class="form-control" name="tax_withheld_life">
                                 </div>
                             </div>
+
                         </div>
                     </div>
                 </div>
 
                  <!-- Non Life Commission Section -->
-                 <div class="row" id="non-life-commission-section">
+            <div class="row" id="non-life-commission-section">
                     <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="non_life_commission_button" name="non_life_commission_button" value="yes" onclick="toggleNonLifeCommissionFields()">
@@ -290,7 +288,8 @@
 
                         {{-- new fields end--}}
 
-                    </div>
+                    
+                </div>
                 </div>
 
                 
@@ -567,6 +566,7 @@
                     </div>
                 </div>
 
+            </div>
 
 
 
