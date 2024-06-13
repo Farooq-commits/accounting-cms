@@ -545,7 +545,7 @@
                     </div>
                     <div id="profit-bonds-fields" style="display: none;">
                         <div class="row">
-                            <div class="col-md-6">
+                            <div class="col-md-8">
                                 <div class="form-group">
                                     <label for="name_of_bond">Name of Bond/Fund/Certificate</label>
                                     <input type="text" class="form-control" name="name_of_bond">
