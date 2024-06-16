@@ -101,17 +101,51 @@
 
 
                 <tr>
-                    <td>Commissions</td>
+                    <td>Commission</td>
                     <td>
-                        <input type="number" class="form-control"  name="Commissions">
+                        <input type="number" value="{{ $data['total_annual_commissions_life'] ?? '' }}" class="form-control"   name="Commissions">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="CommissionsHeld">
+                        <input type="number" value="{{ $data['tax_withheld_life'] ?? '' }}" class="form-control"  name="CommissionsHeld">
                     </td>
-                    <td><input type="number" class="form-control" name="Detail3"></td>
+                    <td><input type="text" value="Life" class="form-control" name="Detail3"></td>
                     <td></td>
+                </tr>
 
+                <tr>
+                    <td>Commission</td>
+                    <td>
+                        <input type="number" value="{{ $data['total_annual_commissions_non_life'] ?? '' }}" class="form-control"  name="Commissions">
+                    </td>
+                    <td>
+                        <input type="number" value="{{ $data['tax_withheld_non_life'] ?? '' }}" class="form-control"  name="CommissionsHeld">
+                    </td>
+                    <td><input type="text" value="Non Life" class="form-control" name="Detail3"></td>
+                    <td></td>
+                </tr>
 
+                <tr>
+                    <td>Commission</td>
+                    <td>
+                        <input type="number" value="{{ $data['total_annual_commissions_advertising'] ?? '' }}" class="form-control"   name="Commissions">
+                    </td>
+                    <td>
+                        <input type="number" value="{{ $data['tax_withheld_advertising'] ?? '' }}" class="form-control"  name="CommissionsHeld">
+                    </td>
+                    <td><input type="text" value="Advertising" class="form-control" name="Detail3"></td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td>Commission</td>
+                    <td>
+                        <input type="number" value="{{ $data['total_annual_commissions_other'] ?? '' }}" class="form-control"   name="Commissions">
+                    </td>
+                    <td>
+                        <input type="number" value="{{ $data['tax_withheld_other'] ?? '' }}" class="form-control"  name="CommissionsHeld">
+                    </td>
+                    <td><input type="text" value="Other" class="form-control" name="Detail3"></td>
+                    <td></td>
                 </tr>
 
                 <tr>
@@ -230,10 +264,10 @@
                 <tr>
                     <td>Profit From Debt</td>
                     <td>
-                        <input type="number" class="form-control"  name="Debt">
+                        <input type="number" value="{{ $data['total_amount_profit_bank'] ?? '' }}" class="form-control"   name="Debt">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="DebtHeld">
+                        <input type="number" value="{{ $data['tax_withheld_bank'] ?? '' }}" class="form-control"  name="DebtHeld">
                     </td>
 
                     <td> 
@@ -266,10 +300,10 @@
                 <tr>
                     <td>from Asset Sale</td>
                     <td>
-                        <input type="number" class="form-control"  name="Profit">
+                        <input type="number" value="{{ $data['amount_of_profit'] - $data['amount_of_loss']  ?? '' }}" class="form-control"   name="Profit">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="Withheld3">
+                        <input type="number" value="{{ $data['tax_withheld_asset_sale'] ?? '' }}" class="form-control"  name="Withheld3">
                     </td>
                     <td>
                         <select class="form-control" id="TypeofAsset" name="TypeofAsset ">
@@ -363,7 +397,7 @@
                 <tr>
                     <td>Assets Bought this year</td>
                     <td>
-                        <input type="number" class="form-control" name="Assets2[]">
+                        <input type="number" value="{{ $data['asset_value']['0'] ?? '' }}" class="form-control" name="Assets2[]">
                     </td>
                     <td>
                         <select class="form-control" id="TypeofAsset" name="TypeofAsset ">
@@ -403,7 +437,7 @@
                 <tr>
                     <td>Bank Balance 1-7-22</td>
                     <td>
-                        <input type="number" class="form-control" name="Bank[]">
+                        <input type="number" value="{{ $data['beginning_balance'] ?? '' }}" class="form-control" name="Bank[]">
                     </td>
                     <td> <input type="text" placeholder="IBAN " class="form-control"></td>
                     <td> <input type="text" placeholder="Detailed branch Address " class="form-control"></td>  
@@ -414,7 +448,7 @@
                 <tr>
                     <td>Bank Balance 30-6-22</td>
                     <td>
-                        <input type="number" class="form-control" name="Bank2[]">
+                        <input type="number" value="{{ $data['end_balance'] ?? '' }}" class="form-control" name="Bank2[]">
                     </td>
                     <td> <input type="text" placeholder="IBAN " class="form-control"></td>
                     <td> <input type="text" placeholder="Detailed branch Address " class="form-control"></td>  
