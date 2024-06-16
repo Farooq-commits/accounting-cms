@@ -167,7 +167,7 @@
                          </select>
                     </td> --}}
 
-                    <td><input type="number" class="form-control" name="Detail5"></td>
+                    <td><input type="text" class="form-control" name="Detail5"></td>
 
                 </tr>
 
@@ -189,7 +189,42 @@
                          </select>
                     </td>
 
-                    <td><input type="number" class="form-control" name="Detail51"></td>
+                    <td><input type="text" class="form-control" name="Detail51"></td>
+
+                </tr>
+
+
+                <tr>
+                    <td>Pension</td>
+                    <td>
+                        <input type="number" value="{{ $data['annual_pension_one_source'] + $data['pension_another_source']  ?? '' }}" class="form-control"  name="Pension">
+                    </td>
+                    <td>
+                        <input type="number" value="{{ $data['pension_tax_withheld'] ?? '' }}" class="form-control"  name="PensionHeld">
+                    </td>
+
+                    <td>
+                        <input type="text" class="form-control" name="PensionDetails">
+                    </td>
+
+                    <td></td>
+
+                </tr>
+
+                <tr>
+                    <td>Bonds/Funds/Certificates</td>
+                    <td>
+                        <input type="number" value="{{ $data['total_amount_profit_bonds']  ?? '' }}" class="form-control"  name="Pension">
+                    </td>
+                    <td>
+                        <input type="number" value="{{ $data['tax_withheld_bonds'] ?? '' }}" class="form-control"  name="PensionHeld">
+                    </td>
+
+                    <td>
+                        <input type="text" value="{{ $data['name_of_bond'] ?? '' }}" class="form-control" name="PensionDetails">
+                    </td>
+
+                    <td></td>
 
                 </tr>
 
@@ -203,7 +238,7 @@
                     </td>
 
                     <td>
-                        <input type="number" class="form-control" name="SukukDetails">
+                        <input type="text" class="form-control" name="SukukDetails">
                     </td>
 
                     <td></td>
@@ -356,10 +391,41 @@
             </table>
         </div>
         <br>
+
         <div class="col-12 mt-3">
             <h5>Totals <span id="Totals"></span></h5>
         </div>
         <br>
+        <div class="col-12 mt-3">
+            <h5>Assets Bought this Tax Year <span id="assetsBought"></span></h5>
+        </div>
+
+        {{-- asset table --}}
+    <div class="table-responsive">
+        <table class="table table-bordered">
+              <thead>
+                <tr>
+                <th><h6 class="card-title">Beginning Year Value</h6></th>
+                <th><h6 class="card-title">Value Amount</h6></th>
+                <th><h6 class="card-title">Date Purchase</h6></th>
+                <th><h6 class="card-title">Type of Asset</h6></th>
+                </tr>
+
+              </thead>
+
+            <tbody id="dynamicTable">
+                <tr>
+                    <td><input type="number" value="{{ $data['beginning_value']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
+                    <td><input type="number" value="{{ $data['asset_value']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
+                    <td><input type="date" value="{{ $data['purchase_date']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
+                    <td><input type="text" value="{{ $data['asset_type']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
+
+            </tbody>
+        </table>
+    </div>
+    <br><br>
+
+        {{-- asset table end --}}
 
         <div class="table-responsive">
             <table class="table table-bordered">
@@ -394,7 +460,8 @@
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Assets">Add More</button>
                     </td>
                 </tr>
-                <tr>
+                
+                {{-- <tr>
                     <td>Assets Bought this year</td>
                     <td>
                         <input type="number" value="{{ $data['asset_value']['0'] ?? '' }}" class="form-control" name="Assets2[]">
@@ -412,7 +479,8 @@
                     <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Assets2">Add More</button>
                     </td>
-                </tr>
+                </tr> --}}
+
                 <tr>
                     <td>Assets Sold this year</td>
                     <td>
@@ -497,6 +565,17 @@
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Loan2">Add More</button>
                     </td>
                 </tr>
+
+                <tr> 
+                    <td>Abroad Funds</td>
+                    <td>
+                        <input type="number" value="{{ $data['funds_received_abroad'] ?? '' }}" class="form-control" name="AbroadFunds">
+                    </td>
+                    <td><input type="text" class="form-control" name="Detals4"></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
                 <tr> 
                     <td>Amount</td>
                     <td>
