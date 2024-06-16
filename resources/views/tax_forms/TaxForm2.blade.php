@@ -89,10 +89,10 @@
                 <tr>
                     <td>Total Salary</td>
                     <td>
-                        <input type="number" class="form-control"  name="TotalSalary">
+                        <input type="number" value="{{ $data['total_annual_salary'] ?? '' }}" class="form-control"  name="TotalSalary">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="SalaryHeld">
+                        <input type="number" value="{{ $data['total_salary_tax_withheld'] ?? '' }}" class="form-control"  name="SalaryHeld">
                     </td>
                     <td><input type="number" class="form-control" name="Detail"></td>
                     <td></td>
@@ -117,22 +117,45 @@
                 <tr>
                     <td>Freelance  Inc</td>
                     <td>
-                        <input type="number" class="form-control"  name="Freelance">
+                        <input type="number" value="{{ $data['total_income_pakistan'] ?? '' }}" class="form-control"  name="Freelance">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="FreelanceHeld">
+                        <input type="number" value="{{ $data['total_income_pakistan'] ?? '' }}" class="form-control"  name="FreelanceHeld">
                     </td>
+                    <td><input type="text" value="Freelancer-Pakistan" class="form-control"  name="FreelancerType"></td>
 
-                    <td>
+                    {{-- <td>
                          <select class="form-control" id="FreelancerType" name="FreelancerType">
                             <option selected value="Freelancer-Pakistan">Freelancer-Pakistan  </option>
                             <option value="Freelancer-Abroad PSEB Registered">Freelancer-Abroad PSEB Registered </option>
                             <option value="Freelancer-Abroad PSEB Non Registered">Freelancer-Abroad PSEB Non Registered</option>
                             <option value="Freelancer-Abroad Exempted">Freelancer-Abroad Exempted </option>
                          </select>
-                    </td>
+                    </td> --}}
 
                     <td><input type="number" class="form-control" name="Detail5"></td>
+
+                </tr>
+
+                <tr>
+                    <td>Freelance  Inc</td>
+                    <td>
+                        <input type="number" value="{{ $data['total_foreign_income'] ?? '' }}" class="form-control"  name="FreelanceOut">
+                    </td>
+
+                    <td>
+                        <input type="number" value="" class="form-control"  name="FreelanceHeldOut">
+                    </td>
+                    <td>
+                        <select class="form-control" id="FreelancerType" name="FreelancerTypeOut">
+                            {{-- <option selected value="Freelancer-Pakistan">Freelancer-Pakistan  </option> --}}
+                            <option value="Freelancer-Abroad PSEB Registered">Freelancer-Abroad PSEB Registered </option>
+                            <option value="Freelancer-Abroad PSEB Non Registered">Freelancer-Abroad PSEB Non Registered</option>
+                            <option value="Freelancer-Abroad Exempted">Freelancer-Abroad Exempted </option>
+                         </select>
+                    </td>
+
+                    <td><input type="number" class="form-control" name="Detail51"></td>
 
                 </tr>
 
@@ -191,10 +214,10 @@
                     <td>Dividend- Received</td>
 
                     <td>
-                        <input type="number" class="form-control"  name="Dividend">
+                        <input type="number" value="{{ $data['total_amount_dividend'] ?? '' }}" class="form-control"  name="Dividend">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="DividendHeld">
+                        <input type="number" value="{{ $data['tax_withheld_dividend'] ?? '' }}" class="form-control"  name="DividendHeld">
                     </td>
                     
                     <td>
@@ -265,10 +288,10 @@
                 <tr>
                     <td>Rental Income Ag</td>
                     <td>
-                        <input type="number" class="form-control"  name="Profit">
+                        <input type="number" value="{{ $data['agricultural_rental_income'] ?? '' }}" class="form-control"  name="agricultural_rental_income">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="Withheld3">
+                        <input type="number" value="{{ $data['tax_withheld_agricultural_rental'] ?? '' }}" class="form-control"  name="tax_withheld_agricultural_rental">
                     </td>
                     <td><input type="number" class="form-control" name="Detail13"></td>
                     <td></td>
@@ -280,10 +303,10 @@
                 <tr>
                     <td>Rental Non Ag</td>
                     <td>
-                        <input type="number" class="form-control"  name="Profit">
+                        <input type="number" value="{{ $data['other_rental_income'] ?? '' }}" class="form-control"  name="other_rental_income">
                     </td>
                     <td>
-                        <input type="number" class="form-control"  name="Withheld3">
+                        <input type="number" value="{{ $data['tax_withheld_other_rental'] ?? '' }}" class="form-control"  name="tax_withheld_other_rental">
                     </td>
                     <td><input type="number" class="form-control" name="Detail15"></td>
                     <td></td>
