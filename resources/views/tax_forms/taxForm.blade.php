@@ -410,11 +410,10 @@
                             </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- Profit from Another Bank Section -->
-                <div class="row" id="profit-another-bank-section">
-                    <div class="col-md-6">
+                     <!-- Profit from Another Bank Section -->
+                <div class="row" id="profit-another-bank-section" style="display: none;">
+                    <div class="col-md-6 ml-4">
                         <div class="form-group">
                             <input type="radio" id="profit_another_bank_button" name="profit_another_bank_button" value="yes" onclick="toggleProfitAnotherBankFields()">
                             <label>Profit from Another Bank</label>
@@ -452,6 +451,11 @@
                         </div>
                     </div>
                 </div>
+
+
+                </div>
+
+               
 
 
                 <!-- Profit from Dividends Section -->
@@ -709,12 +713,17 @@
                 function toggleProfitBankFields() {
                     var fields = document.getElementById('profit-bank-fields');
                     var radioButton = document.getElementById('profit_bank_button');
+                    var subOptions = document.getElementById('profit-another-bank-section');
+
+                    
 
                     if (fields.style.display === 'none' || fields.style.display === '') {
                         fields.style.display = 'block';
+                        subOptions.style.display = 'block';
                         radioButton.checked = true;
                     } else {
                         fields.style.display = 'none';
+                        subOptions.style.display = 'none';
                         radioButton.checked = false;
                     }
                 }
