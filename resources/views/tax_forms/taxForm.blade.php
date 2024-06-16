@@ -4,7 +4,7 @@
 
 
 <div class="content-wrapper">
-    <form action="{{ url('Tax/Form')}}" method="Get" enctype="multipart/form-data">
+    <form action="{{ url('Tax/Form/Store')}}" method="Post" enctype="multipart/form-data">
         @csrf
 
         <div class="card my-2" id="cloneILPContainer">
