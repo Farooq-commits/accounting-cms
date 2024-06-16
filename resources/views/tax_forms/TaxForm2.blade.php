@@ -400,12 +400,13 @@
             <h5>Assets Bought this Tax Year <span id="assetsBought"></span></h5>
         </div>
 
+        <h6 class="ml-2">Beginning Year Value: {{ $data['beginning_value']['0'] ?? '' }}</h6>
+
         {{-- asset table --}}
     <div class="table-responsive">
         <table class="table table-bordered">
               <thead>
                 <tr>
-                <th><h6 class="card-title">Beginning Year Value</h6></th>
                 <th><h6 class="card-title">Value Amount</h6></th>
                 <th><h6 class="card-title">Date Purchase</h6></th>
                 <th><h6 class="card-title">Type of Asset</h6></th>
@@ -414,12 +415,15 @@
               </thead>
 
             <tbody id="dynamicTable">
-                <tr>
-                    <td><input type="number" value="{{ $data['beginning_value']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
-                    <td><input type="number" value="{{ $data['asset_value']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
-                    <td><input type="date" value="{{ $data['purchase_date']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
-                    <td><input type="text" value="{{ $data['asset_type']['0'] ?? '' }}" class="form-control" name="Assets[]"></td>
-
+                @if(!empty($data['asset_value']) && is_array($data['asset_value']))
+                @foreach($data['asset_value'] as $index => $value)
+                    <tr>
+                        <td><input type="number" value="{{ $data['asset_value'][$index] ?? '' }}" class="form-control" name="Assets[asset_value][]"></td>
+                        <td><input type="date" value="{{ $data['purchase_date'][$index] ?? '' }}" class="form-control" name="Assets[purchase_date][]"></td>
+                        <td><input type="text" value="{{ $data['asset_type'][$index] ?? '' }}" class="form-control" name="Assets[asset_type][]"></td>
+                    </tr>
+                @endforeach
+            @endif
             </tbody>
         </table>
     </div>
