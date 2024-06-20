@@ -5,7 +5,7 @@
     <div class="card my-2" id="cloneILPContainer">
         <div class="card-body">
 
-            <h4 class="card-title">Combine Calculator Step 2</h4>
+            <h4 class="card-title">Combine Calculator Step 2 </h4>
             <p class="card-description">Calculate your tax</p>
 
             <div class="row">
@@ -172,6 +172,242 @@
             </div>
             {{-- commission div end --}}
 
+            {{--  CommissionLife div --}}
+                    <div class="row incomeDiv" @if(!empty($CommissionLife )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control income" name="income[]" value="{{ $CommissionLife }}"  />
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-control type" name="type[]">
+                                    
+                                    <option value="{{$CommissionLifeRate}}"> Commission Life</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control withheld" name="withheld[]" value="{{ $CommissionLifeHeld }}" />
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="col-12 mt-2">
+                        <h5>Result:</h5>
+                        <p class="taxAmount"></p>
+                    </div>
+        
+                </div>
+            {{-- CommissionLife div end --}}
+
+            {{--  CommissionNoLife div --}}
+                        <div class="row incomeDiv" @if(!empty($CommissionNoLife )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                                <div class="col-sm-9">
+                                    <input type="number" class="form-control income" name="income[]" value="{{ $CommissionNoLife }}"  />
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Type</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control type" name="type[]">
+                                        
+                                        <option value="{{$CommissionNoLifeRate}}"> Commission Non Life</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                                <div class="col-sm-9">
+                                    <input type="number" class="form-control withheld" name="withheld[]" value="{{ $CommissionNoLifeHeld }}" />
+                                </div>
+                            </div>
+                        </div>
+                      
+                        <div class="col-12 mt-2">
+                            <h5>Result:</h5>
+                            <p class="taxAmount"></p>
+                        </div>
+            
+                    </div>
+            {{-- CommissionNoLife div end --}}
+
+            {{--  CommissionAd div --}}
+                      <div class="row incomeDiv" @if(!empty($CommissionAd )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control income" name="income[]" value="{{ $CommissionAd }}"  />
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-control type" name="type[]">
+                                    
+                                    <option value="{{$CommissionAdRate}}"> Commission Advertising</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control withheld" name="withheld[]" value="{{ $CommissionAdHeld }}" />
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="col-12 mt-2">
+                        <h5>Result:</h5>
+                        <p class="taxAmount"></p>
+                    </div>
+        
+                </div>
+        {{-- CommissionAd div end --}}
+
+        {{--  CommissionAd div --}}
+                      <div class="row incomeDiv" @if(!empty($CommissionOther )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control income" name="income[]" value="{{ $CommissionOther }}"  />
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-control type" name="type[]">
+                                    
+                                    <option value="{{$CommissionOtherRate}}"> Commission Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control withheld" name="withheld[]" value="{{ $CommissionOtherHeld }}" />
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="col-12 mt-2">
+                        <h5>Result:</h5>
+                        <p class="taxAmount"></p>
+                    </div>
+        
+                </div>
+            {{-- CommissionOther div end --}}
+
+            {{--  FreelancePak div --}}
+                    <div class="row incomeDiv" @if(!empty($FreelancePak )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control income" name="income[]" value="{{ $FreelancePak }}"  />
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-control type" name="type[]">
+                                    
+                                    <option value="{{$FreelancePakRate}}"> Freelance Pakistan</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control withheld" name="withheld[]" value="{{ $FreelancePakHeld }}" />
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="col-12 mt-2">
+                        <h5>Result:</h5>
+                        <p class="taxAmount"></p>
+                    </div>
+        
+                </div>
+            {{-- FreelancePak div end --}}
+
+            {{--  FreelanceOut div --}}
+                        <div class="row incomeDiv" @if(!empty($FreelanceOut )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                                <div class="col-sm-9">
+                                    <input type="number" class="form-control income" name="income[]" value="{{ $FreelanceOut }}"  />
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Type</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control type" name="type[]">
+                                        
+                                        <option value="{{$FreelanceOutRate}}"> {{$FreelanceOutType}}</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="col-md-6">
+                            <div class="form-group row">
+                                <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                                <div class="col-sm-9">
+                                    <input type="number" class="form-control withheld" name="withheld[]" value="{{ $FreelanceOutHeld }}" />
+                                </div>
+                            </div>
+                        </div>
+                      
+                        <div class="col-12 mt-2">
+                            <h5>Result:</h5>
+                            <p class="taxAmount"></p>
+                        </div>
+            
+                    </div>
+            {{-- FreelanceOut div end --}}
+
+            
+
             {{--  freelancer div --}}
                <div class="row incomeDiv" @if(!empty($Freelance )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
                 <div class="form-group row">
@@ -210,6 +446,202 @@
 
         </div>
         {{-- freelancer div end --}}
+
+        {{--  RentalAg div --}}
+                    <div class="row incomeDiv" @if(!empty($RentalAg )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control income" name="income[]" value="{{ $RentalAg }}"  />
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-control type" name="type[]">
+                                    
+                                    <option value="{{$RentalAgRate}}"> Rental Income Ag</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-md-6">
+                        <div class="form-group row">
+                            <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                            <div class="col-sm-9">
+                                <input type="number" class="form-control withheld" name="withheld[]" value="{{ $RentalAgHeld }}" />
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="col-12 mt-2">
+                        <h5>Result:</h5>
+                        <p class="taxAmount"></p>
+                    </div>
+        
+                </div>
+        {{-- RentalAg div end --}}
+
+        {{--  RentalNo div --}}
+                <div class="row incomeDiv" @if(!empty($RentalNo )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control income" name="income[]" value="{{ $RentalNo }}"  />
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Type</label>
+                        <div class="col-sm-9">
+                            <select class="form-control type" name="type[]">
+                                
+                                <option value="{{$RentalNoRate}}"> Rental Non Ag</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control withheld" name="withheld[]" value="{{ $RentalNoHeld }}" />
+                        </div>
+                    </div>
+                </div>
+              
+                <div class="col-12 mt-2">
+                    <h5>Result:</h5>
+                    <p class="taxAmount"></p>
+                </div>
+    
+            </div>
+    {{-- RentalNo div end --}}
+
+    {{--  AssetSale div --}}
+                <div class="row incomeDiv" @if(!empty($AssetSale )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control income" name="income[]" value="{{ $AssetSale }}"  />
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Type</label>
+                        <div class="col-sm-9">
+                            <select class="form-control type" name="type[]">
+                                
+                                <option value="{{$AssetSaleRate}}"> {{$AssetSaleType}}</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control withheld" name="withheld[]" value="{{ $AssetSaleHeld }}" />
+                        </div>
+                    </div>
+                </div>
+              
+                <div class="col-12 mt-2">
+                    <h5>Result:</h5>
+                    <p class="taxAmount"></p>
+                </div>
+    
+            </div>
+    {{-- AssetSale div end --}}
+
+
+        {{--  Pension div --}}
+            <div class="row incomeDiv" @if(!empty($Pension )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control income" name="income[]" value="{{ $Pension }}"  />
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Type</label>
+                    <div class="col-sm-9">
+                        <select class="form-control type" name="type[]">
+                            
+                            <option value="{{$PensionRate}}"> Pension</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control withheld" name="withheld[]" value="{{ $PensionHeld }}" />
+                    </div>
+                </div>
+            </div>
+          
+            <div class="col-12 mt-2">
+                <h5>Result:</h5>
+                <p class="taxAmount"></p>
+            </div>
+
+        </div>
+        {{-- Pension div end --}}
+
+        {{--  Bonds div --}}
+           <div class="row incomeDiv" @if(!empty($Bonds )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+            <div class="form-group row">
+                <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control income" name="income[]" value="{{ $Bonds }}"  />
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="form-group row">
+                <label class="col-sm-3 col-form-label">Type</label>
+                <div class="col-sm-9">
+                    <select class="form-control type" name="type[]">
+                        
+                        <option value="{{$BondsRate}}"> Bonds</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="form-group row">
+                <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control withheld" name="withheld[]" value="{{ $BondsHeld }}" />
+                </div>
+            </div>
+        </div>
+      
+        <div class="col-12 mt-2">
+            <h5>Result:</h5>
+            <p class="taxAmount"></p>
+        </div>
+
+    </div>
+    {{-- Bonds div end --}}
 
          {{--  debt div --}}
                  <div class="row incomeDiv" @if(!empty($Debt )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">

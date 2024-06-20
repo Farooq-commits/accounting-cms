@@ -84,6 +84,9 @@ class TaxCalculatorController extends Controller
     
     public function Transfer(Request $request){
 
+        // $data = $request->all();
+        // dd($data);
+
         $validatedData = $request->validate([
             // 'name' => 'string|max:255',
             // 'cnic' => 'string|max:255',
@@ -110,8 +113,35 @@ class TaxCalculatorController extends Controller
             'RaffleHeld' => 'numeric |nullable',
             'Dividend' => 'numeric |nullable',
             'DividendHeld' => 'numeric |nullable',
+            'Pension1' => 'numeric |nullable',
+            'PensionHeld1' => 'numeric |nullable',
+            'Bonds' => 'numeric |nullable',
+            'BondsHeld' => 'numeric |nullable',
+            'CommissionLife' => 'numeric |nullable',
+            'CommissionLifeHeld' => 'numeric |nullable',
+            'CommissionLifeType' => 'string |nullable',
+            'CommissionNoLife' => 'numeric |nullable',
+            'CommissionNoLifeHeld' => 'numeric |nullable',
+            'CommissionAd' => 'numeric |nullable',
+            'CommissionAdHeld' => 'numeric |nullable',
+            'CommissionOther' => 'numeric |nullable',
+            'CommissionOtherHeld' => 'numeric |nullable',
+            'FreelancePak' => 'numeric |nullable',
+            'FreelancePakHeld' => 'numeric |nullable',
+            'FreelanceOut' => 'numeric |nullable',
+            'FreelanceOutHeld' => 'numeric |nullable',
+            'FreelanceOutType' => 'string |nullable',
+            'RentalNo' => 'numeric |nullable',
+            'RentalNoHeld' => 'numeric |nullable',
+            'RentalAg' => 'numeric |nullable',
+            'RentalAgHeld' => 'numeric |nullable',
+            'AssetSale' => 'numeric |nullable',
+            'AssetSaleHeld' => 'numeric |nullable',
+            'AssetSaleType' => 'string |nullable',
+
+
             
-          
+            
             // Add validation for other fields as needed
         ]);
 
@@ -140,6 +170,54 @@ class TaxCalculatorController extends Controller
 
         $Dividend = $validatedData['Dividend'];
         $DividendHeld = $validatedData['DividendHeld'];
+
+        $Pension = $validatedData['Pension1'];
+        $PensionHeld = $validatedData['PensionHeld1'];
+        $PensionRate = 0;
+
+        $Bonds = $validatedData['Bonds'];
+        $BondsHeld = $validatedData['BondsHeld'];
+        $BondsRate = 0;
+        
+        $CommissionLife = $validatedData['CommissionLife'];
+        $CommissionLifeType = $validatedData['CommissionLifeType'];
+        $CommissionLifeHeld = $validatedData['CommissionLifeHeld'];
+        $CommissionLifeRate = 0;
+
+        $CommissionNoLife = $validatedData['CommissionNoLife'];
+        $CommissionNoLifeHeld = $validatedData['CommissionNoLifeHeld'];
+        $CommissionNoLifeRate = 0;
+
+        $CommissionAd = $validatedData['CommissionAd'];
+        $CommissionAdHeld = $validatedData['CommissionAdHeld'];
+        $CommissionAdRate = 0;
+
+        $CommissionOther = $validatedData['CommissionOther'];
+        $CommissionOtherHeld = $validatedData['CommissionOtherHeld'];
+        $CommissionOtherRate = 0;
+
+        $FreelancePak = $validatedData['FreelancePak'];
+        $FreelancePakHeld = $validatedData['FreelancePakHeld'];
+        $FreelancePakRate = 0;
+
+        $FreelanceOut = $validatedData['FreelanceOut'];
+        $FreelanceOutHeld = $validatedData['FreelanceOutHeld'];
+        $FreelanceOutType = $validatedData['FreelanceOutType'];
+        $FreelanceOutRate = 0;
+       
+        $RentalNo = $validatedData['RentalNo'];
+        $RentalNoHeld = $validatedData['RentalNoHeld'];
+        $RentalNoRate = 0;
+
+        $RentalAg = $validatedData['RentalAg'];
+        $RentalAgHeld = $validatedData['RentalAgHeld'];
+        $RentalAgRate = 0;
+
+        
+        $AssetSale = $validatedData['AssetSale'];
+        $AssetSaleHeld = $validatedData['AssetSaleHeld'];
+        $AssetSaleType = $validatedData['AssetSaleType'];
+        $AssetSaleRate = 0;
 
         $DividendRate = 0;
 
@@ -229,7 +307,17 @@ class TaxCalculatorController extends Controller
         , 'Sukuk', 'SukukRate', 'SukukHeld'
         , 'Raffle', 'RaffleRate', 'RaffleHeld'
         , 'Prize','PrizeRate','PrizeHeld'
-        , 'Dividend','DividendRate','DividendHeld'));
+        , 'Dividend','DividendRate','DividendHeld',
+        'Pension','PensionHeld','PensionRate', 
+        'Bonds','BondsRate','BondsHeld',
+        'CommissionLife', 'CommissionLifeType', 'CommissionLifeHeld','CommissionLifeRate',
+        'CommissionNoLife','CommissionNoLifeHeld','CommissionNoLifeRate',
+        'CommissionAd','CommissionAdHeld','CommissionAdRate',
+        'CommissionOther','CommissionOtherHeld','CommissionOtherRate',
+        'FreelancePak','FreelancePakHeld','FreelancePakRate',
+        'FreelanceOut','FreelanceOutHeld','FreelanceOutRate','FreelanceOutType',
+        'RentalNo','RentalNoHeld','RentalNoRate',
+        'RentalAg','RentalAgHeld','RentalAgRate',
+        'AssetSale','AssetSaleHeld','AssetSaleType','AssetSaleRate'));
     }
-
 }
