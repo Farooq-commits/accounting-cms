@@ -327,10 +327,10 @@
                 <tr>
                     <td>Profit or Loss </td>
                     <td>
-                        {{-- <input type="number" class="form-control"  name="Profit"> --}}
+                        <input type="number" class="form-control"  name="ProfitInput">
                     </td>
                     <td>
-                        {{-- <input type="number" class="form-control"  name="Profit"> --}}
+                        <input type="number" class="form-control"  name="LossInput">
                     </td>
                     <td><input type="number" class="form-control" name="Detail9"></td>
                     <td></td>

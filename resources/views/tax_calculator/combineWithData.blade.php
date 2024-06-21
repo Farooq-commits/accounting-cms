@@ -643,6 +643,86 @@
     </div>
     {{-- Bonds div end --}}
 
+
+    {{--  ProfitInput div --}}
+            <div class="row incomeDiv" @if(!empty($ProfitInput )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control income" name="income[]" value="{{ $ProfitInput }}"  />
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Type</label>
+                    <div class="col-sm-9">
+                        <select class="form-control type" name="type[]">
+                            
+                            <option value="{{$ProfitInputRate}}">Profit </option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control withheld" name="withheld[]" value="" />
+                    </div>
+                </div>
+            </div>
+          
+            <div class="col-12 mt-2">
+                <h5>Result:</h5>
+                <p class="taxAmount"></p>
+            </div>
+    
+        </div>
+        {{-- ProfitInput div end --}}
+
+
+        {{--  LossInput div --}}
+            <div class="row incomeDiv" @if(!empty($LossInput )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control income" name="income[]" value="{{ $LossInput }}"  />
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Type</label>
+                    <div class="col-sm-9">
+                        <select class="form-control type" name="type[]">
+                            
+                            <option value="{{$LossInputRate}}"> Loss </option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-6">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                    <div class="col-sm-9">
+                        <input type="number" class="form-control withheld" name="withheld[]" value="" />
+                    </div>
+                </div>
+            </div>
+          
+            <div class="col-12 mt-2">
+                <h5>Result:</h5>
+                <p class="taxAmount"></p>
+            </div>
+    
+        </div>
+        {{-- LossInput div end --}}
+
          {{--  debt div --}}
                  <div class="row incomeDiv" @if(!empty($Debt )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
                     <div class="form-group row">
@@ -894,6 +974,44 @@
         }
         return tax;
     }
+    
+    function RentalNonInflow(yearlyIncome) {
+        var tax = 0;
+
+        if (yearlyIncome > 2000000) {
+            tax = (yearlyIncome - 2000000) * 0.25;
+            yearlyIncome = 2000000;
+        }
+     
+        if (yearlyIncome > 600000 ) {
+            tax += (yearlyIncome - 600000) * 0.10;
+            yearlyIncome = 600000;
+        }
+        if (yearlyIncome > 300000) {
+            tax += (yearlyIncome - 300000) * 0.05;
+            yearlyIncome = 300000;
+        }
+        return tax;
+    }
+    
+    function RentalAgInflow(yearlyIncome) {
+        var tax = 0;
+
+        if (yearlyIncome > 4800000) {
+            tax = (yearlyIncome - 4800000) * 0.15;
+            yearlyIncome = 4800000;
+        }
+     
+        if (yearlyIncome > 2400000 ) {
+            tax += (yearlyIncome - 2400000) * 0.10;
+            yearlyIncome = 2400000;
+        }
+        if (yearlyIncome > 1200000) {
+            tax += (yearlyIncome - 1200000) * 0.05;
+            yearlyIncome = 1200000;
+        }
+        return tax;
+    }
 
     function BusinessInflow(yearlyIncome) {
         var tax = 0;
@@ -961,6 +1079,12 @@
                     } 
                     else if (type == 'freelanceNon') {
                         taxAmount = BusinessInflow(income)*2;
+                    } 
+                    else if (type == 'RentalNon') {
+                        taxAmount = RentalNonInflow(income);
+                    } 
+                    else if (type == 'RentalAg') {
+                        taxAmount = RentalAgInflow(income);
                     } 
                     else {
                         var taxRate = parseFloat(type);

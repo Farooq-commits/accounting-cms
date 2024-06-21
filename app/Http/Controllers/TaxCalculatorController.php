@@ -138,7 +138,8 @@ class TaxCalculatorController extends Controller
             'AssetSale' => 'numeric |nullable',
             'AssetSaleHeld' => 'numeric |nullable',
             'AssetSaleType' => 'string |nullable',
-
+            'ProfitInput' => 'numeric |nullable',
+            'LossInput' => 'numeric |nullable',
 
             
             
@@ -178,46 +179,99 @@ class TaxCalculatorController extends Controller
         $Bonds = $validatedData['Bonds'];
         $BondsHeld = $validatedData['BondsHeld'];
         $BondsRate = 0;
+
+        if ($taxFiler === 'Yes' && $Bonds < 1000000) {
+            $BondsRate = 10;
+        } elseif ($taxFiler === 'Yes' && $Bonds > 1000000) {
+            $BondsRate = 12.50;
+        } elseif ($taxFiler === 'No' && $Bonds < 1000000) {
+            $BondsRate = 20;
+        } elseif ($taxFiler === 'No' && $Bonds > 1000000) {
+            $BondsRate = 25;
+        }
         
         $CommissionLife = $validatedData['CommissionLife'];
         $CommissionLifeType = $validatedData['CommissionLifeType'];
         $CommissionLifeHeld = $validatedData['CommissionLifeHeld'];
         $CommissionLifeRate = 0;
 
+        if ($taxFiler === 'Yes' && $CommissionLife < 500000) {
+            $CommissionLifeRate = 8;
+        } elseif ($taxFiler === 'Yes' && $CommissionLife >= 500000) {
+            $CommissionLifeRate = 12;
+        } elseif ($taxFiler === 'No' && $CommissionLife < 500000) {
+            $CommissionLifeRate = 16;
+        } elseif ($taxFiler === 'No' && $CommissionLife >= 500000) {
+            $CommissionLifeRate = 24;
+        }
+
         $CommissionNoLife = $validatedData['CommissionNoLife'];
         $CommissionNoLifeHeld = $validatedData['CommissionNoLifeHeld'];
         $CommissionNoLifeRate = 0;
+
+        if ($taxFiler === 'Yes') {
+            $CommissionNoLifeRate = 12;
+        } elseif ($taxFiler === 'No' ) {
+            $CommissionNoLifeRate = 24;
+        }
 
         $CommissionAd = $validatedData['CommissionAd'];
         $CommissionAdHeld = $validatedData['CommissionAdHeld'];
         $CommissionAdRate = 0;
 
+        if ($taxFiler === 'Yes') {
+            $CommissionAdRate = 10;
+        } elseif ($taxFiler === 'No' ) {
+            $CommissionAdRate = 20;
+        }
+
         $CommissionOther = $validatedData['CommissionOther'];
         $CommissionOtherHeld = $validatedData['CommissionOtherHeld'];
         $CommissionOtherRate = 0;
+       
+        if ($taxFiler === 'Yes') {
+            $CommissionOtherRate = 12;
+        } elseif ($taxFiler === 'No' ) {
+            $CommissionOtherRate = 24;
+        }
 
         $FreelancePak = $validatedData['FreelancePak'];
         $FreelancePakHeld = $validatedData['FreelancePakHeld'];
-        $FreelancePakRate = 0;
+        $FreelancePakRate = "Business";
 
         $FreelanceOut = $validatedData['FreelanceOut'];
         $FreelanceOutHeld = $validatedData['FreelanceOutHeld'];
         $FreelanceOutType = $validatedData['FreelanceOutType'];
         $FreelanceOutRate = 0;
+
+        if ($FreelancerType === 'Freelancer-Abroad PSEB Registered') {
+            $FreelancerRate = 0.25;
+        } elseif ($FreelancerType === 'Freelancer-Abroad PSEB Non Registered') {
+            $FreelancerRate = 1;
+        } elseif ($FreelancerType === 'Freelancer-Abroad Exempted') {
+            $FreelancerRate = 0;
+        }
        
         $RentalNo = $validatedData['RentalNo'];
         $RentalNoHeld = $validatedData['RentalNoHeld'];
-        $RentalNoRate = 0;
+        $RentalNoRate = 'RentalNon';
 
         $RentalAg = $validatedData['RentalAg'];
         $RentalAgHeld = $validatedData['RentalAgHeld'];
-        $RentalAgRate = 0;
+        $RentalAgRate = 'RentalAg';
 
         
         $AssetSale = $validatedData['AssetSale'];
         $AssetSaleHeld = $validatedData['AssetSaleHeld'];
         $AssetSaleType = $validatedData['AssetSaleType'];
         $AssetSaleRate = 0;
+
+        $ProfitInput = $validatedData['ProfitInput'];
+        $ProfitInputRate = 0;
+
+        $LossInput = $validatedData['LossInput'];
+        $LossInputRate = 0;
+
 
         $DividendRate = 0;
 
@@ -318,6 +372,8 @@ class TaxCalculatorController extends Controller
         'FreelanceOut','FreelanceOutHeld','FreelanceOutRate','FreelanceOutType',
         'RentalNo','RentalNoHeld','RentalNoRate',
         'RentalAg','RentalAgHeld','RentalAgRate',
-        'AssetSale','AssetSaleHeld','AssetSaleType','AssetSaleRate'));
+        'AssetSale','AssetSaleHeld','AssetSaleType','AssetSaleRate',
+        'ProfitInput','ProfitInputRate',
+        'LossInput','LossInputRate'));
     }
 }
