@@ -26,7 +26,7 @@
             </div>
 
             <div id="incomeContainer">
-                <div class="row incomeDiv" id="incomeDivTemplate">
+                <div class="row incomeDiv" id="incomeDivTemplate" @if(!empty($salary )) style="display:block;" @else style="display:none;" @endif>
 
                     <div class="col-md-6">
                         <div class="form-group row">
@@ -926,7 +926,7 @@
 
         <br>
         <div class="col-12 grid-margin">
-            <button type="button" id="AddMore" class="btn btn-info mr-2">Add More Income</button>
+            <button type="button" id="AddMore" class="btn btn-info mr-2">Add Income</button>
         </div>
 
         <br>
