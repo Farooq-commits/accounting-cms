@@ -133,6 +133,46 @@
 
             </div>
 
+            {{-- start --}}
+                  {{--  Pension div --}}
+                  <div class="row incomeDiv" @if(!empty($Pension )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Inflow Amount</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control income" name="income[]" value="{{ $Pension }}"  />
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Type</label>
+                        <div class="col-sm-9">
+                            <select class="form-control type" name="type[]">
+                                
+                                <option value="{{$PensionRate}}"> Pension</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-md-6">
+                    <div class="form-group row">
+                        <label class="col-sm-3 col-form-label">Tax Withheld</label>
+                        <div class="col-sm-9">
+                            <input type="number" class="form-control withheld" name="withheld[]" value="{{ $PensionHeld }}" />
+                        </div>
+                    </div>
+                </div>
+              
+                <div class="col-12 mt-2">
+                    <h5>Result:</h5>
+                    <p class="taxAmount"></p>
+                </div>
+    
+            </div>
+            {{-- Pension div end --}}
+
             {{--  commission div --}}
             <div class="row incomeDiv" @if(!empty($Commissions )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
                     <div class="form-group row">
@@ -565,44 +605,7 @@
     {{-- AssetSale div end --}}
 
 
-        {{--  Pension div --}}
-            <div class="row incomeDiv" @if(!empty($Pension )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
-                <div class="form-group row">
-                    <label class="col-sm-3 col-form-label">Inflow Amount</label>
-                    <div class="col-sm-9">
-                        <input type="number" class="form-control income" name="income[]" value="{{ $Pension }}"  />
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6">
-                <div class="form-group row">
-                    <label class="col-sm-3 col-form-label">Type</label>
-                    <div class="col-sm-9">
-                        <select class="form-control type" name="type[]">
-                            
-                            <option value="{{$PensionRate}}"> Pension</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6">
-                <div class="form-group row">
-                    <label class="col-sm-3 col-form-label">Tax Withheld</label>
-                    <div class="col-sm-9">
-                        <input type="number" class="form-control withheld" name="withheld[]" value="{{ $PensionHeld }}" />
-                    </div>
-                </div>
-            </div>
-          
-            <div class="col-12 mt-2">
-                <h5>Result:</h5>
-                <p class="taxAmount"></p>
-            </div>
-
-        </div>
-        {{-- Pension div end --}}
+  
 
         {{--  Bonds div --}}
            <div class="row incomeDiv" @if(!empty($Bonds )) style="display:block;" @else style="display:none;" @endif>                <div class="col-md-6">
