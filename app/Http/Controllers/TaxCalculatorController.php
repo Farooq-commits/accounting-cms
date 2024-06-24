@@ -1,7 +1,8 @@
 <?php
 
 namespace App\Http\Controllers;
-
+use App\Models\FbrTax;
+use App\Models\Asset;
 use Illuminate\Http\Request;
 
 class TaxCalculatorController extends Controller
@@ -145,6 +146,84 @@ class TaxCalculatorController extends Controller
             
             // Add validation for other fields as needed
         ]);
+
+        $validatedData2 = $request->validate([
+            'id' => 'required|integer|exists:fbr_taxes,id',
+            'name' => 'nullable|string',
+            'cnic' => 'nullable|string',
+            'password' => 'nullable|string',
+            'phone' => 'nullable|string',
+            'email' => 'nullable|string',
+            'TotalSalary' => 'nullable|numeric',
+            'SalaryHeld' => 'nullable|numeric',
+            'CommissionLife' => 'nullable|numeric',
+            'CommissionLifeHeld' => 'nullable|numeric',
+            'CommissionNoLife' => 'nullable|numeric',
+            'CommissionNoLifeHeld' => 'nullable|numeric',
+            'CommissionAd' => 'nullable|numeric',
+            'CommissionAdHeld' => 'nullable|numeric',
+            'CommissionOther' => 'nullable|numeric',
+            'CommissionOtherHeld' => 'nullable|numeric',
+            'FreelancePak' => 'nullable|numeric',
+            'FreelancePakHeld' => 'nullable|numeric',
+            'FreelanceOut' => 'nullable|numeric',
+            'FreelanceOutHeld' => 'nullable|numeric',
+            'Pension1' => 'nullable|numeric',
+            'PensionHeld1' => 'nullable|numeric',
+            'Bonds' => 'nullable|numeric',
+            'BondsHeld' => 'nullable|numeric',
+            'Dividend' => 'nullable|numeric',
+            'DividendHeld' => 'nullable|numeric',
+            'Debt' => 'nullable|numeric',
+            'DebtHeld' => 'nullable|numeric',
+            'AssetSale' => 'nullable|numeric',
+            'AssetSaleHeld' => 'nullable|numeric',
+            'RentalAg' => 'nullable|numeric',
+            'RentalAgHeld' => 'nullable|numeric',
+            'RentalNo' => 'nullable|numeric',
+            'RentalNoHeld' => 'nullable|numeric',
+            'AbroadFunds' => 'nullable|numeric',
+        ]);
+
+        $taxRecord = FbrTax::find($validatedData2['id']);
+
+        $taxRecord->update([
+            'name' => $validatedData2['name'],
+            'cnic' => $validatedData2['cnic'],
+            'fbr_password' => $validatedData2['password'],
+            'cell_number' => $validatedData2['phone'],
+            'email' => $validatedData2['email'],
+            'total_annual_salary' => $validatedData2['TotalSalary'],
+            'total_salary_tax_withheld' => $validatedData2['SalaryHeld'],
+            'commission_life' => $validatedData2['CommissionLife'],
+            'commission_life_held' => $validatedData2['CommissionLifeHeld'],
+            'commission_non_life' => $validatedData2['CommissionNoLife'],
+            'commission_non_life_held' => $validatedData2['CommissionNoLifeHeld'],
+            'commission_ad' => $validatedData2['CommissionAd'],
+            'commission_ad_held' => $validatedData2['CommissionAdHeld'],
+            'commission_other' => $validatedData2['CommissionOther'],
+            'commission_other_held' => $validatedData2['CommissionOtherHeld'],
+            'freelance_pak' => $validatedData2['FreelancePak'],
+            'freelance_pak_held' => $validatedData2['FreelancePakHeld'],
+            'freelance_out' => $validatedData2['FreelanceOut'],
+            'freelance_out_held' => $validatedData2['FreelanceOutHeld'],
+            'pension1' => $validatedData2['Pension1'],
+            'pension1_held' => $validatedData2['PensionHeld1'],
+            'bonds' => $validatedData2['Bonds'],
+            'bonds_held' => $validatedData2['BondsHeld'],
+            'dividend' => $validatedData2['Dividend'],
+            'dividend_held' => $validatedData2['DividendHeld'],
+            'debt' => $validatedData2['Debt'],
+            'debt_held' => $validatedData2['DebtHeld'],
+            'asset_sale' => $validatedData2['AssetSale'],
+            'asset_sale_held' => $validatedData2['AssetSaleHeld'],
+            'rental_ag' => $validatedData2['RentalAg'],
+            'rental_ag_held' => $validatedData2['RentalAgHeld'],
+            'rental_no' => $validatedData2['RentalNo'],
+            'rental_no_held' => $validatedData2['RentalNoHeld'],
+            'funds_received_abroad' => $validatedData2['AbroadFunds'],
+        ]);
+
 
         $salary = $validatedData['TotalSalary'];
         $salaryHeld = $validatedData['SalaryHeld'];

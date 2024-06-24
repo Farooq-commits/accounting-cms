@@ -8,9 +8,22 @@
         @csrf
 
         <div class="card my-2" id="cloneILPContainer">
+
+            @if ($errors->any())
+            <div class="col-md-12">
+                <div class="alert alert-danger">
+                    <ul>
+                        @foreach ($errors->all() as $error)
+                            <li>{{ $error }}</li>
+                        @endforeach
+                    </ul>
+                </div>
+            </div>
+            @endif
+
             <div class="card-body" id="step1" style="display: block">
 
-                <h4 class="card-title">Tax Form </h4>
+                <h4 class="card-title">Tax Form  </h4>
                 <p class="card-description">PART</p>
 
                 <br>
@@ -90,13 +103,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_annual_salary">Total Annual Salary</label>
-                                    <input type="text" class="form-control" name="total_annual_salary">
+                                    <input type="number" class="form-control" name="total_annual_salary">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_salary_tax_withheld">Total Salary Tax Withheld</label>
-                                    <input type="text" class="form-control" name="total_salary_tax_withheld">
+                                    <input type="number" class="form-control" name="total_salary_tax_withheld">
                                 </div>
                             </div>
                         </div>
@@ -119,17 +132,17 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="annual_pension_one_source">Annual Pension - One Source</label>
-                                    <input type="text" class="form-control" name="annual_pension_one_source">
+                                    <input type="number" class="form-control" name="annual_pension_one_source">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="pension_another_source">Pension from Another Source</label>
-                                    <input type="text" class="form-control" name="pension_another_source">
+                                    <input type="number" class="form-control" name="pension_another_source">
                                 </div>
                                 <div class="form-group">
                                     <label for="pension_tax_withheld">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="pension_tax_withheld">
+                                    <input type="number" class="form-control" name="pension_tax_withheld">
                                 </div>
                             </div>
                         </div>
@@ -178,13 +191,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_annual_commissions_life">Total Annual Commissions</label>
-                                    <input type="text" class="form-control" name="total_annual_commissions_life">
+                                    <input type="number" class="form-control" name="total_annual_commissions_life">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_life">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_life">
+                                    <input type="number" class="form-control" name="tax_withheld_life">
                                 </div>
                             </div>
 
@@ -209,13 +222,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_annual_commissions_non_life">Total Annual Commissions</label>
-                                    <input type="text" class="form-control" name="total_annual_commissions_non_life">
+                                    <input type="number" class="form-control" name="total_annual_commissions_non_life">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_non_life">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_non_life">
+                                    <input type="number" class="form-control" name="tax_withheld_non_life">
                                 </div>
                             </div>
                         </div>
@@ -239,13 +252,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_annual_commissions_advertising">Total Annual Commissions</label>
-                                    <input type="text" class="form-control" name="total_annual_commissions_advertising">
+                                    <input type="number" class="form-control" name="total_annual_commissions_advertising">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_advertising">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_advertising">
+                                    <input type="number" class="form-control" name="tax_withheld_advertising">
                                 </div>
                             </div>
                         </div>
@@ -270,13 +283,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_annual_commissions_other">Total Annual Commissions</label>
-                                    <input type="text" class="form-control" name="total_annual_commissions_other">
+                                    <input type="number" class="form-control" name="total_annual_commissions_other">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_other">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_other">
+                                    <input type="number" class="form-control" name="tax_withheld_other">
                                 </div>
                             </div>
                         </div>
@@ -312,13 +325,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_income_pakistan">Total Income - From Pakistan</label>
-                                    <input type="text" class="form-control" name="total_income_pakistan">
+                                    <input type="number" class="form-control" name="total_income_pakistan">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_foreign_income">Total Foreign Income</label>
-                                    <input type="text" class="form-control" name="total_foreign_income">
+                                    <input type="number" class="form-control" name="total_foreign_income">
                                 </div>
                             </div>
                         </div>
@@ -343,13 +356,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="agricultural_rental_income">Agricultural Rental Income</label>
-                                    <input type="text" class="form-control" name="agricultural_rental_income">
+                                    <input type="number" class="form-control" name="agricultural_rental_income">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_agricultural_rental">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_agricultural_rental">
+                                    <input type="number" class="form-control" name="tax_withheld_agricultural_rental">
                                 </div>
                             </div>
                         </div>
@@ -357,13 +370,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="other_rental_income">Other Rental Income</label>
-                                    <input type="text" class="form-control" name="other_rental_income">
+                                    <input type="number" class="form-control" name="other_rental_income">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_other_rental">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_other_rental">
+                                    <input type="number" class="form-control" name="tax_withheld_other_rental">
                                 </div>
                             </div>
                         </div>
@@ -401,11 +414,11 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_amount_profit_bank">Total Amount of Profit</label>
-                                    <input type="text" class="form-control" name="total_amount_profit_bank">
+                                    <input type="number" class="form-control" name="total_amount_profit_bank">
                                 </div>
                                 <div class="form-group">
                                     <label for="tax_withheld_bank">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_bank">
+                                    <input type="number" class="form-control" name="tax_withheld_bank">
                                 </div>
                             </div>
                         </div>
@@ -442,11 +455,11 @@
                         <div class="col-md-6">
                             <div class="form-group">
                                 <label for="total_amount_profit_another_bank">Total Amount of Profit</label>
-                                <input type="text" class="form-control" name="total_amount_profit_another_bank">
+                                <input type="number" class="form-control" name="total_amount_profit_another_bank">
                             </div>
                             <div class="form-group">
                                 <label for="tax_withheld_another_bank">Amount of Tax Withheld</label>
-                                <input type="text" class="form-control" name="tax_withheld_another_bank">
+                                <input type="number" class="form-control" name="tax_withheld_another_bank">
                             </div>
                         </div>
                     </div>
@@ -475,13 +488,13 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="total_amount_dividend">Total Amount of Dividend</label>
-                                    <input type="text" class="form-control" name="total_amount_dividend">
+                                    <input type="number" class="form-control" name="total_amount_dividend">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_dividend">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_dividend">
+                                    <input type="number" class="form-control" name="tax_withheld_dividend">
                                 </div>
                             </div>
                         </div>
@@ -519,15 +532,15 @@
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="amount_of_profit">Amount of Profit</label>
-                                    <input type="text" class="form-control" name="amount_of_profit">
+                                    <input type="number" class="form-control" name="amount_of_profit">
                                 </div>
                                 <div class="form-group">
                                     <label for="amount_of_loss">Amount of Loss</label>
-                                    <input type="text" class="form-control" name="amount_of_loss">
+                                    <input type="number" class="form-control" name="amount_of_loss">
                                 </div>
                                 <div class="form-group">
                                     <label for="tax_withheld_asset_sale">Any Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_asset_sale">
+                                    <input type="number" class="form-control" name="tax_withheld_asset_sale">
                                 </div>
                             </div>
                         </div>
@@ -557,13 +570,13 @@
                                 </div>
                                 <div class="form-group">
                                     <label for="total_amount_profit_bonds">Total Amount of Profit</label>
-                                    <input type="text" class="form-control" name="total_amount_profit_bonds">
+                                    <input type="number" class="form-control" name="total_amount_profit_bonds">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
                                     <label for="tax_withheld_bonds">Amount of Tax Withheld</label>
-                                    <input type="text" class="form-control" name="tax_withheld_bonds">
+                                    <input type="number" class="form-control" name="tax_withheld_bonds">
                                 </div>
                             </div>
                         </div>
@@ -574,215 +587,7 @@
 
 
 
-                <script>
-                //     function toggleSalaryFields(show) {
-                //     var salaryFields = document.getElementById('salary-fields');
-                //     var salaryFieldsTax = document.getElementById('salary-fields-tax');
-                //     if (show) {
-                //         salaryFields.style.display = 'block';
-                //         salaryFieldsTax.style.display = 'block';
-                //     } else {
-                //         salaryFields.style.display = 'none';
-                //         salaryFieldsTax.style.display = 'none';
-                //     }
-                // }
-                function toggleSalaryFields() {
-                    var fields = document.getElementById('salary-fields');
-                    var salaryFieldsTax = document.getElementById('salary-fields-tax');
-                    var radioButton = document.getElementById('salary_yes');
-                    
-
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-
-                        salaryFieldsTax.style.display = 'block';
-
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                        salaryFieldsTax.style.display = 'none';
-
-                    }
-                }
-            
-                function togglePensionFields() {
-                    var fields = document.getElementById('pension-fields');
-                    var radioButton = document.getElementById('pension_yes');
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-            
-                function toggleCommissionsFields() {
-                    var fields = document.getElementById('commissions-type-field');
-                    var radioButton = document.getElementById('commissions_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-                            
-                function toggleLifeCommissionFields() {
-                    var fields = document.getElementById('life-commission-fields');
-                    var radioButton = document.getElementById('life_commission_button');
-
-                      if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-            
-                function toggleNonLifeCommissionFields() {
-                    var fields = document.getElementById('non-life-commission-fields');
-                    var radioButton = document.getElementById('non_life_commission_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-            
-                function toggleAdvertisingCommissionFields() {
-                    var fields = document.getElementById('advertising-commission-fields');
-                    var radioButton = document.getElementById('advertising_commission_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleOtherCommissionFields() {
-                    var fields = document.getElementById('other-commission-fields');
-                    var radioButton = document.getElementById('other_commission_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleFreelancerFields() {
-                    var fields = document.getElementById('freelancer-fields');
-                    var radioButton = document.getElementById('freelancer_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleRentalIncomeFields() {
-                    var fields = document.getElementById('rental-income-fields');
-                    var radioButton = document.getElementById('rental_income_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleProfitBankFields() {
-                    var fields = document.getElementById('profit-bank-fields');
-                    var radioButton = document.getElementById('profit_bank_button');
-                    var subOptions = document.getElementById('profit-another-bank-section');
-
-                    
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        subOptions.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        subOptions.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleProfitAnotherBankFields() {
-                    var fields = document.getElementById('profit-another-bank-fields');
-                    var radioButton = document.getElementById('profit_another_bank_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-
-                function toggleProfitDividendsFields() {
-                    var fields = document.getElementById('profit-dividends-fields');
-                    var radioButton = document.getElementById('profit_dividends_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleAssetSaleFields() {
-                    var fields = document.getElementById('asset-sale-fields');
-                    var radioButton = document.getElementById('asset_sale_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-                function toggleProfitBondsFields() {
-                    var fields = document.getElementById('profit-bonds-fields');
-                    var radioButton = document.getElementById('profit_bonds_button');
-
-                    if (fields.style.display === 'none' || fields.style.display === '') {
-                        fields.style.display = 'block';
-                        radioButton.checked = true;
-                    } else {
-                        fields.style.display = 'none';
-                        radioButton.checked = false;
-                    }
-                }
-
-
-                </script>
+               
 
 
 
@@ -859,35 +664,7 @@
                     </div>
                 </div>
 
-                <script>
-                    function toggleAssetsBoughtFields(show) {
-                        var fields = document.getElementById('assets-bought-fields');
-                        var beginningSection = document.getElementById('assets-beginning-section');
-                        fields.style.display = show ? 'block' : 'none';
-                        beginningSection.style.display = show ? 'block' : 'none';
 
-                        if (!show) {
-                            clearAssetFields();
-                        }
-                    }
-
-                    function addMoreAssetFields() {
-                        var container = document.getElementById('asset-fields-container');
-                        var original = document.querySelector('.asset-fields').cloneNode(true);
-
-                        // Clear the input values in the cloned node
-                        var inputs = original.querySelectorAll('input');
-                        inputs.forEach(input => input.value = '');
-
-                        container.appendChild(original);
-                    }
-
-                    function clearAssetFields() {
-                        var container = document.getElementById('asset-fields-container');
-                        container.innerHTML = '';
-                        addMoreAssetFields(); // Add one initial set of fields
-                    }
-                </script>
 
 
 
@@ -997,6 +774,246 @@
             });
 
         });
+    </script>
+
+<script>
+    function toggleAssetsBoughtFields(show) {
+        var fields = document.getElementById('assets-bought-fields');
+        var beginningSection = document.getElementById('assets-beginning-section');
+        fields.style.display = show ? 'block' : 'none';
+        beginningSection.style.display = show ? 'block' : 'none';
+
+        if (!show) {
+            clearAssetFields();
+        }
+    }
+
+    function addMoreAssetFields() {
+        var container = document.getElementById('asset-fields-container');
+        var original = document.querySelector('.asset-fields').cloneNode(true);
+
+        // Clear the input values in the cloned node
+        var inputs = original.querySelectorAll('input');
+        inputs.forEach(input => input.value = '');
+
+        container.appendChild(original);
+    }
+
+    function clearAssetFields() {
+        var container = document.getElementById('asset-fields-container');
+        container.innerHTML = '';
+        addMoreAssetFields(); // Add one initial set of fields
+    }
+</script>
+
+<script>
+    //     function toggleSalaryFields(show) {
+    //     var salaryFields = document.getElementById('salary-fields');
+    //     var salaryFieldsTax = document.getElementById('salary-fields-tax');
+    //     if (show) {
+    //         salaryFields.style.display = 'block';
+    //         salaryFieldsTax.style.display = 'block';
+    //     } else {
+    //         salaryFields.style.display = 'none';
+    //         salaryFieldsTax.style.display = 'none';
+    //     }
+    // }
+    function toggleSalaryFields() {
+        var fields = document.getElementById('salary-fields');
+        var salaryFieldsTax = document.getElementById('salary-fields-tax');
+        var radioButton = document.getElementById('salary_yes');
+        
+
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+
+            salaryFieldsTax.style.display = 'block';
+
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+            salaryFieldsTax.style.display = 'none';
+
+        }
+    }
+
+    function togglePensionFields() {
+        var fields = document.getElementById('pension-fields');
+        var radioButton = document.getElementById('pension_yes');
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleCommissionsFields() {
+        var fields = document.getElementById('commissions-type-field');
+        var radioButton = document.getElementById('commissions_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+                
+    function toggleLifeCommissionFields() {
+        var fields = document.getElementById('life-commission-fields');
+        var radioButton = document.getElementById('life_commission_button');
+
+          if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleNonLifeCommissionFields() {
+        var fields = document.getElementById('non-life-commission-fields');
+        var radioButton = document.getElementById('non_life_commission_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleAdvertisingCommissionFields() {
+        var fields = document.getElementById('advertising-commission-fields');
+        var radioButton = document.getElementById('advertising_commission_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleOtherCommissionFields() {
+        var fields = document.getElementById('other-commission-fields');
+        var radioButton = document.getElementById('other_commission_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleFreelancerFields() {
+        var fields = document.getElementById('freelancer-fields');
+        var radioButton = document.getElementById('freelancer_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleRentalIncomeFields() {
+        var fields = document.getElementById('rental-income-fields');
+        var radioButton = document.getElementById('rental_income_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleProfitBankFields() {
+        var fields = document.getElementById('profit-bank-fields');
+        var radioButton = document.getElementById('profit_bank_button');
+        var subOptions = document.getElementById('profit-another-bank-section');
+
+        
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            subOptions.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            subOptions.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleProfitAnotherBankFields() {
+        var fields = document.getElementById('profit-another-bank-fields');
+        var radioButton = document.getElementById('profit_another_bank_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+
+    function toggleProfitDividendsFields() {
+        var fields = document.getElementById('profit-dividends-fields');
+        var radioButton = document.getElementById('profit_dividends_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleAssetSaleFields() {
+        var fields = document.getElementById('asset-sale-fields');
+        var radioButton = document.getElementById('asset_sale_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+    function toggleProfitBondsFields() {
+        var fields = document.getElementById('profit-bonds-fields');
+        var radioButton = document.getElementById('profit_bonds_button');
+
+        if (fields.style.display === 'none' || fields.style.display === '') {
+            fields.style.display = 'block';
+            radioButton.checked = true;
+        } else {
+            fields.style.display = 'none';
+            radioButton.checked = false;
+        }
+    }
+
+
     </script>
 
 

@@ -6,9 +6,6 @@
 <form action="{{ url('Tax/FBR')}}" method="POST" enctype="multipart/form-data">
 @csrf
 
-    <div class="card my-2" id="cloneILPContainer">
-    <div class="card-body">
-
         @if ($errors->any())
         <div class="col-md-12">
             <div class="alert alert-danger">
@@ -19,9 +16,14 @@
                 </ul>
             </div>
         </div>
-    @endif
+        @endif
+        
+    <div class="card my-2" id="cloneILPContainer">
+    <div class="card-body">
 
-        <h4 class="card-title">FBR Tax nn</h4>
+      
+
+        <h4 class="card-title">FBR Tax </h4>
          <p class="card-description">2022-2023 Tax Year </p>
 
           <br>
@@ -30,6 +32,7 @@
         <div class="row">
 
             <div class="col-md-6">
+                <input type="text" hidden name="id" value="{{ $data['id'] ?? '' }}">
 
                 <div class="form-group">
                     <label for="name">Tax Filer</label>

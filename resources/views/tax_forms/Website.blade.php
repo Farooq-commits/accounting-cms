@@ -10,9 +10,7 @@
             <div class="card-body" id="Step1" style="display: block">
 
                 <h4 class="card-title">Website Form </h4>
-
                 <br>
-
                 <!-- Personal Information Section -->
                 <div class="row" id="personal-info-section">
                     <div class="col-md-4">

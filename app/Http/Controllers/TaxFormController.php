@@ -1,6 +1,8 @@
 <?php
 
 namespace App\Http\Controllers;
+use App\Models\FbrTax;
+use App\Models\Asset;
 
 use Illuminate\Http\Request;
 
@@ -11,13 +13,90 @@ class TaxFormController extends Controller
     public function create(){
         return view('tax_forms.taxForm');
     }
-
-    public function taxFormStore(Request $request){
-
-        $data = $request->all();
-
-    return view('tax_forms.TaxForm2', compact('data'));
+    
+    public function taxDetail($id){
+        $taxForm = FbrTax::findOrFail($id);
+        return view('tax_forms.taxDetailsShow',compact('taxForm'));
     }
+
+    public function indexTax() {
+        $taxForms = FbrTax::all();
+        return view('tax_forms.taxIndex', compact('taxForms'));
+    }
+
+    public function destroy($id) {
+        $taxForm = FbrTax::findOrFail($id);
+        $taxForm->delete();
+        return redirect()->route('taxForm.indexTax')->with('success', 'Record deleted successfully');
+    }
+
+    public function taxFormStore(Request $request)
+    {
+        // dd($request);
+        // Validate the request data
+        $validatedData = $request->validate([
+            'name' => 'nullable|string|max:255',
+            'cell_number' => 'nullable|string|max:255',
+            'fbr_password' => 'nullable|string|max:255',
+            'email' => 'nullable|string|max:255',
+            'cnic' => 'nullable|string|max:255',
+            'total_annual_salary' => 'nullable|numeric',
+            'total_salary_tax_withheld' => 'nullable|numeric',
+            'annual_pension_one_source' => 'nullable|numeric',
+            'pension_another_source' => 'nullable|numeric',
+            'pension_tax_withheld' => 'nullable|numeric',
+            'total_annual_commissions_life' => 'nullable|numeric',
+            'tax_withheld_life' => 'nullable|numeric',
+            'total_annual_commissions_non_life' => 'nullable|numeric',
+            'tax_withheld_non_life' => 'nullable|numeric',
+            'total_annual_commissions_advertising' => 'nullable|numeric',
+            'tax_withheld_advertising' => 'nullable|numeric',
+            'total_annual_commissions_other' => 'nullable|numeric',
+            'tax_withheld_other' => 'nullable|numeric',
+            // 'freelancer_button' => 'nullable|boolean',
+            'total_income_pakistan' => 'nullable|numeric',
+            'total_foreign_income' => 'nullable|numeric',
+            'agricultural_rental_income' => 'nullable|numeric',
+            'tax_withheld_agricultural_rental' => 'nullable|numeric',
+            'other_rental_income' => 'nullable|numeric',
+            'tax_withheld_other_rental' => 'nullable|numeric',
+            'bank_name' => 'nullable|string|max:255',
+            'bank_address' => 'nullable|string|max:255',
+            'iban' => 'nullable|string|max:255',
+            'total_amount_profit_bank' => 'nullable|numeric',
+            'tax_withheld_bank' => 'nullable|numeric',
+            'another_bank_name' => 'nullable|string|max:255',
+            'another_bank_address' => 'nullable|string|max:255',
+            'another_iban' => 'nullable|string|max:255',
+            'total_amount_profit_another_bank' => 'nullable|numeric',
+            'tax_withheld_another_bank' => 'nullable|numeric',
+            'total_amount_dividend' => 'nullable|numeric',
+            'tax_withheld_dividend' => 'nullable|numeric',
+            'type_of_asset_sold' => 'nullable|string|max:255',
+            'date_of_purchase' => 'nullable|date',
+            'date_of_sale' => 'nullable|date',
+            'amount_of_profit' => 'nullable|numeric',
+            'amount_of_loss' => 'nullable|numeric',
+            'tax_withheld_asset_sale' => 'nullable|numeric',
+            'name_of_bond' => 'nullable|string|max:255',
+            'total_amount_profit_bonds' => 'nullable|numeric',
+            'tax_withheld_bonds' => 'nullable|numeric',
+            'beginning_value' => 'nullable|numeric',
+            'beginning_balance' => 'nullable|numeric',
+            'end_balance' => 'nullable|numeric',
+            'funds_received_abroad' => 'nullable|numeric',
+        ]);
+
+        // Create a new instance of your model and fill it with validated data
+        $model = new FbrTax($validatedData);
+        $model->save();
+
+        $data = FbrTax::find($model->id);
+        // $data = $request->all();
+        return view('tax_forms.TaxForm2', compact('data')); // Replace with your desired route
+    }
+
+    
 
     
     public function Employee(){

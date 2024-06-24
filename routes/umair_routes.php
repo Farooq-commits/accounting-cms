@@ -32,6 +32,9 @@ Route::get('Website/Form', [TaxFormController::class, 'Website'])->name('Website
 
 Route::get('Tax/Form', [TaxFormController::class, 'create'])->name('taxForm.create');
 Route::post('Tax/Form/Store', [TaxFormController::class, 'taxFormStore'])->name('taxForm.store');
+Route::get('Tax/Form/lists', [TaxFormController::class, 'indexTax'])->name('taxForm.indexTax');
+Route::get('Tax/Form/{id}', [TaxFormController::class, 'taxDetail'])->name('taxForm.taxDetail');
+Route::delete('Tax/Form/{id}', [TaxFormController::class, 'destroy'])->name('taxForm.destroy');
 
 
 
