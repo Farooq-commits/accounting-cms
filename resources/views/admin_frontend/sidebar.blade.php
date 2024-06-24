@@ -477,7 +477,21 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Employee/Benefits') }}"> Employee Benefits  </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Accounting/Form') }}"> Accounting Form  </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Website/Form') }}"> Website Form  </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Seo/Website') }}"> Web SEO </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/IndividualTaxForm/FBRTaxFilerInformation') }}"> Individual Tax Form </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/SoleProprietor') }}"> Sole Proprietor </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/Partnership') }}"> Partnership </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/AOP') }}"> AOP </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/SECP') }}"> SECP </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BioDataProposalform/BioData') }}"> Bio Data Proposal </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Group-Health-Insurance') }}"> Group Health Insurance </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('NonMedicalProposal/NonMedical') }}"> Non Medical </a></li>
 
+
+
+
+
+              
 
       
             </ul>

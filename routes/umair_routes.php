@@ -19,7 +19,9 @@ use App\Http\Controllers\TaxCalculatorController;
 use App\Http\Controllers\PayRunController;
 use App\Http\Controllers\TaxFormController;
 
-
+use App\Http\Controllers\BioDataProposalform;
+use App\Http\Controllers\NonMedicalProposal;
+use App\Http\Controllers\GROUPHEALTHINSURANCE;
 
 
 
@@ -62,6 +64,10 @@ Route::get('insurance/Icome', [InsuranceController::class, 'Icome'])->name('Icom
 Route::get('Team/Member', [TeamManageController::class, 'Member'])->name('Member.create');
 
 Route::get('Seo/Website', [SeoController::class, 'Seo'])->name('Seo.create');
+Route::get('Quote/BioDataProposalform/BioData', [BioDataProposalform::class, 'BioData'])->name('BioData.index');
+Route::get('NonMedicalProposal/NonMedical', [NonMedicalProposal::class, 'NonMedical'])->name('NonMedical.index');
+Route::get('Group-Health-Insurance', [GROUPHEALTHINSURANCE::class, 'GROUPHEALTHINSURANCE'])->name('GROUPHEALTHINSURANCE.index');
+
 
 Route::get('Project/Add', [ProjectManage::class, 'Add'])->name('Project.create');
 Route::post('Project/Store', [ProjectManage::class, 'StoreProject'])->name('Project.store');
