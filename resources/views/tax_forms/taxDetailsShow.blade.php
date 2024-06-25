@@ -452,6 +452,7 @@
         <h4 class="card-title">Assets Details </h4>
          <p class="card-description"></p>
 
+         <div class="table-responsive">
          <table class="table table-bordered">
             <thead>
                 <tr>
@@ -472,7 +473,7 @@
                 @endforeach
             </tbody>
         </table>
-        
+    </div>
 
  </div></div>
  {{-- assets card end --}}
@@ -483,6 +484,7 @@
         <h4 class="card-title">Bank Details </h4>
          <p class="card-description"></p>
 
+         <div class="table-responsive">
          <table class="table table-bordered">
             <thead>
                 <tr>
@@ -503,6 +505,7 @@
                 @endforeach
             </tbody>
         </table>
+    </div>
         
  </div></div>
  {{-- Bank Card end --}}
@@ -513,6 +516,7 @@
         <h4 class="card-title">Loan Details </h4>
          <p class="card-description"></p>
 
+        <div class="table-responsive">
          <table class="table table-bordered">
             <thead>
                 <tr>
@@ -533,7 +537,7 @@
                 @endforeach
             </tbody>
         </table>
-        
+        </div>
 
  </div></div>
  {{-- Loan card end --}}
