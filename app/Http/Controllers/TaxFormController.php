@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 use App\Models\FbrTax;
 use App\Models\Asset;
 use App\Models\FbrBank;
+use App\Models\WebsiteForm;
 
 
 
@@ -91,9 +92,9 @@ class TaxFormController extends Controller
             'end_balance' => 'nullable|numeric',
             'funds_received_abroad' => 'nullable|numeric',
             // Validation rules for the asset arrays
-            'asset_type' => 'required|array',
-            'purchase_date' => 'required|array',
-            'asset_value' => 'required|array',
+            'asset_type' => 'nullable|array',
+            'purchase_date' => 'nullable|array',
+            'asset_value' => 'nullable|array',
             'asset_type.*' => 'nullable|string',
             'purchase_date.*' => 'nullable|date',
             'asset_value.*' => 'nullable|numeric',
@@ -104,19 +105,19 @@ class TaxFormController extends Controller
         $model->save();
 
         // Store the assets data
-        $assetTypes = $request->input('asset_type');
-        $purchaseDates = $request->input('purchase_date');
-        $assetValues = $request->input('asset_value');
+        $assetTypes = $request->input('asset_type', []);
+        $purchaseDates = $request->input('purchase_date', []);
+        $assetValues = $request->input('asset_value', []);
 
-        for ($i = 0; $i < count($assetTypes); $i++) {
+        for ($i = 0; $i < count($assetValues); $i++) {
             if (!empty($assetValues[$i])) {
-            Asset::create([
-                'fbr_tax_id' => $model->id,
-                'asset_value' => $assetValues[$i],
-                'purchase_date' => $purchaseDates[$i],
-                'asset_type' => $assetTypes[$i],
-                'timeLine' => 'Bought this Tax Year',
-            ]);
+                Asset::create([
+                    'fbr_tax_id' => $model->id,
+                    'asset_value' => $assetValues[$i],
+                    'purchase_date' => $purchaseDates[$i] ?? null,
+                    'asset_type' => $assetTypes[$i] ?? null,
+                    'timeLine' => 'Bought this Tax Year',
+                ]);
             }
         }
 
@@ -138,6 +139,54 @@ class TaxFormController extends Controller
     
     public function Website(){
         return view('tax_forms.Website');
+    }
+    
+    public function WebsiteList(){
+        $data = WebsiteForm::all();
+        return view('tax_forms.websiteIndex',compact('data'));
+    }
+    
+    public function WebsiteStore(Request $request)
+    {
+        // Validate the request data
+        $validatedData = $request->validate([
+            'your_name' => 'required|string|max:255',
+            'your_email' => 'required|string|email|max:255',
+            'your_phone' => 'nullable|string|max:255',
+            'business_name' => 'nullable|string|max:255',
+            'business_phone' => 'nullable|string|max:255',
+            'your_position' => 'nullable|string|max:255',
+            'business_activity' => 'nullable|string|max:255',
+            'domain' => 'nullable|string|max:255',
+            'domain_name' => 'nullable|string|max:255',
+            'hosting' => 'nullable|string|max:255',
+            'business_email' => 'nullable|string|max:255',
+            'business_logo' => 'nullable|string|max:255',
+            'number_website_pages' => 'nullable|integer',
+            'own_content' => 'nullable|string|max:255',
+            'chat_bot' => 'nullable|string|max:255',
+            'social_media_pages' => 'nullable|string|max:255',
+            'number_of_platforms' => 'nullable|integer',
+            'number_of_posts_per_month' => 'nullable|integer',
+            'number_of_blogs_per_month' => 'nullable|integer',
+            'paid_ads' => 'nullable|string|max:255',
+            'monthly_ad_budget' => 'nullable|integer',
+            'google_ads' => 'nullable|string|max:255',
+            'facebook_ads' => 'nullable|string|max:255',
+            'instagram_ads' => 'nullable|string|max:255',
+            'linkedin_ads' => 'nullable|string|max:255',
+            'competitor_1' => 'nullable|string|max:255',
+            'competitor_2' => 'nullable|string|max:255',
+            'competitor_3' => 'nullable|string|max:255',
+            'competitor_4' => 'nullable|string|max:255',
+            'competitor_5' => 'nullable|string|max:255',
+        ]);
+
+        // Create a new WebsiteForm entry
+        WebsiteForm::create($validatedData);
+
+        // Redirect to the view with a success message
+        return redirect()->route('Website-Form.create')->with('message', 'Website form data has been successfully saved.');
     }
 
 

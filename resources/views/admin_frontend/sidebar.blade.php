@@ -477,7 +477,11 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Employee/Benefits') }}"> Employee Benefits  </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Accounting/Form') }}"> Accounting Form  </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Website/Form') }}"> Website Form  </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Website/Form/List') }}"> Website Form List </a></li>
+              
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Seo/Website') }}"> Web SEO </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Seo/list') }}"> Web SEO List </a></li>
+
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/IndividualTaxForm/FBRTaxFilerInformation') }}"> Individual Tax Form </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/SoleProprietor') }}"> Sole Proprietor </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/Partnership') }}"> Partnership </a></li>

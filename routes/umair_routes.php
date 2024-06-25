@@ -30,7 +30,11 @@ use App\Http\Controllers\GROUPHEALTHINSURANCE;
 
 Route::get('Employee/Benefits', [TaxFormController::class, 'Employee'])->name('Employee-Benefits.create');
 Route::get('Accounting/Form', [TaxFormController::class, 'Accounting'])->name('Accounting-Form.create');
+
 Route::get('Website/Form', [TaxFormController::class, 'Website'])->name('Website-Form.create');
+Route::post('Website/Form', [TaxFormController::class, 'WebsiteStore'])->name('Website-Form.WebsiteStore');
+Route::get('Website/Form/List', [TaxFormController::class, 'WebsiteList'])->name('Website-Form.WebsiteList');
+
 
 Route::get('Tax/Form', [TaxFormController::class, 'create'])->name('taxForm.create');
 Route::post('Tax/Form/Store', [TaxFormController::class, 'taxFormStore'])->name('taxForm.store');
@@ -63,7 +67,11 @@ Route::get('insurance/Icome', [InsuranceController::class, 'Icome'])->name('Icom
 
 Route::get('Team/Member', [TeamManageController::class, 'Member'])->name('Member.create');
 
+Route::get('Seo/list', [SeoController::class, 'SeoIndex'])->name('SeoIndex.List');
 Route::get('Seo/Website', [SeoController::class, 'Seo'])->name('Seo.create');
+Route::post('Seo/Website', [SeoController::class, 'SeoStore'])->name('Seo.SeoStore');
+
+
 Route::get('Quote/BioDataProposalform/BioData', [BioDataProposalform::class, 'BioData'])->name('BioData.index');
 Route::get('NonMedicalProposal/NonMedical', [NonMedicalProposal::class, 'NonMedical'])->name('NonMedical.index');
 Route::get('Group-Health-Insurance', [GROUPHEALTHINSURANCE::class, 'GROUPHEALTHINSURANCE'])->name('GROUPHEALTHINSURANCE.index');

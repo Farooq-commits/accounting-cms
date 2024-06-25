@@ -3,7 +3,7 @@
 
     
  <div class="content-wrapper">
-<form action="{{ url('Quotes/4')}}" method="Get" enctype="multipart/form-data">
+<form action="{{ url('Seo/Website')}}" method="Post" enctype="multipart/form-data">
 @csrf
 
     <div class="card my-2" id="cloneILPContainer">
