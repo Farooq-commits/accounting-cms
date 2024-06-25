@@ -91,9 +91,9 @@ class TaxFormController extends Controller
             'end_balance' => 'nullable|numeric',
             'funds_received_abroad' => 'nullable|numeric',
             // Validation rules for the asset arrays
-            'asset_type' => 'nullable|array',
-            'purchase_date' => 'nullable|array',
-            'asset_value' => 'nullable|array',
+            'asset_type' => 'required|array',
+            'purchase_date' => 'required|array',
+            'asset_value' => 'required|array',
             'asset_type.*' => 'nullable|string',
             'purchase_date.*' => 'nullable|date',
             'asset_value.*' => 'nullable|numeric',
