@@ -3,6 +3,9 @@
 namespace App\Http\Controllers;
 use App\Models\FbrTax;
 use App\Models\Asset;
+use App\Models\FbrBank;
+
+
 
 use Illuminate\Http\Request;
 
@@ -15,7 +18,9 @@ class TaxFormController extends Controller
     }
     
     public function taxDetail($id){
-        $taxForm = FbrTax::findOrFail($id);
+        // $taxForm = FbrTax::findOrFail($id);
+        $taxForm = FbrTax::with('fbrBank', 'assets', 'fbrLoans')->findOrFail($id);
+
         return view('tax_forms.taxDetailsShow',compact('taxForm'));
     }
 
@@ -85,15 +90,39 @@ class TaxFormController extends Controller
             'beginning_balance' => 'nullable|numeric',
             'end_balance' => 'nullable|numeric',
             'funds_received_abroad' => 'nullable|numeric',
+            // Validation rules for the asset arrays
+            'asset_type' => 'required|array',
+            'purchase_date' => 'required|array',
+            'asset_value' => 'required|array',
+            'asset_type.*' => 'nullable|string',
+            'purchase_date.*' => 'nullable|date',
+            'asset_value.*' => 'nullable|numeric',
         ]);
 
         // Create a new instance of your model and fill it with validated data
         $model = new FbrTax($validatedData);
         $model->save();
 
+        // Store the assets data
+        $assetTypes = $request->input('asset_type');
+        $purchaseDates = $request->input('purchase_date');
+        $assetValues = $request->input('asset_value');
+
+        for ($i = 0; $i < count($assetTypes); $i++) {
+            if (!empty($assetValues[$i])) {
+            Asset::create([
+                'fbr_tax_id' => $model->id,
+                'asset_value' => $assetValues[$i],
+                'purchase_date' => $purchaseDates[$i],
+                'asset_type' => $assetTypes[$i],
+                'timeLine' => 'Bought this Tax Year',
+            ]);
+            }
+        }
+
         $data = FbrTax::find($model->id);
-        // $data = $request->all();
-        return view('tax_forms.TaxForm2', compact('data')); // Replace with your desired route
+        $data2 = $request->all();
+        return view('tax_forms.TaxForm2', compact('data','data2')); // Replace with your desired route
     }
 
     

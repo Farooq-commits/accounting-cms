@@ -24,7 +24,7 @@
             <div class="card-body" id="step1" style="display: block">
 
                 <h4 class="card-title">Tax Form  </h4>
-                <p class="card-description">PART</p>
+                <p class="card-description">Info</p>
 
                 <br>
 

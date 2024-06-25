@@ -446,6 +446,100 @@
 
 </div></div>
 
+<div class="card my-2" id="cloneILPContainer">
+    <div class="card-body">
+
+        <h4 class="card-title">Assets Details </h4>
+         <p class="card-description"></p>
+
+         <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th><h6 class="card-title">Asset Value</h6></th>
+                    <th><h6 class="card-title">Purchase Date</h6></th>
+                    <th><h6 class="card-title">Asset Type</h6></th>
+                    <th><h6 class="card-title">TimeLine</h6></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach($taxForm->assets as $asset)
+                    <tr>
+                        <td>{{ $asset->asset_value }}</td>
+                        <td>{{ $asset->purchase_date }}</td>
+                        <td>{{ $asset->asset_type }}</td>
+                        <td>{{ $asset->timeLine }}</td>
+                    </tr>
+                @endforeach
+            </tbody>
+        </table>
+        
+
+ </div></div>
+ {{-- assets card end --}}
+
+ <div class="card my-2" id="cloneILPContainer">
+    <div class="card-body">
+
+        <h4 class="card-title">Bank Details </h4>
+         <p class="card-description"></p>
+
+         <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th><h6 class="card-title">TimeLine</h6></th>
+                    <th><h6 class="card-title">IBN</h6></th>
+                    <th><h6 class="card-title">Detail</h6></th>
+                    <th><h6 class="card-title">Balance</h6></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach($taxForm->fbrBank as $bank)
+                    <tr>
+                        <td>{{ $bank->timeLine }}</td>
+                        <td>{{ $bank->IBN }}</td>
+                        <td>{{ $bank->detail }}</td>
+                        <td>{{ $bank->Balance }}</td>
+                    </tr>
+                @endforeach
+            </tbody>
+        </table>
+        
+ </div></div>
+ {{-- Bank Card end --}}
+
+ <div class="card my-2" id="cloneILPContainer">
+    <div class="card-body">
+
+        <h4 class="card-title">Loan Details </h4>
+         <p class="card-description"></p>
+
+         <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th><h6 class="card-title">NIC</h6></th>
+                    <th><h6 class="card-title">Amount</h6></th>
+                    <th><h6 class="card-title">Detail</h6></th>
+                    <th><h6 class="card-title">Type</h6></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach($taxForm->fbrLoans as $loan)
+                    <tr>
+                        <td>{{ $loan->NIC }}</td>
+                        <td>{{ $loan->Amount }}</td>
+                        <td>{{ $loan->Detail }}</td>
+                        <td>{{ $loan->type }}</td>
+                    </tr>
+                @endforeach
+            </tbody>
+        </table>
+        
+
+ </div></div>
+ {{-- Loan card end --}}
+
+
+
 </form>
 
 

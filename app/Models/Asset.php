@@ -12,7 +12,8 @@ class Asset extends Model
         'fbr_tax_id',
         'asset_value',
         'purchase_date',
-        'asset_type'
+        'asset_type',
+        'timeLine',
     ];
 
     public function fbrTax()

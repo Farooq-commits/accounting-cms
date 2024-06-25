@@ -1,0 +1,33 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('fbr_loans', function (Blueprint $table) {
+            $table->id();
+            $table->unsignedBigInteger('fbr_tax_id');
+            $table->foreign('fbr_tax_id')->references('id')->on('fbr_taxes')->onDelete('cascade');
+            $table->string('NIC')->nullable();
+            $table->decimal('Amount', 15, 2)->nullable();
+            $table->text('Detail')->nullable();
+            $table->string('type')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('fbr_loans');
+    }
+};

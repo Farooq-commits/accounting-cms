@@ -12,6 +12,7 @@
                     <p class="card-description">  <code></code>
                     </p>
                     <div class="table-responsive">
+                      
                       <table class="table table-bordered">
                         <thead>
                           <tr>

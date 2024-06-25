@@ -408,7 +408,7 @@
             <h5>Assets Bought this Tax Year <span id="assetsBought"></span></h5>
         </div>
 
-        <h6 class="ml-2">Beginning Year Value: {{ $data['beginning_value']['0'] ?? '' }}</h6>
+        <h6 class="ml-2">Beginning Year Value: {{ $data2['beginning_value']['0'] ?? '' }}</h6>
 
         {{-- asset table --}}
     <div class="table-responsive">
@@ -423,12 +423,12 @@
               </thead>
 
             <tbody id="dynamicTable">
-                @if(!empty($data['asset_value']) && is_array($data['asset_value']))
-                @foreach($data['asset_value'] as $index => $value)
+                @if(!empty($data2['asset_value']) && is_array($data2['asset_value']))
+                @foreach($data2['asset_value'] as $index => $value)
                     <tr>
-                        <td><input type="number" value="{{ $data['asset_value'][$index] ?? '' }}" class="form-control" name="Assets[asset_value][]"></td>
-                        <td><input type="date" value="{{ $data['purchase_date'][$index] ?? '' }}" class="form-control" name="Assets[purchase_date][]"></td>
-                        <td><input type="text" value="{{ $data['asset_type'][$index] ?? '' }}" class="form-control" name="Assets[asset_type][]"></td>
+                        <td><input type="number" value="{{ $data2['asset_value'][$index] ?? '' }}" class="form-control" name="Assets[asset_value][]"></td>
+                        <td><input type="date" value="{{ $data2['purchase_date'][$index] ?? '' }}" class="form-control" name="Assets[purchase_date][]"></td>
+                        <td><input type="text" value="{{ $data2['asset_type'][$index] ?? '' }}" class="form-control" name="Assets[asset_type][]"></td>
                     </tr>
                 @endforeach
             @endif
@@ -455,12 +455,13 @@
 
  <tbody id="dynamicTable">
                 <tr>
-                    <td>Assets before 30-6-22</td>
+                    <td> <input hidden type="text" name="TimeLine[]" value="Assets before 30-6-22">
+                        Assets before 30-6-22</td>
                     <td>
-                        <input type="number" class="form-control" name="Assets[]">
+                        <input type="number" class="form-control" name="AssetsValue[]">
                     </td>
                     <td>
-                        <select class="form-control" id="TypeofAsset" name="TypeofAsset ">
+                        <select class="form-control" id="TypeofAsset" name="TypeofAsset[] ">
                             <option selected value="Select Option">Type of Asset </option>
                             <option value="Immovable Property">Immovable Property</option>
                             <option value="Vehicle">Vehicle</option>
@@ -468,7 +469,9 @@
                         </select>
                     </td>
                   
-                    <td> <input type="text" placeholder="Asset Details" class="form-control"></td>                      <td>
+                    {{-- <td> <input type="text" placeholder="Asset Details" class="form-control"></td>   --}}
+                    <td></td>
+                    <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Assets">Add More</button>
                     </td>
                 </tr>
@@ -494,11 +497,13 @@
                 </tr> --}}
 
                 <tr>
-                    <td>Assets Sold this year</td>
-                    <td>
-                        <input type="number" class="form-control" name="Assets3[]">
+                    <td>Assets Sold this year
+                        <input hidden type="text" name="TimeLine2[]" value="Assets Sold this year">
                     </td>
-                    <td><input type="number" class="form-control" name="Detals3[]"></td>
+                    <td>
+                        <input type="number" class="form-control" name="AssetsValue2[]">
+                    </td>
+                    <td><input type="text" class="form-control" name="TypeofAsset2[]"></td>
                     <td></td>
                     <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Assets3">Add More</button>
@@ -514,24 +519,26 @@
                     <td></td>
                     <td></td>
                 </tr>
+                
                 <tr>
                     <td>Bank Balance 1-7-22</td>
                     <td>
                         <input type="number" value="{{ $data['beginning_balance'] ?? '' }}" class="form-control" name="Bank[]">
                     </td>
-                    <td> <input type="text" placeholder="IBAN " class="form-control"></td>
-                    <td> <input type="text" placeholder="Detailed branch Address " class="form-control"></td>  
+                    <td> <input type="text" name="IBAN1[]" placeholder="IBAN " class="form-control"></td>
+                    <td> <input type="text" name="DetailBank[]" placeholder="Detailed branch Address " class="form-control"></td>  
                     <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Bank">Add More</button>
                     </td>
                 </tr>
+
                 <tr>
                     <td>Bank Balance 30-6-22</td>
                     <td>
                         <input type="number" value="{{ $data['end_balance'] ?? '' }}" class="form-control" name="Bank2[]">
                     </td>
-                    <td> <input type="text" placeholder="IBAN " class="form-control"></td>
-                    <td> <input type="text" placeholder="Detailed branch Address " class="form-control"></td>  
+                    <td> <input type="text" name="IBAN2[]" placeholder="IBAN " class="form-control"></td>
+                    <td> <input type="text" name="DetailBank2[]" placeholder="Detailed branch Address " class="form-control"></td>  
 
                     <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Bank2">Add More</button>
@@ -551,8 +558,8 @@
                     <td>
                         <input type="number" class="form-control" name="Loan[]">
                     </td>
-                    <td> <input type="text" placeholder="CNIC /NTN" class="form-control"></td>
-                    <td> <input type="text" placeholder="Name, other details" class="form-control"></td>                    <td>
+                    <td> <input type="text" name="LoanNic[]" placeholder="CNIC /NTN" class="form-control"></td>
+                    <td> <input type="text" name="LoanDetail[]" placeholder="Name, other details" class="form-control"></td>                    <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Loan">Add More</button>
                     </td>
                 </tr>
@@ -570,8 +577,8 @@
                     <td>
                         <input type="number" class="form-control" name="Loan2[]">
                     </td>
-                    <td> <input type="text" placeholder="CNIC /NTN" class="form-control"></td>
-                    <td> <input type="text" placeholder="Name, other details" class="form-control"></td>
+                    <td> <input type="text" name="LoanNic2[]" placeholder="CNIC /NTN" class="form-control"></td>
+                    <td> <input type="text" name="LoanDetail2[]" placeholder="Name, other details" class="form-control"></td>
 
                     <td>
                         <button type="button" class="btn btn-info mr-2 addMore" data-id="Loan2">Add More</button>

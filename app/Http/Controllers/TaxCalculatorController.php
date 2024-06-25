@@ -3,6 +3,11 @@
 namespace App\Http\Controllers;
 use App\Models\FbrTax;
 use App\Models\Asset;
+use App\Models\FbrBank;
+use App\Models\FbrLoan;
+
+
+
 use Illuminate\Http\Request;
 
 class TaxCalculatorController extends Controller
@@ -223,6 +228,109 @@ class TaxCalculatorController extends Controller
             'rental_no_held' => $validatedData2['RentalNoHeld'],
             'funds_received_abroad' => $validatedData2['AbroadFunds'],
         ]);
+
+           // Store the assets before 30-6-22
+           $AssetsValue = $request->input('AssetsValue');
+           $TimeLine = $request->input('TimeLine');
+           $TypeofAsset = $request->input('TypeofAsset');
+   
+           for ($i = 0; $i < count($AssetsValue); $i++) {
+            if (!empty($AssetsValue[$i])) {
+               Asset::create([
+                   'fbr_tax_id' => $validatedData2['id'],
+                   'asset_value' => $AssetsValue[$i],
+                //    'purchase_date' => $purchaseDates[$i],
+                   'asset_type' => $TypeofAsset[$i],
+                   'timeLine' => 'Assets before 30-6-22',
+               ]);
+            }
+           }
+
+             // Store the Assets Sold this year
+             $AssetsValue2 = $request->input('AssetsValue2');
+             $TimeLine2 = $request->input('TimeLine2');
+             $TypeofAsset2 = $request->input('TypeofAsset2');
+     
+             for ($i = 0; $i < count($AssetsValue2); $i++) {
+                if (!empty($AssetsValue2[$i])) {
+                    Asset::create([
+                        'fbr_tax_id' => $validatedData2['id'],
+                        'asset_value' => $AssetsValue2[$i],
+                        // 'purchase_date' => $purchaseDates[$i], 
+                        'asset_type' => $TypeofAsset2[$i],
+                        'timeLine' => 'Assets Sold this year',
+                    ]);
+                }
+            }
+
+            // Store the Bank Balance 1-7-22
+             $Bank = $request->input('Bank');
+             $DetailBank = $request->input('DetailBank');
+             $IBAN1 = $request->input('IBAN1');
+     
+             for ($i = 0; $i < count($Bank); $i++) {
+                if (!empty($Bank[$i])) {
+                    FbrBank::create([
+                        'fbr_tax_id' => $validatedData2['id'],
+                        'Balance' => $Bank[$i],
+                        'IBN' => $IBAN1[$i], 
+                        'detail' => $DetailBank[$i],
+                        'timeLine' => 'Bank Balance 1-7-22',
+                    ]);
+                }
+            }
+
+               // Store the Bank Balance 30-6-22
+               $Bank2 = $request->input('Bank2');
+               $DetailBank2 = $request->input('DetailBank2');
+               $IBAN2 = $request->input('IBAN2');
+       
+               for ($i = 0; $i < count($Bank2); $i++) {
+                  if (!empty($Bank2[$i])) {
+                      FbrBank::create([
+                          'fbr_tax_id' => $validatedData2['id'],
+                          'Balance' => $Bank2[$i],
+                          'IBN' => $IBAN2[$i], 
+                          'detail' => $DetailBank2[$i],
+                          'timeLine' => 'Bank Balance 30-6-22',
+                      ]);
+                  }
+              }
+
+        
+        // Store the Loan From
+        $Loan = $request->input('Loan');
+        $LoanNic = $request->input('LoanNic');
+        $LoanDetail = $request->input('LoanDetail');
+
+        for ($i = 0; $i < count($Loan); $i++) {
+         if (!empty($Loan[$i])) {
+            FbrLoan::create([
+                'fbr_tax_id' => $validatedData2['id'],
+                'Amount' => $Loan[$i],
+                'Detail' => $LoanDetail[$i],
+                'NIC' => $LoanNic[$i],
+                'type' => 'Loan From',
+            ]);
+         }
+        }
+
+             // Store the Loan to
+             $Loan2 = $request->input('Loan2');
+             $LoanNic2 = $request->input('LoanNic2');
+             $LoanDetail2 = $request->input('LoanDetail2');
+     
+             for ($i = 0; $i < count($Loan2); $i++) {
+              if (!empty($Loan2[$i])) {
+                 FbrLoan::create([
+                     'fbr_tax_id' => $validatedData2['id'],
+                     'Amount' => $Loan2[$i],
+                     'Detail' => $LoanDetail2[$i],
+                     'NIC' => $LoanNic2[$i],
+                     'type' => 'Loan To',
+                 ]);
+              }
+             }
 
 
         $salary = $validatedData['TotalSalary'];

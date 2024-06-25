@@ -18,6 +18,7 @@ return new class extends Migration
             $table->integer('asset_value')->nullable();
             $table->date('purchase_date')->nullable();
             $table->string('asset_type')->nullable();
+            $table->string('timeLine')->nullable();
             $table->timestamps();
         });
     }

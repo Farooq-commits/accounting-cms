@@ -486,14 +486,8 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BioDataProposalform/BioData') }}"> Bio Data Proposal </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Group-Health-Insurance') }}"> Group Health Insurance </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('NonMedicalProposal/NonMedical') }}"> Non Medical </a></li>
-
-
-
-
-
-              
-
       
+              
             </ul>
           </div>
         </li>
