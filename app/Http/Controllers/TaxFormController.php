@@ -5,6 +5,7 @@ use App\Models\FbrTax;
 use App\Models\Asset;
 use App\Models\FbrBank;
 use App\Models\WebsiteForm;
+use App\Models\EmployeeBenefit;
 
 
 
@@ -131,6 +132,48 @@ class TaxFormController extends Controller
     
     public function Employee(){
         return view('tax_forms.employee');
+    }
+    
+    public function EmployeeList(){
+        $data = EmployeeBenefit::all();
+        return view('tax_forms.employeeIndex',compact('data'));
+    }
+    
+  
+    public function EmployeeStore(Request $request)
+    {
+        // dd($request);
+        $request->validate([
+            'your_name' => 'required|string|max:255',
+            'your_email' => 'required|email|max:255',
+            'your_phone' => 'nullable|string|max:255',
+            'business_name' => 'nullable|string|max:255',
+            'business_phone' => 'nullable|string|max:255',
+            'your_position' => 'nullable|string|max:255',
+            'business_activity' => 'nullable|string|max:255',
+            'website_address' => 'nullable|string|max:255',
+            'business_email' => 'nullable|email|max:255',
+            'business_address' => 'nullable|string|max:255',
+            'annual_turnover' => 'nullable|string|max:255',
+            'number_of_employees' => 'nullable|integer',
+            'life_health_coverage' => 'nullable|string|max:3',
+            'retirement_pension_plans' => 'nullable|string|max:3',
+            'provident_fund_gratuity' => 'nullable|string|max:3',
+            'eobi_management' => 'nullable|string|max:3',
+            'payroll_management' => 'nullable|string|max:3',
+            'sales_tax_assistance' => 'nullable|string|max:3',
+            'accounting_assistance' => 'nullable|string|max:3',
+            'business_logo' => 'nullable|string|max:3',
+            'insurance_assistance' => 'nullable|string|max:3',
+            'business_email_professional' => 'nullable|string|max:3',
+            'website_need' => 'nullable|string|max:3',
+            'social_media_pages' => 'nullable|string|max:3',
+            'digital_marketing_assistance' => 'nullable|string|max:3',
+        ]);
+
+        EmployeeBenefit::create($request->all());
+
+        return redirect()->route('Employee-Benefits.create')->with('message', 'Employee Benefit information saved successfully.');
     }
     
     public function Accounting(){

@@ -29,6 +29,9 @@ use App\Http\Controllers\GROUPHEALTHINSURANCE;
 // routes here
 
 Route::get('Employee/Benefits', [TaxFormController::class, 'Employee'])->name('Employee-Benefits.create');
+Route::post('Employee/Benefits', [TaxFormController::class, 'EmployeeStore'])->name('Employee-Benefits.EmployeeStore');
+Route::get('Employee/Benefits/list', [TaxFormController::class, 'EmployeeList'])->name('Employee-Benefits.EmployeeList');
+
 Route::get('Accounting/Form', [TaxFormController::class, 'Accounting'])->name('Accounting-Form.create');
 
 Route::get('Website/Form', [TaxFormController::class, 'Website'])->name('Website-Form.create');
