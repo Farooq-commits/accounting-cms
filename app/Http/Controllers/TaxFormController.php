@@ -180,6 +180,11 @@ class TaxFormController extends Controller
         return view('tax_forms.Accounting');
     }
     
+    public function AccountingStore(Request $request){
+        dd($request);
+        return view('tax_forms.Accounting');
+    }
+    
     public function Website(){
         return view('tax_forms.Website');
     }

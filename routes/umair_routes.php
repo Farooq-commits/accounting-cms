@@ -33,6 +33,8 @@ Route::post('Employee/Benefits', [TaxFormController::class, 'EmployeeStore'])->n
 Route::get('Employee/Benefits/list', [TaxFormController::class, 'EmployeeList'])->name('Employee-Benefits.EmployeeList');
 
 Route::get('Accounting/Form', [TaxFormController::class, 'Accounting'])->name('Accounting-Form.create');
+Route::post('Accounting/Form', [TaxFormController::class, 'AccountingStore'])->name('Accounting-Form.AccountingStore');
+
 
 Route::get('Website/Form', [TaxFormController::class, 'Website'])->name('Website-Form.create');
 Route::post('Website/Form', [TaxFormController::class, 'WebsiteStore'])->name('Website-Form.WebsiteStore');

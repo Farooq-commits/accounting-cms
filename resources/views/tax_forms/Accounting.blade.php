@@ -3,7 +3,7 @@
 
 
 <div class="content-wrapper">
-    <form action="{{ url('Accounting/Form')}}" method="Get" enctype="multipart/form-data">
+    <form action="{{ url('Accounting/Form')}}" method="Post" enctype="multipart/form-data">
         @csrf
 
         <div class="card my-2">

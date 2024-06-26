@@ -7,6 +7,19 @@
 @csrf
 
     <div class="card my-2" >
+
+        @if ($errors->any())
+        <div class="col-md-12">
+            <div class="alert alert-danger">
+                <ul>
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        </div>
+    @endif
+
     <div class="card-body" id="Step1" style="display: block">
 
         <h4 class="card-title">Employee Benefits </h4>
