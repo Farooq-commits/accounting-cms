@@ -30,14 +30,14 @@
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="your_name">Your Name</label>
-                            <input required type="text" class="form-control" name="your_name" id="your_name">
+                            <input  type="text" class="form-control" name="your_name" id="your_name">
                         </div>
                     </div>
 
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="your_email">Your Email</label>
-                            <input required type="email" class="form-control" name="your_email" id="your_email">
+                            <input  type="email" class="form-control" name="your_email" id="your_email">
                         </div>
                     </div>
                     <div class="col-md-4">
