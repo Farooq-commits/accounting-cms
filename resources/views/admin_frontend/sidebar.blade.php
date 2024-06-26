@@ -479,6 +479,8 @@
 
               
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Accounting/Form') }}"> Accounting Form  </a></li>
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Accounting/list') }}"> Accounting Form List  </a></li>
+              
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Website/Form') }}"> Website Form  </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Website/Form/List') }}"> Website Form List </a></li>
               

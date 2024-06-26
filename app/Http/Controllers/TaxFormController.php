@@ -6,6 +6,7 @@ use App\Models\Asset;
 use App\Models\FbrBank;
 use App\Models\WebsiteForm;
 use App\Models\EmployeeBenefit;
+use App\Models\AccountingForm;
 
 
 
@@ -179,11 +180,50 @@ class TaxFormController extends Controller
     public function Accounting(){
         return view('tax_forms.Accounting');
     }
+
+        public function AccountingFormList()
+    {
+        $data = AccountingForm::all();
+        return view('tax_forms.accountList', compact('data'));
+    }
     
     public function AccountingStore(Request $request){
-        dd($request);
-        return view('tax_forms.Accounting');
+        // dd($request);
+         // Validate the incoming request data
+        $request->validate([
+            'your_name' => 'required|string|max:255',
+            'your_email' => 'required|string|email|max:255',
+            'your_phone' => 'nullable|string|max:255',
+            'business_name' => 'nullable|string|max:255',
+            'business_phone' => 'nullable|string|max:255',
+            'your_position' => 'nullable|string|max:255',
+            'business_activity' => 'nullable|string|max:255',
+            'website_address' => 'nullable|string|max:255',
+            'business_email' => 'nullable|string|max:255',
+            'business_address' => 'nullable|string|max:255',
+            'annual_turnover' => 'nullable|string|max:255',
+            'number_of_employees' => 'nullable|integer',
+            'number_of_invoices' => 'nullable|integer',
+            'number_of_receipts' => 'nullable|integer',
+            'estimated_transactions' => 'nullable|integer',
+            'accounting_system' => 'nullable|string|max:255',
+            'accounting_system_type' => 'nullable|string|max:255',
+            'payroll_management' => 'nullable|string|max:255',
+            'sales_tax' => 'nullable|string|max:255',
+            'employee_benefits' => 'nullable|string|max:255',
+            'business_logo' => 'nullable|string|max:255',
+            'insurance' => 'nullable|string|max:255',
+            'professional_business_email' => 'nullable|string|max:255',
+            'website' => 'nullable|string|max:255',
+            'social_media' => 'nullable|string|max:255',
+            'digital_marketing' => 'nullable|string|max:255',
+        ]);
+
+        AccountingForm::create($request->all());
+
+        return redirect()->route('Accounting-Form.create')->with('message', 'Form submitted successfully.');
     }
+
     
     public function Website(){
         return view('tax_forms.Website');

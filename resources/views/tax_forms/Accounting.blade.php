@@ -7,6 +7,17 @@
         @csrf
 
         <div class="card my-2">
+            @if ($errors->any())
+            <div class="col-md-12">
+                <div class="alert alert-danger">
+                    <ul>
+                        @foreach ($errors->all() as $error)
+                            <li>{{ $error }}</li>
+                        @endforeach
+                    </ul>
+                </div>
+            </div>
+        @endif
             <div class="card-body" id="Step1" style="display: block">
 
                 <h4 class="card-title">Accounting Form </h4>
@@ -19,13 +30,14 @@
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="your_name">Your Name</label>
-                            <input type="text" class="form-control" name="your_name" id="your_name">
+                            <input required type="text" class="form-control" name="your_name" id="your_name">
                         </div>
                     </div>
+
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="your_email">Your Email</label>
-                            <input type="email" class="form-control" name="your_email" id="your_email">
+                            <input required type="email" class="form-control" name="your_email" id="your_email">
                         </div>
                     </div>
                     <div class="col-md-4">
