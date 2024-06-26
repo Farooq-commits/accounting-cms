@@ -126,7 +126,12 @@ Route::get('Quote/CommercialTrailer/UtilityTrailer/part/1', [CommercialTrailer::
 Route::get('Quote/CommercialTrailer/WedgeTrailer/part/1', [CommercialTrailer::class, 'WedgeTrailer'])->name('WedgeTrailer.index');
 // 29/Jan/2024 => AgricultureTruck end
 Route::get('Quote/IndividualTaxForm/FBRTaxFilerInformation', [IndividualTaxFormController::class, 'FBRTaxFilerInformation'])->name('FBRTaxFilerInformation.index');
-Route::get('Quote/BusinessRegistrationforms/SoleProprietor ', [BusinessRegistrationformsController::class, 'SoleProprietor'])->name('SoleProprietor.index');
+
+Route::get('Quote/BusinessRegistrationforms/SoleProprietor', [BusinessRegistrationformsController::class, 'SoleProprietor'])->name('SoleProprietor.new');
+Route::post('Quote/BusinessRegistrationforms/SoleProprietor', [BusinessRegistrationformsController::class, 'SoleProprietorStore'])->name('SoleProprietor.store');
+Route::get('SoleProprietor/list', [BusinessRegistrationformsController::class, 'SoleProprietorList'])->name('SoleProprietor.list');
+
+
 Route::get('Quote/BusinessRegistrationforms/Partnership ', [BusinessRegistrationformsController::class, 'Partnership'])->name('Partnership.index');
 Route::get('Quote/BusinessRegistrationforms/AOP ', [BusinessRegistrationformsController::class, 'AOP'])->name('AOP.index');
 Route::get('Quote/BusinessRegistrationforms/SECP ', [BusinessRegistrationformsController::class, 'SECP'])->name('SECP.index');

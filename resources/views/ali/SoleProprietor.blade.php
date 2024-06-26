@@ -2,7 +2,7 @@
 @section('content')
 
 <div class="content-wrapper">
-    <form action="{{ url('Vehicle/quotes/2')}}" method="Get" enctype="multipart/form-data">
+    <form action="{{ url('Quote/BusinessRegistrationforms/SoleProprietor')}}" method="Post" enctype="multipart/form-data">
     @csrf
     
         <!-- ========== INSURED start =============== -->
@@ -252,7 +252,11 @@
     </div>
 </div>
 
-
+<br>
+<div class="col-12 grid-margin">
+    <button type="submit" class="btn btn-primary mr-2" >Submit </button> 
+ 
+ </div>
 
 
 
