@@ -7,6 +7,7 @@ use App\Models\FbrBank;
 use App\Models\WebsiteForm;
 use App\Models\EmployeeBenefit;
 use App\Models\AccountingForm;
+use App\Models\BusinessRegister;
 
 
 
@@ -278,6 +279,48 @@ class TaxFormController extends Controller
     }
 
 
+    
+    public function Business(){
+        return view('tax_forms.buisnessForm');
+    }
+    
+    public function BusinessStore(Request $request){
+        // dd($request);
+         // Validation
+         $validatedData = $request->validate([
+            'address_type' => 'required|string|max:255',
+            'unit' => 'nullable|string|max:255',
+            'complex_street' => 'nullable|string|max:255',
+            'area_locality' => 'nullable|string|max:255',
+            'district' => 'nullable|string|max:255',
+            'town' => 'nullable|string|max:255',
+            'city' => 'nullable|string|max:255',
+            'province' => 'nullable|string|max:255',
+            'postal_code' => 'nullable|string|max:255',
+            'telephone' => 'nullable|string|max:255',
+            'cell_phone' => 'nullable|string|max:255',
+            'fax' => 'nullable|string|max:255',
+            'email' => 'nullable|email|max:255',
+            'full_name' => 'required|string|max:255',
+            'nationality' => 'nullable|string|max:255',
+            'cnic_nicop' => 'nullable|string|max:255',
+            'passport_no' => 'nullable|string|max:255',
+            'relationship' => 'required|string|max:255',
+            'father_husband_name' => 'nullable|string|max:255',
+            'address' => 'nullable|string|max:255',
+            'res_city' => 'nullable|string|max:255',
+            'res_province' => 'nullable|string|max:255',
+            'country' => 'nullable|string|max:255',
+            'res_postal_code' => 'nullable|string|max:255',
+            'occupation' => 'nullable|string|max:255',
+            'ntn' => 'nullable|string|max:255',
+        ]);
 
+        // Store the validated data
+        // $businessRegister = BusinessRegister::create($validatedData);
+        BusinessRegister::create($validatedData);
+
+        return redirect()->route('Business.create')->with('message', 'Business Register data saved successfully.');
+    }
 
 }

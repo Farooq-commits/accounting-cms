@@ -490,6 +490,9 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/IndividualTaxForm/FBRTaxFilerInformation') }}"> Individual Tax Form </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/SoleProprietor') }}"> Sole Proprietor </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('SoleProprietor/list') }}"> Sole Proprietor List </a></li>
+              
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Business/Form') }}"> Business Registration </a></li>
+
 
               
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/Partnership') }}"> Partnership </a></li>
