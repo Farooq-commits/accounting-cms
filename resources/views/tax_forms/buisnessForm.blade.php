@@ -36,43 +36,59 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="full_name">Your Full Name</label>
-                    <input type="text" name="full_name" id="full_name" class="form-control" required>
+                    <input type="text" name="full_name" id="full_name" class="form-control" >
                 </div>
             </div>
             <!-- Cell Number -->
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="cell_number">Your Cell Number</label>
-                    <input type="number" name="cell_number" id="cell_number" class="form-control" required>
+                    <input type="number" name="cell_number" id="cell_number" class="form-control" >
                 </div>
             </div>
             <!-- Service Provider -->
-            <div class="col-md-4">
+            {{-- <div class="col-md-4">
                 <div class="form-group">
                     <label>Service Provider</label>
                     <div class="d-flex">
                         <div class="form-check mr-2">
-                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_yes" value="yes" required>
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_yes" value="yes" >
                             <label class="form-check-label" for="service_provider_yes">
                                 Yes
                             </label>
                         </div>
                         <div class="form-check">
-                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_no" value="no" required>
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_no" value="no" >
                             <label class="form-check-label" for="service_provider_no">
                                 No
                             </label>
                         </div>
                     </div>
                 </div>
+            </div> --}}
+
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="province">Service Provider</label>
+                    <select name="service_provider" id="service_provider" class="form-control" >
+                        <option value="" disabled selected>Select Province</option>
+                        <option value="Jazz">Jazz</option>
+                        <option value="Telenor">Telenor</option>
+                        <option value="Ufone">Ufone Pakhtunkhwa</option>
+                        <option value="Warid">Warid</option>
+                        <option value="Zong">Zong</option>
+                    </select>
+                </div>
             </div>
+
+
         </div>
         <div class="row">
             <!-- Email -->
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="email">Your Email</label>
-                    <input type="email" name="email" id="email" class="form-control" required>
+                    <input type="email" name="email" id="email" class="form-control" >
                 </div>
             </div>
             <!-- Type of Business -->
@@ -117,21 +133,21 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="name_1">Name 1</label>
-                        <input type="text" name="name_1" id="name_1" class="form-control" required>
+                        <input type="text" name="name_1" id="name_1" class="form-control" >
                     </div>
                 </div>
                 <!-- Name 2 -->
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="name_2">Name 2</label>
-                        <input type="text" name="name_2" id="name_2" class="form-control" required>
+                        <input type="text" name="name_2" id="name_2" class="form-control" >
                     </div>
                 </div>
                 <!-- Name 3 -->
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="name_3">Name 3</label>
-                        <input type="text" name="name_3" id="name_3" class="form-control" required>
+                        <input type="text" name="name_3" id="name_3" class="form-control" >
                     </div>
                 </div>
             </div>
@@ -142,7 +158,9 @@
 
             <br>
             <div class="col-12 grid-margin">
+                <button type="button" id="btn12" class="btn btn-info mr-2">Back </button>
                 <button type="button" id="btn2" class="btn btn-primary mr-2">Next </button>
+
             </div>
 
         </div>
@@ -162,22 +180,24 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="business_cell_number">Business Cell Number</label>
-                        <input type="number" name="business_cell_number" id="business_cell_number" class="form-control" required>
+                        <input type="number" name="business_cell_number" id="business_cell_number" class="form-control" >
                     </div>
                 </div>
             
                 <!-- Service Provider -->
+         
+
                 <div class="col-md-4">
                     <div class="form-group">
-                        <label>Service Provider</label>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_yes" value="yes" required>
-                            <label class="form-check-label" for="service_provider_yes">Yes</label>
-                        </div>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_no" value="no" required>
-                            <label class="form-check-label" for="service_provider_no">No</label>
-                        </div>
+                        <label for="province">Service Provider</label>
+                        <select name="service_provider2" id="service_provider2" class="form-control" >
+                            <option value="" disabled selected>Select Province</option>
+                            <option value="Jazz">Jazz</option>
+                            <option value="Telenor">Telenor</option>
+                            <option value="Ufone">Ufone Pakhtunkhwa</option>
+                            <option value="Warid">Warid</option>
+                            <option value="Zong">Zong</option>
+                        </select>
                     </div>
                 </div>
             
@@ -185,7 +205,7 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="business_address">Business Address</label>
-                        <input type="text" name="business_address" id="business_address" class="form-control" required>
+                        <input type="text" name="business_address" id="business_address" class="form-control" >
                     </div>
                 </div>
             </div>
@@ -195,7 +215,7 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="city">City</label>
-                        <input type="text" name="city" id="city" class="form-control" required>
+                        <input type="text" name="city" id="city" class="form-control" >
                     </div>
                 </div>
             
@@ -203,7 +223,7 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="province">Province</label>
-                        <select name="province" id="province" class="form-control" required>
+                        <select name="province" id="province" class="form-control" >
                             <option value="" disabled selected>Select Province</option>
                             <option value="punjab">Punjab</option>
                             <option value="sindh">Sindh</option>
@@ -218,7 +238,7 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="postal_code">Postal Code</label>
-                        <input type="number" name="postal_code" id="postal_code" class="form-control" required>
+                        <input type="number" name="postal_code" id="postal_code" class="form-control" >
                     </div>
                 </div>
             </div>
@@ -229,11 +249,11 @@
                     <div class="form-group">
                         <label>Is this office address?</label>
                         <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_yes" value="yes" required>
-                            <label class="form-check-label" for="is_office_address_yes">Yes</label>
+                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_yes" value="Rented" >
+                            <label class="form-check-label" for="is_office_address_yes">Rented</label>
                         </div>
                         <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_no" value="no" required>
+                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_no" value="Owned" >
                             <label class="form-check-label" for="is_office_address_no">No</label>
                         </div>
                     </div>
@@ -246,6 +266,7 @@
 
             <br>
             <div class="col-12 grid-margin">
+                <button type="button" id="btn13" class="btn btn-info mr-2">Back </button>
                 <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
             </div>
 
@@ -263,44 +284,61 @@
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_name_cnic">Name just as in CNIC</label>
-                            <input type="text" class="form-control" id="partner_name_cnic" name="partner_name_cnic" required>
+                            <input type="text" class="form-control" id="partner_name_cnic" name="partner_name_cnic" >
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_cnic">CNIC</label>
-                            <input type="number" class="form-control" id="partner_cnic" name="partner_cnic" required>
+                            <input type="number" class="form-control" id="partner_cnic" name="partner_cnic" >
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_phone">Phone</label>
-                            <input type="number" class="form-control" id="partner_phone" name="partner_phone" required>
+                            <input type="number" class="form-control" id="partner_phone" name="partner_phone" >
                         </div>
                     </div>
                 </div>
                 <div class="row">
-                    <div class="col-md-4">
+
+                    {{-- <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_service_provider">Service Provider</label>
-                            <input type="text" class="form-control" id="partner_service_provider" name="partner_service_provider" required>
+                            <input type="text" class="form-control" id="partner_service_provider" name="partner_service_provider" >
+                        </div>
+                    </div> --}}
+
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="province">Service Provider</label>
+                            <select name="partner_service_provider" id="partner_service_provider" class="form-control" >
+                                <option value="" disabled selected>Select Province</option>
+                                <option value="Jazz">Jazz</option>
+                                <option value="Telenor">Telenor</option>
+                                <option value="Ufone">Ufone Pakhtunkhwa</option>
+                                <option value="Warid">Warid</option>
+                                <option value="Zong">Zong</option>
+                            </select>
                         </div>
                     </div>
+
+
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_ownership_percent">Percent of Ownership</label>
-                            <input type="text" class="form-control" id="partner_ownership_percent" name="partner_ownership_percent" required>
+                            <input type="text" class="form-control" id="partner_ownership_percent" name="partner_ownership_percent" >
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="form-group">
                             <label>This number is on this CNIC</label>
                             <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_yes" value="yes" required>
+                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_yes" value="yes" >
                                 <label class="form-check-label" for="partner_number_on_cnic_yes">Yes</label>
                             </div>
                             <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_no" value="no" required>
+                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_no" value="no" >
                                 <label class="form-check-label" for="partner_number_on_cnic_no">No</label>
                             </div>
                         </div>
@@ -310,7 +348,7 @@
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_address">Address</label>
-                            <input type="text" class="form-control" id="partner_address" name="partner_address" required>
+                            <input type="text" class="form-control" id="partner_address" name="partner_address" >
                         </div>
                     </div>
                     <div class="col-md-4">
@@ -322,17 +360,25 @@
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_city">City</label>
-                            <input type="text" class="form-control" id="partner_city" name="partner_city" required>
+                            <input type="text" class="form-control" id="partner_city" name="partner_city" >
                         </div>
                     </div>
                 </div>
                 <div class="row">
+
                     <div class="col-md-4">
                         <div class="form-group">
-                            <label for="partner_province">Province</label>
-                            <input type="text" class="form-control" id="partner_province" name="partner_province" required>
+                            <label for="province">Province</label>
+                            <select name="partner_province" id="partner_province" class="form-control" >
+                                <option value="" disabled selected>Select Province</option>
+                                <option value="punjab">Punjab</option>
+                                <option value="sindh">Sindh</option>
+                                <option value="kpk">Khyber Pakhtunkhwa</option>
+                                <option value="balochistan">Balochistan</option>
+                            </select>
                         </div>
                     </div>
+
                     <div class="col-md-4">
                         <div class="form-group">
                             <label for="partner_postal_code">Postal Code</label>
@@ -347,6 +393,7 @@
     
                 <br>
                 <div class="col-12 grid-margin">
+                    <button type="button" id="btn14" class="btn btn-info mr-2">Back </button>
                     <button type="submit" id="btn4" class="btn btn-primary mr-2">Submit </button>
                 </div>
     
@@ -369,9 +416,24 @@
             $("#Step2").hide();
             $("#Step3").show();
         });
+
         $("#btn3").click(function() {
             $("#Step3").hide();
             $("#Step4").show();
+        });
+
+        // back 
+        $("#btn12").click(function() {
+            $("#Step1").show();
+            $("#Step2").hide();
+        });
+        $("#btn13").click(function() {
+            $("#Step2").show();
+            $("#Step3").hide();
+        });
+        $("#btn14").click(function() {
+            $("#Step3").show();
+            $("#Step4").hide();
         });
 
     });

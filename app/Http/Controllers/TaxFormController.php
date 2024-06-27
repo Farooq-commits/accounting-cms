@@ -298,6 +298,7 @@ class TaxFormController extends Controller
             'name_3' => 'nullable|string|max:255',
             'business_cell_number' => 'nullable|string|max:20',
             'service_provider' => 'nullable|string|max:255',
+            'service_provider2' => 'nullable|string|max:255',
             'business_address' => 'nullable|string|max:255',
             'city' => 'nullable|string|max:255',
             'province' => 'nullable|string|max:255',

@@ -23,6 +23,7 @@ return new class extends Migration
             $table->string('name_3')->nullable();
             $table->string('business_cell_number')->nullable();
             $table->string('service_provider')->nullable();
+            $table->string('service_provider2')->nullable();
             $table->string('business_address')->nullable();
             $table->string('city')->nullable();
             $table->string('province')->nullable();

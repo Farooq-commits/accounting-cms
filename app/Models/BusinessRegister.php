@@ -19,6 +19,7 @@ class BusinessRegister extends Model
         'name_3',
         'business_cell_number',
         'service_provider',
+        'service_provider2',
         'business_address',
         'city',
         'province',
