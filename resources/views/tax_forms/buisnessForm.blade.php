@@ -254,7 +254,7 @@
                         </div>
                         <div class="form-check form-check-inline">
                             <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_no" value="Owned" >
-                            <label class="form-check-label" for="is_office_address_no">No</label>
+                            <label class="form-check-label" for="is_office_address_no">Owned</label>
                         </div>
                     </div>
                 </div>
