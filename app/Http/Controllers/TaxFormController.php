@@ -284,6 +284,11 @@ class TaxFormController extends Controller
         return view('tax_forms.buisnessForm');
     }
     
+    public function BusinessList(){
+        $data = BusinessRegister::all();
+        return view('tax_forms.businessList',compact('data'));
+    }
+    
     public function BusinessStore(Request $request){
         // dd($request);
          // Validation

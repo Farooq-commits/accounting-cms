@@ -71,10 +71,10 @@
                 <div class="form-group">
                     <label for="province">Service Provider</label>
                     <select name="service_provider" id="service_provider" class="form-control" >
-                        <option value="" disabled selected>Select Province</option>
+                        <option value="" disabled selected>Select Provider</option>
                         <option value="Jazz">Jazz</option>
                         <option value="Telenor">Telenor</option>
-                        <option value="Ufone">Ufone Pakhtunkhwa</option>
+                        <option value="Ufone">Ufone</option>
                         <option value="Warid">Warid</option>
                         <option value="Zong">Zong</option>
                     </select>
@@ -191,10 +191,10 @@
                     <div class="form-group">
                         <label for="province">Service Provider</label>
                         <select name="service_provider2" id="service_provider2" class="form-control" >
-                            <option value="" disabled selected>Select Province</option>
+                            <option value="" disabled selected>Select Provider</option>
                             <option value="Jazz">Jazz</option>
                             <option value="Telenor">Telenor</option>
-                            <option value="Ufone">Ufone Pakhtunkhwa</option>
+                            <option value="Ufone">Ufone</option>
                             <option value="Warid">Warid</option>
                             <option value="Zong">Zong</option>
                         </select>
@@ -313,10 +313,10 @@
                         <div class="form-group">
                             <label for="province">Service Provider</label>
                             <select name="partner_service_provider" id="partner_service_provider" class="form-control" >
-                                <option value="" disabled selected>Select Province</option>
+                                <option value="" disabled selected>Select Provider</option>
                                 <option value="Jazz">Jazz</option>
                                 <option value="Telenor">Telenor</option>
-                                <option value="Ufone">Ufone Pakhtunkhwa</option>
+                                <option value="Ufone">Ufone</option>
                                 <option value="Warid">Warid</option>
                                 <option value="Zong">Zong</option>
                             </select>

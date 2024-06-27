@@ -38,6 +38,7 @@ Route::get('Accounting/list', [TaxFormController::class, 'AccountingFormList'])-
 
 Route::get('Business/Form', [TaxFormController::class, 'Business'])->name('Business.create');
 Route::post('Business/Form', [TaxFormController::class, 'BusinessStore'])->name('Business.store');
+Route::get('Business/list', [TaxFormController::class, 'BusinessList'])->name('Business.list');
 
 
 

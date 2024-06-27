@@ -492,7 +492,8 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('SoleProprietor/list') }}"> Sole Proprietor List </a></li>
               
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Business/Form') }}"> Business Registration </a></li>
-
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Business/list') }}"> Business Registration List </a></li>
+              
 
               
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Quote/BusinessRegistrationforms/Partnership') }}"> Partnership </a></li>
