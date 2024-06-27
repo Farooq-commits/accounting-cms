@@ -6,8 +6,8 @@
 <form action="{{ url('Business/Form')}}" method="Post" enctype="multipart/form-data">
 @csrf
 
-    <div class="card my-2" id="cloneILPContainer">
-    <div class="card-body">
+    <div class="card my-2" >
+
         @if ($errors->any())
         <div class="col-md-12">
             <div class="alert alert-danger">
@@ -20,147 +20,362 @@
         </div>
     @endif
 
-        <h4 class="card-title">Business Registration </h4>
-         <p class="card-description"></p>
+    <div class="card-body" id="Step1" style="display: block">
+
+        <h4 class="card-title">Business Registration</h4>
 
           <br>
-          <div class="row">
-            <div class="col-md-4">
-                <div class="form-group">
-                    <label for="address_type">Address Type</label>
-                    <select id="address_type" name="address_type" class="form-control">
-                        <option value="home">Home</option>
-                        <option value="office">Office</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="unit">Unit</label>
-                    <input type="text" id="unit" name="unit" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="complex_street">Complex/Street</label>
-                    <input type="text" id="complex_street" name="complex_street" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="area_locality">Area/Locality</label>
-                    <input type="text" id="area_locality" name="area_locality" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="district">District</label>
-                    <input type="text" id="district" name="district" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="town">Town</label>
-                    <input type="text" id="town" name="town" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="city">City</label>
-                    <input type="text" id="city" name="city" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="province">Province</label>
-                    <input type="text" id="province" name="province" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="postal_code">Postal Code</label>
-                    <input type="text" id="postal_code" name="postal_code" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="telephone">Telephone</label>
-                    <input type="text" id="telephone" name="telephone" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="cell_phone">Cell Phone</label>
-                    <input type="text" id="cell_phone" name="cell_phone" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="fax">Fax</label>
-                    <input type="text" id="fax" name="fax" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" class="form-control">
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="form-group">
-                    <label for="full_name">Name and Surname (Present and Former) In Full</label>
-                    <input type="text" id="full_name" name="full_name" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="nationality">Nationality (With Former Nationality and Nationality of the Origin If different)</label>
-                    <input type="text" id="nationality" name="nationality" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="cnic_nicop">CNIC/NICOP (Pakistani National)</label>
-                    <input type="text" id="cnic_nicop" name="cnic_nicop" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="passport_no">Passport No (In Case of Foreigner)</label>
-                    <input type="text" id="passport_no" name="passport_no" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="relationship">Relationship</label>
-                    <select id="relationship" name="relationship" class="form-control">
-                        <option value="self">Self</option>
-                        <option value="father">Father</option>
-                        <option value="mother">Mother</option>
-                        <option value="spouse">Spouse</option>
-                        <option value="sibling">Sibling</option>
-                        <option value="child">Child</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="father_husband_name">Father / Husband Name in Full</label>
-                    <input type="text" id="father_husband_name" name="father_husband_name" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="address">Residential Address / Registered Office Address or Principal Office</label>
-                    <input type="text" id="address" name="address" class="form-control">
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="form-group">
-                    <label for="res_city">City</label>
-                    <input type="text" id="res_city" name="res_city" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="res_province">Province</label>
-                    <input type="text" id="res_province" name="res_province" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="country">Country</label>
-                    <input type="text" id="country" name="country" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="res_postal_code">Postal Code</label>
-                    <input type="text" id="res_postal_code" name="res_postal_code" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="occupation">Occupation</label>
-                    <input type="text" id="occupation" name="occupation" class="form-control">
-                </div>
-                <div class="form-group">
-                    <label for="ntn">NTN (National Tax No.)</label>
-                    <input type="text" id="ntn" name="ntn" class="form-control">
-                </div>
-            </div>
-   
         
+        <!-- Personal and Business Information Section -->
+        <div class="row" id="personal-business-info-section">
+           
+
         </div>
+        <div class="row">
+            <!-- Full Name -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="full_name">Your Full Name</label>
+                    <input type="text" name="full_name" id="full_name" class="form-control" required>
+                </div>
+            </div>
+            <!-- Cell Number -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="cell_number">Your Cell Number</label>
+                    <input type="number" name="cell_number" id="cell_number" class="form-control" required>
+                </div>
+            </div>
+            <!-- Service Provider -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label>Service Provider</label>
+                    <div class="d-flex">
+                        <div class="form-check mr-2">
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_yes" value="yes" required>
+                            <label class="form-check-label" for="service_provider_yes">
+                                Yes
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_no" value="no" required>
+                            <label class="form-check-label" for="service_provider_no">
+                                No
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <!-- Email -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" name="email" id="email" class="form-control" required>
+                </div>
+            </div>
+            <!-- Type of Business -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="type_of_business">Type of Business</label>
+                    <input type="text" name="type_of_business" id="type_of_business" class="form-control">
+                </div>
+            </div>
+            <!-- Start Up Capital -->
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="start_up_capital">Start Up Capital</label>
+                    <input type="number" name="start_up_capital" id="start_up_capital" class="form-control">
+                </div>
+            </div>
+        </div>
+        
+
+
+
+        
+
 
 <br>
 <div class="col-12 grid-margin">
-    <button type="submit" class="btn btn-primary mr-2" >Submit </button> 
- 
- </div>
+    <button type="button" id="btn1" class="btn btn-primary mr-2">Next </button>
+</div>
 
 
-</div></div>
+    </div></div>
+
+    {{-- step2 card --}}
+    <div class="card" id="Step2" style="display: none">
+        <div class="card-body">
+            <h4 class="card-title">Step 2</h4>
+            <p class="card-description">Please list 3 Business Names in order of priority to check name availability  </p>
+
+            <!-- Business Activity Section -->
+            <div class="row">
+                <!-- Name 1 -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="name_1">Name 1</label>
+                        <input type="text" name="name_1" id="name_1" class="form-control" required>
+                    </div>
+                </div>
+                <!-- Name 2 -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="name_2">Name 2</label>
+                        <input type="text" name="name_2" id="name_2" class="form-control" required>
+                    </div>
+                </div>
+                <!-- Name 3 -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="name_3">Name 3</label>
+                        <input type="text" name="name_3" id="name_3" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+            
+
+
+
+
+            <br>
+            <div class="col-12 grid-margin">
+                <button type="button" id="btn2" class="btn btn-primary mr-2">Next </button>
+            </div>
+
+        </div>
+    </div>
+    {{-- step2 card end --}}
+
+
+
+    {{-- step3 card --}}
+       <div class="card" id="Step3" style="display: none">
+        <div class="card-body">
+            <h4 class="card-title">Step 3</h4>
+            {{-- <p class="card-description"> </p> --}}
+
+            <div class="row">
+                <!-- Business Cell Number -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="business_cell_number">Business Cell Number</label>
+                        <input type="number" name="business_cell_number" id="business_cell_number" class="form-control" required>
+                    </div>
+                </div>
+            
+                <!-- Service Provider -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Service Provider</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_yes" value="yes" required>
+                            <label class="form-check-label" for="service_provider_yes">Yes</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="service_provider" id="service_provider_no" value="no" required>
+                            <label class="form-check-label" for="service_provider_no">No</label>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Business Address -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="business_address">Business Address</label>
+                        <input type="text" name="business_address" id="business_address" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- City -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" name="city" id="city" class="form-control" required>
+                    </div>
+                </div>
+            
+                <!-- Province -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="province">Province</label>
+                        <select name="province" id="province" class="form-control" required>
+                            <option value="" disabled selected>Select Province</option>
+                            <option value="punjab">Punjab</option>
+                            <option value="sindh">Sindh</option>
+                            <option value="kpk">Khyber Pakhtunkhwa</option>
+                            <option value="balochistan">Balochistan</option>
+                        </select>
+                    </div>
+                </div>
+                
+            
+                <!-- Postal Code -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label for="postal_code">Postal Code</label>
+                        <input type="number" name="postal_code" id="postal_code" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Is this office address -->
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Is this office address?</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_yes" value="yes" required>
+                            <label class="form-check-label" for="is_office_address_yes">Yes</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="is_office_address" id="is_office_address_no" value="no" required>
+                            <label class="form-check-label" for="is_office_address_no">No</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+
+
+
+            <br>
+            <div class="col-12 grid-margin">
+                <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
+            </div>
+
+        </div>
+    </div>
+    {{-- step3 card end --}}
+
+    {{-- step4 card --}}
+        <div class="card" id="Step4" style="display: none">
+            <div class="card-body">
+                <h4 class="card-title">Step 4</h4>
+                <p class="card-description">Owner/Director/Partner Info </p>
+    
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_name_cnic">Name just as in CNIC</label>
+                            <input type="text" class="form-control" id="partner_name_cnic" name="partner_name_cnic" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_cnic">CNIC</label>
+                            <input type="number" class="form-control" id="partner_cnic" name="partner_cnic" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_phone">Phone</label>
+                            <input type="number" class="form-control" id="partner_phone" name="partner_phone" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_service_provider">Service Provider</label>
+                            <input type="text" class="form-control" id="partner_service_provider" name="partner_service_provider" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_ownership_percent">Percent of Ownership</label>
+                            <input type="text" class="form-control" id="partner_ownership_percent" name="partner_ownership_percent" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label>This number is on this CNIC</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_yes" value="yes" required>
+                                <label class="form-check-label" for="partner_number_on_cnic_yes">Yes</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="partner_number_on_cnic" id="partner_number_on_cnic_no" value="no" required>
+                                <label class="form-check-label" for="partner_number_on_cnic_no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_address">Address</label>
+                            <input type="text" class="form-control" id="partner_address" name="partner_address" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_address_line2">Address Line 2</label>
+                            <input type="text" class="form-control" id="partner_address_line2" name="partner_address_line2">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_city">City</label>
+                            <input type="text" class="form-control" id="partner_city" name="partner_city" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_province">Province</label>
+                            <input type="text" class="form-control" id="partner_province" name="partner_province" required>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label for="partner_postal_code">Postal Code</label>
+                            <input type="number" class="form-control" id="partner_postal_code" name="partner_postal_code" required>
+                        </div>
+                    </div>
+                </div>
+                
+    
+    
+    
+    
+                <br>
+                <div class="col-12 grid-margin">
+                    <button type="submit" id="btn4" class="btn btn-primary mr-2">Submit </button>
+                </div>
+    
+            </div>
+        </div>
+        {{-- step4 card end --}}
+
+
 </form>
-
 <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
 
+<script>
+    $(document).ready(function() {
+        $("#btn1").click(function() {
+            $("#Step1").hide();
+            $("#Step2").show();
+        });
+
+        $("#btn2").click(function() {
+            $("#Step2").hide();
+            $("#Step3").show();
+        });
+        $("#btn3").click(function() {
+            $("#Step3").hide();
+            $("#Step4").show();
+        });
+
+    });
+</script>
 
 
 @endsection
