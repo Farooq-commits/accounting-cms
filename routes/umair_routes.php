@@ -170,7 +170,19 @@ Route::post('Tax/FBR', [TaxCalculatorController::class, 'Transfer']);
 
 
 
+// pak accountion code shift
+Route::get('Freelancer/Registration', [FreelancerController::class, 'Registration'])->name('Registration.create');
+Route::get('PSEB', [FreelancerController::class, 'PSEB'])->name('PSEB.create');
+Route::get('PSEB/Company', [FreelancerController::class, 'PSEBCompany'])->name('PSEBCompany.create');
 
+// chamber
+
+Route::get('Chamber/Federal', [ChamberController::class, 'Federal'])->name('Federal.create');
+Route::get('Chamber/Karachi', [ChamberController::class, 'Karachi'])->name('Karachi.create');
+Route::get('Chamber/Lahore', [ChamberController::class, 'Lahore'])->name('Lahore.create');
+Route::get('Chamber/Pishawar', [ChamberController::class, 'Pishawar'])->name('Pishawar.create');
+Route::get('Chamber/Quetta', [ChamberController::class, 'Quetta'])->name('Quetta.create');
+// chamber end
 
 
 

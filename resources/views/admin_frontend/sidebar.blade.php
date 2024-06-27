@@ -503,6 +503,21 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Group-Health-Insurance') }}"> Group Health Insurance </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('NonMedicalProposal/NonMedical') }}"> Non Medical </a></li>
       
+              <li class="nav-item"><a class="nav-link" href="{{ URL::to('Chamber/Federal') }}">Federal</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ URL::to('Chamber/Karachi') }}">Karachi</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="{{ URL::to('Chamber/Lahore') }}">Lahore</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="{{ URL::to('Chamber/Pishawar') }}">Pishawar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="{{ URL::to('Chamber/Quetta') }}">Quetta</a>
+            </li>
+
+            <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Freelancer/Registration') }}"> Freelancer </a></li>
+            <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('PSEB') }}"> Call Centre </a></li>
+            <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('PSEB/Company') }}"> Company </a></li>
               
             </ul>
           </div>
