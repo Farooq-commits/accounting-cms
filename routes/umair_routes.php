@@ -22,6 +22,9 @@ use App\Http\Controllers\TaxFormController;
 use App\Http\Controllers\BioDataProposalform;
 use App\Http\Controllers\NonMedicalProposal;
 use App\Http\Controllers\GROUPHEALTHINSURANCE;
+use App\Http\Controllers\ChamberController;
+use App\Http\Controllers\FreelancerController;
+
 
 
 
