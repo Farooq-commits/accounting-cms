@@ -1062,67 +1062,79 @@
             $('#incomeContainer').append(newIncomeDiv);
         });
 
-        $('#calculate').click(function() {
-            var totalIncome = 0;
-            var totalTax = 0;
-            var totalWithheld = 0;
 
-            $('.incomeDiv').each(function() {
-                var income = parseFloat($(this).find('.income').val());
-                var type = $(this).find('.type').val();
-                var withheld = parseFloat($(this).find('.withheld').val());
-                var taxAmount = 0;
 
-                if (!isNaN(income)) {
-                    if (type == 'salary') {
-                        taxAmount = calculateTax(income);
-                    } 
-                    else if (type == 'Business') {
-                        taxAmount = BusinessInflow(income);
-                    } 
-                    else if (type == 'freelanceNon') {
-                        taxAmount = BusinessInflow(income)*2;
-                    } 
-                    else if (type == 'RentalNon') {
-                        taxAmount = RentalNonInflow(income);
-                    } 
-                    else if (type == 'RentalAg') {
-                        taxAmount = RentalAgInflow(income);
-                    } 
-                    else {
-                        var taxRate = parseFloat(type);
-                        if (!isNaN(taxRate)) {
-                            taxAmount = (income * taxRate) / 100;
-                        }
-                    }
+//    new function add
+function calculateTaxDetails() {
+        var totalIncome = 0;
+        var totalTax = 0;
+        var totalWithheld = 0;
 
-                    $(this).find('.taxAmount').text('Tax: ' + taxAmount.toFixed(2));
+        $('.incomeDiv').each(function() {
+            var income = parseFloat($(this).find('.income').val());
+            var type = $(this).find('.type').val();
+            var withheld = parseFloat($(this).find('.withheld').val());
+            var taxAmount = 0;
 
-                    totalIncome += income;
-                    totalTax += taxAmount;
-
-                    if (!isNaN(withheld)) {
-                        totalWithheld += withheld;
+            if (!isNaN(income)) {
+                if (type == 'salary') {
+                    taxAmount = calculateTax(income);
+                } 
+                else if (type == 'Business') {
+                    taxAmount = BusinessInflow(income);
+                } 
+                else if (type == 'freelanceNon') {
+                    taxAmount = BusinessInflow(income) * 2;
+                } 
+                else if (type == 'RentalNon') {
+                    taxAmount = RentalNonInflow(income);
+                } 
+                else if (type == 'RentalAg') {
+                    taxAmount = RentalAgInflow(income);
+                } 
+                else {
+                    var taxRate = parseFloat(type);
+                    if (!isNaN(taxRate)) {
+                        taxAmount = (income * taxRate) / 100;
                     }
                 }
-            });
 
-            $('#totalIncome').text(totalIncome.toFixed(2));
-            $('#totalTax').text(totalTax.toFixed(2));
+                $(this).find('.taxAmount').text('Tax: ' + taxAmount.toFixed(2));
 
-            var taxDifference = totalWithheld - totalTax;
-            var taxStatus = '';
+                totalIncome += income;
+                totalTax += taxAmount;
 
-            if (taxDifference > 0) {
-                taxStatus = 'Overpaid by ' + taxDifference.toFixed(2);
-            } else if (taxDifference < 0) {
-                taxStatus = 'Due ' + Math.abs(taxDifference).toFixed(2);
-            } else {
-                taxStatus = 'Tax Withheld';
+                if (!isNaN(withheld)) {
+                    totalWithheld += withheld;
+                }
             }
-
-            $('#TaxStatus').text(taxStatus);
         });
+
+        $('#totalIncome').text(totalIncome.toFixed(2));
+        $('#totalTax').text(totalTax.toFixed(2));
+
+        var taxDifference = totalWithheld - totalTax;
+        var taxStatus = '';
+
+        if (taxDifference > 0) {
+            taxStatus = 'Overpaid by ' + taxDifference.toFixed(2);
+        } else if (taxDifference < 0) {
+            taxStatus = 'Due ' + Math.abs(taxDifference).toFixed(2);
+        } else {
+            taxStatus = 'Tax Withheld';
+        }
+
+        $('#TaxStatus').text(taxStatus);
+    }
+
+    // Run the function when the page loads
+    calculateTaxDetails();
+
+    // Run the function on button click
+    $('#calculate').click(function() {
+        calculateTaxDetails();
+    });
+//  new end 
 
         $('#taxFiler').change(function() {
             var filerStatus = $(this).val();

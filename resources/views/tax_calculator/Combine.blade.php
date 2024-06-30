@@ -5,7 +5,7 @@
     <div class="card my-2" id="cloneILPContainer">
         <div class="card-body">
 
-            <h4 class="card-title">Combine Calculator</h4>
+            <h4 class="card-title">Combine Calculator </h4>
             <p class="card-description">Calculate your tax</p>
 
             <div class="row">

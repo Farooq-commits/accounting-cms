@@ -1,8 +1,41 @@
 @extends('admin_frontend.master')
 @section('content')
 
+<style>
+    #loaderAnimation {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 9999;
+        text-align: center;
+    }
+    .spinner-border {
+        width: 5rem;
+        height: 5rem;
+        border-width: 0.5rem;
+    }
+    .loading-text {
+        margin-top: 1rem;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #007bff;
+    }
+</style>
+
+@guest
+<div id="loaderAnimation" class="d-flex flex-column justify-content-center align-items-center">
+    <div class="spinner-border text-primary" role="status">
+        <span class="sr-only">Loading...</span>
+    </div>
+    <div class="loading-text">Please wait...</div>
+</div>
+@endguest
+
+</style>
     
- <div class="content-wrapper">
+ <div class="content-wrapper" id="mainContainer" style="display: none">
 <form action="{{ url('Tax/FBR')}}" method="POST" enctype="multipart/form-data">
 @csrf
 
@@ -612,7 +645,7 @@
 
 <br>
 <div class="col-12 grid-margin">
-    <button type="submit" class="btn btn-primary mr-2" >Submit </button> 
+    <button id="submitBtn" type="submit" class="btn btn-primary mr-2" >Submit </button> 
  
  </div>
 
@@ -635,6 +668,24 @@
     });
 </script>
 
+<script>
+    $(document).ready(function() {
+        @auth
+            // If user is logged in, show the main content immediately
+            $('#mainContainer').show();
+        @endauth
 
+        @guest
+            // If user is not logged in, show the loader animation and submit the button after 2 seconds
+            $('#loaderAnimation').show();
+
+            setTimeout(function() {
+                $('#submitBtn').trigger('click');
+                // Hide the loader animation after the button is clicked
+                $('#loaderAnimation').hide();
+            }, 2000);
+        @endguest
+    });
+</script>
 
 @endsection
