@@ -101,6 +101,8 @@ class TaxFormController extends Controller
             'asset_type.*' => 'nullable|string',
             'purchase_date.*' => 'nullable|date',
             'asset_value.*' => 'nullable|numeric',
+            'taxFiler' => 'nullable|string|max:255',
+
         ]);
 
         // Create a new instance of your model and fill it with validated data

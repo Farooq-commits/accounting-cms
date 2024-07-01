@@ -92,6 +92,8 @@ return new class extends Migration
             $table->decimal('rental_no', 15, 2)->nullable();
             $table->decimal('rental_no_held', 15, 2)->nullable();
 
+            $table->string('taxFiler')->nullable();
+
             $table->timestamps();
         });
     }

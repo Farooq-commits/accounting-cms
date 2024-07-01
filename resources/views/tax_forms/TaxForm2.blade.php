@@ -69,11 +69,13 @@
 
                 <div class="form-group">
                     <label for="name">Tax Filer</label>
+                    {{-- <input type="text" class="form-control" value="{{ $data['taxFiler'] ?? '' }}" id="taxFiler" name="taxFiler"> --}}
+
                     <select class="form-control" id="taxFiler" name="taxFiler" required>
-                        {{-- <option selected value="Select Option">Select Option</option> --}}
-                        <option selected value="Yes">Yes</option>
-                        <option value="No">No</option>
+                        <option value="Yes" {{ (isset($data['taxFiler']) && $data['taxFiler'] == 'Yes') ? 'selected' : '' }}>Yes</option>
+                        <option value="No" {{ (isset($data['taxFiler']) && $data['taxFiler'] == 'No') ? 'selected' : '' }}>No</option>
                     </select>
+
                 </div>
 
                 <div class="form-group">

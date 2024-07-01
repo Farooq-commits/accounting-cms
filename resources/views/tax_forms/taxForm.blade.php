@@ -84,11 +84,25 @@
         {{-- step2 card --}}
         <div class="card" id="Step2" style="display: none">
             <div class="card-body">
-                <h4 class="card-title">Choose Your Sources of Income</h4>
-                {{-- <p class="card-description"> </p> --}}
 
+                <label class="ml-2">Are you tax filer</label>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <div class="d-flex align-items-center">
+                            <input type="radio" id="taxFiler" name="taxFiler" value="Yes">
+                            <label class="ml-2">Yes</label>
+                            <input type="radio"  name="taxFiler" value="No">
+                            <label class="ml-2">No</label>
+                        </div>
+                    </div>
+                </div>
+
+                {{-- <h4 class="card-title">Choose Your Sources of Income</h4> --}}
+                <p class="card-description">Choose Your Sources of Income </p>
+              
                 <!-- Salary Section -->
                 <div class="row" id="salary-section">
+
                     <div class="col-md-6">
                         <div class="form-group">
                             <div class="d-flex align-items-center">

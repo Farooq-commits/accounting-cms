@@ -27,7 +27,7 @@ class FbrTax extends Model
         'commission_other', 'commission_other_held', 'freelance_pak', 'freelance_pak_held', 
         'freelance_out', 'freelance_out_held', 'pension1', 'pension1_held', 'bonds', 'bonds_held', 
         'dividend', 'dividend_held', 'debt', 'debt_held', 'asset_sale', 'asset_sale_held', 
-        'rental_ag', 'rental_ag_held', 'rental_no', 'rental_no_held'
+        'rental_ag', 'rental_ag_held', 'rental_no', 'rental_no_held', 'taxFiler'
     ];
 
     public function assets()
