@@ -5,6 +5,12 @@
     <div class="card my-2" id="cloneILPContainer">
         <div class="card-body">
 
+            @guest
+            @endguest
+            @auth
+            @endauth
+            
+            @auth
             <h4 class="card-title">Combine Calculator Step 2 </h4>
             <p class="card-description">Calculate your tax</p>
 
@@ -24,6 +30,8 @@
                 </div>
 
             </div>
+            @endauth
+
 
             <div id="incomeContainer">
                 <div class="row incomeDiv" id="incomeDivTemplate" @if(!empty($salary )) style="display:block;" @else style="display:none;" @endif>
@@ -924,15 +932,20 @@
 
         </div>
 
+        @auth
         <br>
         <div class="col-12 grid-margin">
             <button type="button" id="AddMore" class="btn btn-info mr-2">Add Income</button>
         </div>
-
         <br>
+        @endauth
+
+    
         <div class="col-12 grid-margin">
-            <button type="button" id="calculate" class="btn btn-primary mr-2">Calculate</button>
+            <button  @guest style="display: none" @endguest
+             type="button" id="calculate" class="btn btn-primary mr-2">Calculate</button>
         </div>
+        
 
         <div class="col-12 mt-3">
             <h5>Total Income: <span id="totalIncome"></span></h5>
