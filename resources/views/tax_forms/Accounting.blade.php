@@ -73,6 +73,7 @@
                 <br>
                 <div class="col-12 grid-margin">
                     <button type="button" id="btn1" class="btn btn-primary mr-2">Next </button>
+                    
                 </div>
 
 
@@ -178,7 +179,9 @@
 
                 <br>
                 <div class="col-12 grid-margin">
+                    <button type="button" id="btn12" class="btn btn-info mr-2">Back </button>
                     <button type="button" id="btn2" class="btn btn-primary mr-2">Next </button>
+
                 </div>
 
             </div>
@@ -304,6 +307,7 @@
 
                 <br>
                 <div class="col-12 grid-margin">
+                    <button type="button" id="btn13" class="btn btn-info mr-2">Back </button>
                     <button type="submit" id="btn3" class="btn btn-primary mr-2">Submit </button>
                 </div>
 
@@ -326,6 +330,16 @@
             $("#Step2").hide();
             $("#Step3").show();
         });
+        // back condition
+        $("#btn12").click(function() {
+            $("#Step2").hide();
+            $("#Step1").show();
+        });
+        $("#btn13").click(function() {
+            $("#Step3").hide();
+            $("#Step2").show();
+        });
+
 
     });
     </script>
