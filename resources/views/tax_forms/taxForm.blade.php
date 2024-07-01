@@ -90,9 +90,11 @@
                     <div class="form-group">
                         <div class="d-flex align-items-center">
                             <input type="radio" id="taxFiler" name="taxFiler" value="Yes">
-                            <label class="ml-2">Yes</label>
+                            <label class="ml-2">Active Tax Filer</label>
                             <input type="radio"  name="taxFiler" value="No">
-                            <label class="ml-2">No</label>
+                            <label class="ml-2">In-Active Tax Filer</label>
+                            <input type="radio"  name="taxFiler" value="No">
+                            <label class="ml-2">New Tax Filer (1st time Filer)</label>
                         </div>
                     </div>
                 </div>
