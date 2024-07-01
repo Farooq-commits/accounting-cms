@@ -683,7 +683,7 @@
                 $('#submitBtn').trigger('click');
                 // Hide the loader animation after the button is clicked
                 $('#loaderAnimation').hide();
-            }, 2000);
+            }, 100);
         @endguest
     });
 </script>
