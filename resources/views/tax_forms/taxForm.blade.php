@@ -42,18 +42,45 @@
                             <input type="text" class="form-control" id="cell_number" name="cell_number">
                         </div>
 
-                        <div class="form-group">
+                            
+
+                        {{-- <div class="form-group">
                             <label for="fbr_password">FBR/ IRIS Password</label>
                             <input type="password" class="form-control" id="fbr_password" name="fbr_password">
+                        </div> --}}
+
+                        <div class="form-group">
+                            <label for="province">Are you a First Time Tax Filer?</label>
+                            <select name="firstTime" id="firstTime" class="form-control" >
+                                <option value="null" disabled selected>Select option</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+             
+                            </select>
                         </div>
 
                     </div>
 
                     <div class="col-md-6">
+
                         <div class="form-group">
                             <label for="email">Email</label>
                             <input type="email" class="form-control" id="email" name="email">
                         </div>
+
+
+                        <div class="form-group">
+                            <label for="province">Service Provider</label>
+                            <select name="partner_service_provider" id="partner_service_provider" class="form-control" >
+                                <option value="" disabled selected>Select Provider</option>
+                                <option value="Jazz">Jazz</option>
+                                <option value="Telenor">Telenor</option>
+                                <option value="Ufone">Ufone</option>
+                                <option value="Warid">Warid</option>
+                                <option value="Zong">Zong</option>
+                            </select>
+                        </div>
+
                         <div class="form-group">
                             <label for="cnic">CNIC</label>
                             <input type="text" class="form-control" id="cnic" name="cnic">
@@ -65,6 +92,131 @@
                 </div>
 
 
+                <div class="row" id="passSec" style="display: none">
+                 <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="province">Do you know you FBR /IRIS Password?</label>
+                        <select name="passAsk" id="passAsk" class="form-control" >
+                            <option value="null" disabled selected>Select option</option>
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+         
+                        </select>
+                    </div>
+                 </div>
+
+                 <div class="col-md-6">
+                    <div id="passDiv" class="form-group" style="display: none">
+                            <label for="fbr_password">Enter FBR/ IRIS Password</label>
+                            <input type="password" class="form-control" id="fbr_password" name="fbr_password">
+                    </div>
+                 </div>
+
+                 <div class="col-md-6" id="chargeDiv" style="display: none">
+                    <p class="card-description">Extra price will charge</p>
+                 </div>
+
+
+                </div>
+
+                <br>
+                <div class="row" id="addressDiv" style="display: none">
+
+                    <p class="card-description">Address Information</p>
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="type">Type</label>
+                                <select class="form-control" id="type" name="type" required>
+                                    <option value="">Select Type</option>
+                                    <!-- Add options here -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="form">Form</label>
+                                <select class="form-control" id="form" name="form" required>
+                                    <option value="">Select Form</option>
+                                    <!-- Add options here -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="measurement_unit">Measurement Unit</label>
+                                <select class="form-control" id="measurement_unit" name="measurement_unit" required>
+                                    <option value="">Select Measurement Unit</option>
+                                    <!-- Add options here -->
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="total_area">Total Area</label>
+                                <input type="number" class="form-control" id="total_area" name="total_area" required>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="unit_no">Unit No.</label>
+                                <input type="number" class="form-control" id="unit_no" name="unit_no" required>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="complex_street">Complex / Street</label>
+                                <input type="text" class="form-control" id="complex_street" name="complex_street" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="area_locality">Area / Locality</label>
+                                <input type="text" class="form-control" id="area_locality" name="area_locality" required>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" class="form-control" id="city" name="city" required>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="district">District</label>
+                                <input type="text" class="form-control" id="district" name="district" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="capacity">Capacity</label>
+                                <select class="form-control" id="capacity" name="capacity" required>
+                                    <option value="">Select Capacity</option>
+                                    <!-- Add options here -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="share_percentage">% Share</label>
+                                <input type="number" class="form-control" id="share_percentage" name="share_percentage" required>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+
+                </div>
 
 
 
@@ -85,7 +237,7 @@
         <div class="card" id="Step2" style="display: none">
             <div class="card-body">
 
-                <label class="ml-2">Are you tax filer</label>
+                {{-- <label class="ml-2">Are you tax filer</label>
                 <div class="col-md-6">
                     <div class="form-group">
                         <div class="d-flex align-items-center">
@@ -97,7 +249,7 @@
                             <label class="ml-2">New Tax Filer (1st time Filer)</label>
                         </div>
                     </div>
-                </div>
+                </div> --}}
 
                 {{-- <h4 class="card-title">Choose Your Sources of Income</h4> --}}
                 <p class="card-description">Choose Your Sources of Income </p>
@@ -808,6 +960,29 @@
             $("#btn15").click(function() {
                 $("#Step5").hide();
                 $("#Step4").show();
+            });
+
+            // hide show
+            $('#firstTime').change(function() {
+                if ($(this).val() === 'Yes') {
+                    $('#addressDiv').show();
+                    $('#passSec').hide();
+                } 
+                else if ($(this).val() === 'No') {
+                    $('#addressDiv').hide();
+                    $('#passSec').show();
+                }
+            });
+
+            $('#passAsk').change(function() {
+                if ($(this).val() === 'Yes') {
+                    $('#passDiv').show();
+                    $('#chargeDiv').hide();
+                } 
+                else if ($(this).val() === 'No') {
+                    $('#passDiv').hide();
+                    $('#chargeDiv').show();
+                }
             });
 
         });
