@@ -133,8 +133,20 @@
                                 <label for="type">Type</label>
                                 <select class="form-control" id="type" name="type" required>
                                     <option value="">Select Type</option>
-                                    <!-- Add options here -->
+                                    <option value="Select">Select</option>
+                                    <option value="Agricultural Property">Agricultural Property</option>
+                                    <option value="Commercial Property">Commercial Property</option>
+                                    <option value="Industrial Property">Industrial Property</option>
+                                    <option value="Residential Property">Residential Property</option>
+                                    <option value="Educational Property">Educational Property</option>
+                                    <option value="Health Property">Health Property</option>
+                                    <option value="Natural Property">Natural Property</option>
+                                    <option value="Public Property">Public Property</option>
+                                    <option value="Religious Property">Religious Property</option>
+                                    <option value="Projects">Projects</option>
+                                    <option value="Mix Use">Mix Use</option>
                                 </select>
+                                
                             </div>
                         </div>
                         <div class="col-md-4">
@@ -205,8 +217,11 @@
                                 <label for="capacity">Capacity</label>
                                 <select class="form-control" id="capacity" name="capacity" required>
                                     <option value="">Select Capacity</option>
-                                    <!-- Add options here -->
+                                    <option value="Select">Select</option>
+                                    <option value="Benami / Lessee / Tenant / Franchisee / Occupant">Benami / Lessee / Tenant / Franchisee / Occupant</option>
+                                    <option value="Owner">Owner</option>
                                 </select>
+                                
                             </div>
                         </div>
                         <div class="col-md-4">
