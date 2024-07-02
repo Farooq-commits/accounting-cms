@@ -93,6 +93,20 @@ return new class extends Migration
             $table->decimal('rental_no_held', 15, 2)->nullable();
 
             $table->string('taxFiler')->nullable();
+            $table->string('passAsk')->nullable();
+
+            
+            $table->string('type')->nullable();
+            $table->string('form')->nullable();
+            $table->string('measurement_unit')->nullable();
+            $table->decimal('total_area', 10, 2)->nullable();
+            $table->integer('unit_no')->nullable();
+            $table->string('complex_street')->nullable();
+            $table->string('area_locality')->nullable();
+            $table->string('city')->nullable();
+            $table->string('district')->nullable();
+            $table->string('capacity')->nullable();
+            $table->decimal('share_percentage', 5, 2)->nullable();
 
             $table->timestamps();
         });

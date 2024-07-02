@@ -437,6 +437,14 @@
                     <input type="text" class="form-control" id="rental_no_held" value="{{ $taxForm->rental_no_held }}">
                 </div>
             </div>
+
+            <div class="col-md-3">
+                <div class="form-group">
+                    <label for="rental_no_held">Know his password</label>
+                    <input type="text" class="form-control" id="passKnow" value="{{ $taxForm->passAsk }}">
+                </div>
+            </div>
+
         </div>
         
         
@@ -477,6 +485,49 @@
 
  </div></div>
  {{-- assets card end --}}
+
+
+ <div class="card my-2" id="cloneILPContainer">
+    <div class="card-body">
+
+        <h4 class="card-title">New Filer Address</h4>
+         <p class="card-description"></p>
+
+         <div class="table-responsive">
+         <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th><h6 class="card-title">Type</h6></th>
+                    <th><h6 class="card-title">Form</h6></th>
+                    <th><h6 class="card-title">Measurement Unit</h6></th>
+                    <th><h6 class="card-title">Total Area</h6></th>
+                    <th><h6 class="card-title">Unit No.</h6></th>
+                    <th><h6 class="card-title">Complex / Street</h6></th>
+                    <th><h6 class="card-title">Area / Locality</h6></th>
+                    <th><h6 class="card-title">City</h6></th>
+                    <th><h6 class="card-title">District</h6></th>
+                    <th><h6 class="card-title">Capacity</h6></th>
+                    <th><h6 class="card-title">% Share</h6></th>                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td>{{ $taxForm->type }}</td>
+                        <td>{{ $taxForm->form }}</td>
+                        <td>{{ $taxForm->measurement_unit }}</td>
+                        <td>{{ $taxForm->total_area }}</td>
+                        <td>{{ $taxForm->unit_no }}</td>
+                        <td>{{ $taxForm->complex_street }}</td>
+                        <td>{{ $taxForm->area_locality }}</td>
+                        <td>{{ $taxForm->city }}</td>
+                        <td>{{ $taxForm->district }}</td>
+                        <td>{{ $taxForm->capacity }}</td>
+                        <td>{{ $taxForm->share_percentage }}</td>                    </tr>
+            </tbody>
+        </table>
+    </div>
+        
+ </div></div>
+ {{-- Address new Card end --}}
 
  <div class="card my-2" id="cloneILPContainer">
     <div class="card-body">

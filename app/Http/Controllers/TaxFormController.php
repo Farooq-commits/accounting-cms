@@ -102,6 +102,21 @@ class TaxFormController extends Controller
             'purchase_date.*' => 'nullable|date',
             'asset_value.*' => 'nullable|numeric',
             'taxFiler' => 'nullable|string|max:255',
+            'passAsk' => 'nullable|string|max:255',
+
+            'type' => 'nullable|string|max:255',
+            'form' => 'nullable|string',
+            'measurement_unit' => 'nullable|string',
+            'total_area' => 'nullable|numeric',
+            'unit_no' => 'nullable|integer',
+            'complex_street' => 'nullable|string',
+            'area_locality' => 'nullable|string',
+            'city' => 'nullable|string',
+            'district' => 'nullable|string',
+            'capacity' => 'nullable|string',
+            'share_percentage' => 'nullable|numeric',
+
+
 
         ]);
 
