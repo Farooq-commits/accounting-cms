@@ -42,33 +42,6 @@
                             <input type="text" class="form-control" id="cell_number" name="cell_number">
                         </div>
 
-                            
-
-                        {{-- <div class="form-group">
-                            <label for="fbr_password">FBR/ IRIS Password</label>
-                            <input type="password" class="form-control" id="fbr_password" name="fbr_password">
-                        </div> --}}
-
-                        <div class="form-group">
-                            <label for="province">Are you a First Time Tax Filer?</label>
-                            <select name="firstTime" id="firstTime" class="form-control" >
-                                <option value="null" disabled selected>Select option</option>
-                                <option value="Yes">Yes</option>
-                                <option value="No">No</option>
-             
-                            </select>
-                        </div>
-
-                    </div>
-
-                    <div class="col-md-6">
-
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" class="form-control" id="email" name="email">
-                        </div>
-
-
                         <div class="form-group">
                             <label for="province">Service Provider</label>
                             <select name="partner_service_provider" id="partner_service_provider" class="form-control" >
@@ -81,9 +54,39 @@
                             </select>
                         </div>
 
+                            
+
+                        {{-- <div class="form-group">
+                            <label for="fbr_password">FBR/ IRIS Password</label>
+                            <input type="password" class="form-control" id="fbr_password" name="fbr_password">
+                        </div> --}}
+
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" id="email" name="email">
+                        </div>
+
+
+                       
+
                         <div class="form-group">
                             <label for="cnic">CNIC</label>
                             <input type="text" class="form-control" id="cnic" name="cnic">
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="province">Are you a First Time Tax Filer?</label>
+                            <select name="firstTime" id="firstTime" class="form-control" >
+                                <option value="null" disabled selected>Select option</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
                         </div>
 
 
