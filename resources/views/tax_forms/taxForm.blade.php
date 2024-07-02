@@ -124,7 +124,7 @@
 
                 <br>
 
-                
+
                 <div class="row" id="addressDiv" style="display: none">
 
                     <p class="card-description">Address Information</p>
@@ -156,7 +156,231 @@
                                 <label for="form">Form</label>
                                 <select class="form-control" id="form" name="form" >
                                     <option value="">Select Form</option>
-                                    <!-- Add options here -->
+                                   
+                                    <optgroup id="1" style="display: none" label="Agricultural Property">
+                                        <option value="Farm">Farm</option>
+                                        <option value="Land (Irrigated)">Land (Irrigated)</option>
+                                        <option value="Land (Uncultivable)">Land (Uncultivable)</option>
+                                        <option value="Land (Unirrigated)">Land (Unirrigated)</option>
+                                        <option value="Nursery">Nursery</option>                                    </optgroup>
+                                    </optgroup>
+
+                                    <optgroup id="2" label="Commercial Property" style="display: none">
+                                        <option value="Arcade">Arcade</option>
+                                        <option value="Center">Center</option>
+                                        <option value="Cinema">Cinema</option>
+                                        <option value="Clinic">Clinic</option>
+                                        <option value="Club">Club</option>
+                                        <option value="College">College</option>
+                                        <option value="Complex">Complex</option>
+                                        <option value="Dispensery">Dispensery</option>
+                                        <option value="Event Hall">Event Hall</option>
+                                        <option value="Event Lawn">Event Lawn</option>
+                                        <option value="Factory">Factory</option>
+                                        <option value="Fuel Station">Fuel Station</option>
+                                        <option value="Gallery">Gallery</option>
+                                        <option value="Guest House">Guest House</option>
+                                        <option value="Hall">Hall</option>
+                                        <option value="Hospital">Hospital</option>
+                                        <option value="Hostel">Hostel</option>
+                                        <option value="Hotel">Hotel</option>
+                                        <option value="Inn">Inn</option>
+                                        <option value="Laboratory">Laboratory</option>
+                                        <option value="Lawn">Lawn</option>
+                                        <option value="Library">Library</option>
+                                        <option value="Mall">Mall</option>
+                                        <option value="Mess">Mess</option>
+                                        <option value="Motel">Motel</option>
+                                        <option value="Museum">Museum</option>
+                                        <option value="Office">Office</option>
+                                        <option value="Park">Park</option>
+                                        <option value="Playground">Playground</option>
+                                        <option value="Plaza">Plaza</option>
+                                        <option value="Plot">Plot</option>
+                                        <option value="Pool">Pool</option>
+                                        <option value="Resort">Resort</option>
+                                        <option value="Rest House">Rest House</option>
+                                        <option value="Restaurant">Restaurant</option>
+                                        <option value="School">School</option>
+                                        <option value="Shed">Shed</option>
+                                        <option value="Shop-land">Shop-land</option>
+                                        <option value="Shop-superstructure">Shop-superstructure</option>
+                                        <option value="Station">Station</option>
+                                        <option value="Storage">Storage</option>
+                                        <option value="Studio">Studio</option>
+                                        <option value="Theatre">Theatre</option>
+                                        <option value="Tomb">Tomb</option>
+                                        <option value="University">University</option>
+                                        <option value="Warehouse">Warehouse</option>
+                                        <option value="Workshop">Workshop</option>
+                                        <option value="Zoo">Zoo</option>
+
+                                    </optgroup>
+
+                                    <optgroup id="3" style="display: none" label="Industrial Property">
+                                        <option value="Factory">Factory</option>
+                                        <option value="Shed">Shed</option>
+                                        <option value="Warehouse">Warehouse</option>
+                                        <option value="Workshop">Workshop</option>
+                                    </optgroup>
+
+                                    <optgroup id="4" style="display: none" label="Residential Property">
+                                        <option value="Apartment">Apartment</option>
+                                        <option value="Bungalow">Bungalow</option>
+                                        <option value="Cabin">Cabin</option>
+                                        <option value="Camp">Camp</option>
+                                        <option value="Chalet">Chalet</option>
+                                        <option value="Compartment">Compartment</option>
+                                        <option value="Condominium">Condominium</option>
+                                        <option value="Cottage">Cottage</option>
+                                        <option value="Flat">Flat</option>
+                                        <option value="House">House</option>
+                                        <option value="Hut">Hut</option>
+                                        <option value="Lodge">Lodge</option>
+                                        <option value="Mansion">Mansion</option>
+                                        <option value="Plot">Plot</option>
+                                        <option value="Quarter">Quarter</option>
+                                        <option value="Rest House">Rest House</option>
+                                        <option value="Shack">Shack</option>
+                                        <option value="Studio">Studio</option>
+                                        <option value="Villa">Villa</option>
+                                    </optgroup>
+
+                                    <optgroup id="5" style="display: none" label="Educational Property">
+                                        <option value="">Select Educational Type</option>
+                                        <option value="Select">Select</option>
+                                        <option value="College">College</option>
+                                        <option value="Library">Library</option>
+                                        <option value="School">School</option>
+                                        <option value="University">University</option>
+                                    </optgroup>
+
+                                    <optgroup id="6" style="display: none" label="Health Property">
+                                        <option value="Clinic">Clinic</option>
+                                        <option value="Dispensery">Dispensery</option>
+                                        <option value="Hospital">Hospital</option>
+                                        <option value="Laboratory">Laboratory</option>
+                                    </optgroup>
+
+                                    <optgroup id="7" style="display: none" label="Natural Property">
+                                        <option value="Jungle">Jungle</option>
+                                        <option value="Lake">Lake</option>
+                                        <option value="Pond">Pond</option>
+                                    </optgroup>
+
+                                    <optgroup id="8" style="display: none" label="Public Property">
+                                        <option value="Cemetery">Cemetery</option>
+                                        <option value="Garden">Garden</option>
+                                        <option value="Graveyard">Graveyard</option>
+                                        <option value="Mausoleum">Mausoleum</option>
+                                        <option value="Museum">Museum</option>
+                                        <option value="Office">Office</option>
+                                        <option value="Park">Park</option>
+                                        <option value="Playground">Playground</option>
+                                        <option value="Pool">Pool</option>
+                                        <option value="Station">Station</option>
+                                        <option value="Tomb">Tomb</option>
+                                    </optgroup>
+
+                                    <optgroup id="9" style="display: none" label="Religious Property">
+                                        <option value="Church">Church</option>
+                                        <option value="Mosque">Mosque</option>
+                                        <option value="Shrine">Shrine</option>
+                                        <option value="Synagogue">Synagogue</option>
+                                        <option value="Temple">Temple</option>
+                                    </optgroup>
+
+                                    <optgroup id="10" style="display: none" label="Projects">
+                                        <option value="Housing Society">Housing Society</option>
+                                        <option value="Malls">Malls</option>
+                                        <option value="Unspecified">Unspecified</option>
+                                    </optgroup>
+
+                                    <optgroup id="11" style="display: none" label="Mix Use">
+                                        <option value="Apartment">Apartment</option>
+                                        <option value="Arcade">Arcade</option>
+                                        <option value="Bungalow">Bungalow</option>
+                                        <option value="Cabin">Cabin</option>
+                                        <option value="Camp">Camp</option>
+                                        <option value="Cemetery">Cemetery</option>
+                                        <option value="Center">Center</option>
+                                        <option value="Chalet">Chalet</option>
+                                        <option value="Church">Church</option>
+                                        <option value="Cinema">Cinema</option>
+                                        <option value="Clinic">Clinic</option>
+                                        <option value="Club">Club</option>
+                                        <option value="College">College</option>
+                                        <option value="Compartment">Compartment</option>
+                                        <option value="Complex">Complex</option>
+                                        <option value="Condominium">Condominium</option>
+                                        <option value="Cottage">Cottage</option>
+                                        <option value="Dispensery">Dispensery</option>
+                                        <option value="Event Hall">Event Hall</option>
+                                        <option value="Event Lawn">Event Lawn</option>
+                                        <option value="Factory">Factory</option>
+                                        <option value="Farm">Farm</option>
+                                        <option value="Flat">Flat</option>
+                                        <option value="Fuel Station">Fuel Station</option>
+                                        <option value="Gallery">Gallery</option>
+                                        <option value="Garden">Garden</option>
+                                        <option value="Graveyard">Graveyard</option>
+                                        <option value="Guest House">Guest House</option>
+                                        <option value="Hall">Hall</option>
+                                        <option value="Hospital">Hospital</option>
+                                        <option value="Hostel">Hostel</option>
+                                        <option value="Hotel">Hotel</option>
+                                        <option value="House">House</option>
+                                        <option value="Hut">Hut</option>
+                                        <option value="Inn">Inn</option>
+                                        <option value="Jungle">Jungle</option>
+                                        <option value="Laboratory">Laboratory</option>
+                                        <option value="Lake">Lake</option>
+                                        <option value="Land (Irrigated)">Land (Irrigated)</option>
+                                        <option value="Land (Uncultivable)">Land (Uncultivable)</option>
+                                        <option value="Land (Unirrigated)">Land (Unirrigated)</option>
+                                        <option value="Lawn">Lawn</option>
+                                        <option value="Library">Library</option>
+                                        <option value="Lodge">Lodge</option>
+                                        <option value="Mall">Mall</option>
+                                        <option value="Mansion">Mansion</option>
+                                        <option value="Mausoleum">Mausoleum</option>
+                                        <option value="Mess">Mess</option>
+                                        <option value="Mosque">Mosque</option>
+                                        <option value="Motel">Motel</option>
+                                        <option value="Museum">Museum</option>
+                                        <option value="Nursery">Nursery</option>
+                                        <option value="Office">Office</option>
+                                        <option value="Park">Park</option>
+                                        <option value="Playground">Playground</option>
+                                        <option value="Plaza">Plaza</option>
+                                        <option value="Plot">Plot</option>
+                                        <option value="Pond">Pond</option>
+                                        <option value="Pool">Pool</option>
+                                        <option value="Quarter">Quarter</option>
+                                        <option value="Resort">Resort</option>
+                                        <option value="Rest House">Rest House</option>
+                                        <option value="Restaurant">Restaurant</option>
+                                        <option value="School">School</option>
+                                        <option value="Shack">Shack</option>
+                                        <option value="Shed">Shed</option>
+                                        <option value="Shop-land">Shop-land</option>
+                                        <option value="Shop-superstructure">Shop-superstructure</option>
+                                        <option value="Shrine">Shrine</option>
+                                        <option value="Station">Station</option>
+                                        <option value="Storage">Storage</option>
+                                        <option value="Studio">Studio</option>
+                                        <option value="Synagogue">Synagogue</option>
+                                        <option value="Temple">Temple</option>
+                                        <option value="Theatre">Theatre</option>
+                                        <option value="Tomb">Tomb</option>
+                                        <option value="University">University</option>
+                                        <option value="Villa">Villa</option>
+                                        <option value="Warehouse">Warehouse</option>
+                                        <option value="Workshop">Workshop</option>
+                                        <option value="Zoo">Zoo</option>
+                                    </optgroup>
+
+
                                 </select>
                             </div>
                         </div>
@@ -165,12 +389,186 @@
                                 <label for="measurement_unit">Measurement Unit</label>
                                 <select class="form-control" id="measurement_unit" name="measurement_unit" >
                                     <option value="">Select Measurement Unit</option>
-                                    <!-- Add options here -->
+                                    <option value="square meter (m2)">square meter (m2)</option>
+                                    <option value="acre">acre</option>
+                                    <option value="square yard (yd2)">square yard (yd2)</option>
+                                    <option value="square foot (ft2)">square foot (ft2)</option>
+                                    <option value="Murabbah">Murabbah</option>
+                                    <option value="Ghamaon">Ghamaon</option>
+                                    <option value="Begah">Begah</option>
+                                    <option value="Kanal">Kanal</option>
+                                    <option value="Marla">Marla</option>
+                                    <option value="Other">Other</option>
                                 </select>
                             </div>
                         </div>
                     </div>
-                    
+                  
+<script>
+
+$(document).ready(function() {
+    $('#type').change(function() {
+        if ($(this).val() === 'Commercial Property') {
+            $('#1').hide();
+            $('#2').show();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();
+        } 
+
+        else if ($(this).val() === 'Agricultural Property') {
+            $('#1').show();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Industrial Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').show();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Residential Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').show();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Educational Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').show();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Health Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').show();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Natural Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').show();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Public Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').show();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Religious Property') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').show();
+            $('#10').hide();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Projects') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').show();
+            $('#11').hide();        
+        }
+
+        else if ($(this).val() === 'Mix Use') {
+            $('#1').hide();
+            $('#2').hide();
+            $('#3').hide();
+            $('#4').hide();
+            $('#5').hide();
+            $('#6').hide();
+            $('#7').hide();
+            $('#8').hide();
+            $('#9').hide();
+            $('#10').hide();
+            $('#11').show();        
+        }
+
+    });
+
+});
+                        
+</script>
+
+
                     <div class="row">
                         <div class="col-md-4">
                             <div class="form-group">
