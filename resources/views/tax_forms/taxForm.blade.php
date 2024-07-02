@@ -131,7 +131,7 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="type">Type</label>
-                                <select class="form-control" id="type" name="type" required>
+                                <select class="form-control" id="type" name="type" >
                                     <option value="">Select Type</option>
                                     <option value="Select">Select</option>
                                     <option value="Agricultural Property">Agricultural Property</option>
@@ -152,7 +152,7 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="form">Form</label>
-                                <select class="form-control" id="form" name="form" required>
+                                <select class="form-control" id="form" name="form" >
                                     <option value="">Select Form</option>
                                     <!-- Add options here -->
                                 </select>
@@ -161,7 +161,7 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="measurement_unit">Measurement Unit</label>
-                                <select class="form-control" id="measurement_unit" name="measurement_unit" required>
+                                <select class="form-control" id="measurement_unit" name="measurement_unit" >
                                     <option value="">Select Measurement Unit</option>
                                     <!-- Add options here -->
                                 </select>
@@ -173,19 +173,19 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="total_area">Total Area</label>
-                                <input type="number" class="form-control" id="total_area" name="total_area" required>
+                                <input type="number" class="form-control" id="total_area" name="total_area" >
                             </div>
                         </div>
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="unit_no">Unit No.</label>
-                                <input type="number" class="form-control" id="unit_no" name="unit_no" required>
+                                <input type="number" class="form-control" id="unit_no" name="unit_no" >
                             </div>
                         </div>
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="complex_street">Complex / Street</label>
-                                <input type="text" class="form-control" id="complex_street" name="complex_street" required>
+                                <input type="text" class="form-control" id="complex_street" name="complex_street" >
                             </div>
                         </div>
                     </div>
@@ -194,19 +194,19 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="area_locality">Area / Locality</label>
-                                <input type="text" class="form-control" id="area_locality" name="area_locality" required>
+                                <input type="text" class="form-control" id="area_locality" name="area_locality" >
                             </div>
                         </div>
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="city">City</label>
-                                <input type="text" class="form-control" id="city" name="city" required>
+                                <input type="text" class="form-control" id="city" name="city" >
                             </div>
                         </div>
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="district">District</label>
-                                <input type="text" class="form-control" id="district" name="district" required>
+                                <input type="text" class="form-control" id="district" name="district" >
                             </div>
                         </div>
                     </div>
@@ -215,7 +215,7 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="capacity">Capacity</label>
-                                <select class="form-control" id="capacity" name="capacity" required>
+                                <select class="form-control" id="capacity" name="capacity" >
                                     <option value="">Select Capacity</option>
                                     <option value="Select">Select</option>
                                     <option value="Benami / Lessee / Tenant / Franchisee / Occupant">Benami / Lessee / Tenant / Franchisee / Occupant</option>
@@ -227,7 +227,7 @@
                         <div class="col-md-4">
                             <div class="form-group">
                                 <label for="share_percentage">% Share</label>
-                                <input type="number" class="form-control" id="share_percentage" name="share_percentage" required>
+                                <input type="number" class="form-control" id="share_percentage" name="share_percentage" >
                             </div>
                         </div>
 
