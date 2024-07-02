@@ -11,9 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('employee__freelancer__contractor__infs', function (Blueprint $table) {
-            $table->boolean('addedTo_Team_Member')->default(false);
-        });
+        // Schema::table('employee__freelancer__contractor__infs', function (Blueprint $table) {
+        //     $table->boolean('addedTo_Team_Member')->default(false);
+        // });
     }
 
     /**
