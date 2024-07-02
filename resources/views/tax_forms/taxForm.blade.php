@@ -154,7 +154,7 @@
                             <div class="form-group">
                                 <label for="form">Form</label>
                                 <select class="form-control" id="form" name="form" >
-                                    <option value="">Select Form</option>
+                                    <option value="">Select Type First</option>
                                    
                                     <optgroup id="1" style="display: none" label="Agricultural Property">
                                         <option value="Farm">Farm</option>
