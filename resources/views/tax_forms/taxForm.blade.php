@@ -135,7 +135,6 @@
                                 <label for="type">Type</label>
                                 <select class="form-control" id="type" name="type" >
                                     <option value="">Select Type</option>
-                                    <option value="Select">Select</option>
                                     <option value="Agricultural Property">Agricultural Property</option>
                                     <option value="Commercial Property">Commercial Property</option>
                                     <option value="Industrial Property">Industrial Property</option>
@@ -617,7 +616,6 @@ $(document).ready(function() {
                                 <label for="capacity">Capacity</label>
                                 <select class="form-control" id="capacity" name="capacity" >
                                     <option value="">Select Capacity</option>
-                                    <option value="Select">Select</option>
                                     <option value="Benami / Lessee / Tenant / Franchisee / Occupant">Benami / Lessee / Tenant / Franchisee / Occupant</option>
                                     <option value="Owner">Owner</option>
                                 </select>
