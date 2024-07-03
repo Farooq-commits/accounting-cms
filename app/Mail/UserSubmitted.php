@@ -28,7 +28,7 @@ class UserSubmitted extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Test form Submitted at Indus BPO',
+            subject: ' Indus BPO Form Submitted ',
         );
     }
 
