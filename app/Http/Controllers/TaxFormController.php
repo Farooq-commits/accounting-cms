@@ -9,6 +9,9 @@ use App\Models\EmployeeBenefit;
 use App\Models\AccountingForm;
 use App\Models\BusinessRegister;
 
+use App\Mail\UserSubmitted;
+use App\Mail\AlertToUs;
+use Illuminate\Support\Facades\Mail;
 
 
 use Illuminate\Http\Request;
@@ -123,6 +126,16 @@ class TaxFormController extends Controller
         // Create a new instance of your model and fill it with validated data
         $model = new FbrTax($validatedData);
         $model->save();
+        $validatedData['id'] = $model->id;
+
+        // Send the email to the user's email
+        Mail::to($validatedData['email'])->send(new UserSubmitted($validatedData));
+        // Send the email to the indus's email
+        Mail::to('email@indusbpo.com')->send(new AlertToUs($validatedData));
+
+
+ 
+        
 
         // Store the assets data
         $assetTypes = $request->input('asset_type', []);
