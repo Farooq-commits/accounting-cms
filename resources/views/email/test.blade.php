@@ -120,12 +120,12 @@
             </ul>
             <p>
                 These numbers are provided by you. Your tax return is being filed with FBR based on these numbers. 
-                You indemnify Indus BPO from any and all liabilities arising due to the authenticity of these numbers. 
+                You indemnify <strong>Indus BPO Private Limited </strong> from any and all liabilities arising due to the authenticity of these numbers. 
                 If we have any questions or need additional information we will contact you on the contact information provided.
             </p>
             <p>If you did not submit this form, please contact us at +92 313 294 6419.</p>
         
-            <p>Thank you for choosing Indus BPO Private Limited.</p>
+            <p> <strong> Thank you for choosing Indus BPO Private Limited. </strong> </p>
         </div>
 
     </div>
