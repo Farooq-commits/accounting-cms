@@ -8,6 +8,8 @@ use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
+use Illuminate\Mail\Mailables\Address;
+
 
 class UserSubmitted extends Mailable
 {
@@ -28,6 +30,7 @@ class UserSubmitted extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
+            // from: new Address('email@indus-bpo.com', 'Indus-BPO 2'),
             subject: ' Indus BPO Form Submitted ',
         );
     }

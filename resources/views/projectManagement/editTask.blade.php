@@ -39,6 +39,17 @@
                 </div>
             
 
+             
+
+                <div class="form-group">
+                    <label for="status">Status</label>
+                    <select class="form-control" id="status" name="status">
+                        <option value="Pending">Pending</option>
+                        <option value="Working">Working</option>
+                        <option value="Done">Done</option>
+                    </select>
+                </div>
+
                 <div class="form-group">
                     <label for="long_detail">Notes</label>
                     <textarea class="form-control" id="Notes" name="Notes">{{$task->Notes}}</textarea>
@@ -62,18 +73,16 @@
                     <input type="number" class="form-control" id="Start_time" name="Start_time" value="{{$task->Start_time}}" >
                 </div>
 
+                <div class="form-group">
+                    <label for="total_time">Total Hours Spend</label>
+                    <input required type="text" class="form-control" id="total_time" name="total_time" value="{{$task->total_time}}" >
+                </div>
+
               
 
             
 
-                <div class="form-group">
-                    <label for="status">Status</label>
-                    <select class="form-control" id="status" name="status">
-                        <option value="Pending">Pending</option>
-                        <option value="Working">Working</option>
-                        <option value="Done">Done</option>
-                    </select>
-                </div>
+                
             </div>
         </div>
         
@@ -92,6 +101,14 @@
 
 <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
 
-
+<script>
+    $(document).ready(function(){
+        $('#total_time').on('input', function() {
+            this.value = this.value
+                .replace(/[^0-9.]/g, '') // Remove any character that's not a digit or a dot
+                .replace(/(\..*?)\..*/g, '$1'); // Allow only one dot
+        });
+    });
+</script>
 
 @endsection

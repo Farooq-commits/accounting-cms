@@ -127,12 +127,18 @@
                             </select>
                         </div>
                     </td>
-                    <td>Skills</td>
+                    {{-- <td>Skills</td> --}}
+                    <td><input type="checkbox" value="1" name="Extra3" {{ $teamMember->Extra3 == 1 ? 'checked' : '' }} class="form-controll"> <span style="margin-left: 10px;">Corporate Law</span> <br>
+                    <input type="checkbox" value="1" name="Tax_Accountant" {{ $teamMember->Tax_Accountant == 1 ? 'checked' : '' }} class="form-controll"> <span style="margin-left: 10px;">Tax-Accountant</span> 
+                    </td>
+
+
                 </tr>
                 <tr>
                     <td>Start Date</td>
                     <td><input  name="start_date" class="form-control" value="{{ $teamMember->start_date }}"></td>
-                    <td><input type="checkbox" value="1" name="Tax_Accountant" {{ $teamMember->Tax_Accountant == 1 ? 'checked' : '' }} class="form-controll"> <span style="margin-left: 10px;">Tax-Accountant</span> </td>
+                    <td><input type="checkbox" value="1" name="Extra2" {{ $teamMember->Extra2 == 1 ? 'checked' : '' }} class="form-controll"> <span style="margin-left: 10px;">Employee Benefits</span></td>
+
                 </tr>
                 <tr>
                     <td>First Name</td>
@@ -220,22 +226,44 @@
         <table class="table table-bordered">
             <thead>
                 <tr>
-                    <th>Hourly Rate 2</th>
+                    {{-- <th>Hourly Rate</th>
                     <th>Monthly Rate</th>
                     <th>Annual Rate</th>
                     <th>Hourly Over Time Rate</th>
                     <th>Minimum Weekly Hours</th>
-                    <th>Minimum Monthly Hours</th>
+                    <th>Minimum Monthly Hours</th> --}}
+
+                    <th>Monthly Rate</th>
+                    <th> Weekly Hours</th>
+                    <th> Monthly Hours</th>
+                    <th>Hourly Rate</th>
+                    <th>Overtime Rate</th>
+                    <th>Weekly Rate</th>
+                    <th>Annual Rate</th>
+
+
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td><input type="number" name="Hourly_Rate" value="{{ $Rate->Hourly_Rate ?? '' }}" class="form-control"></td>
+                    {{-- <td><input type="number" name="Hourly_Rate" value="{{ $Rate->Hourly_Rate ?? '' }}" class="form-control"></td>
                     <td><input type="number" name="Monthly_Rate" value="{{ $Rate->Monthly_Rate ?? ''}}" class="form-control"></td>
                     <td><input type="number" name="Annual_Rate" value="{{ $Rate->Annual_Rate ?? '' }}" class="form-control"></td>
                     <td><input type="number" name="Hourly_Over_Time_Rate" value="{{ $Rate->Hourly_Over_Time_Rate ?? ''}}" class="form-control"></td>
                     <td><input type="number" name="Minimum_Weekly_Hours" value="{{ $Rate->Minimum_Weekly_Hours ?? '' }}" class="form-control"></td>
-                    <td><input type="number" name="Minimum_Monthly_Hours" value="{{ $Rate->Minimum_Monthly_Hours ?? '' }}" class="form-control"></td>
+                    <td><input type="number" name="Minimum_Monthly_Hours" value="{{ $Rate->Minimum_Monthly_Hours ?? '' }}" class="form-control"></td> --}}
+
+
+                    <td><input type="text" value="{{ $Rate->Monthly_Rate ?? '' }}"  name="Monthly_Rate" class="form-control monthly-rate"></td>
+                    <td><input type="text" value="{{ $Rate->Total_Weekly_Hours ?? '' }}"  name="Total_Weekly_Hours" class="form-control total-weekly-hours"></td>
+                    <td><input type="text" value="{{ $Rate->Minimum_Monthly_Hours ?? '' }}"  name="Minimum_Monthly_Hours" class="form-control total-monthly-hours"></td>
+                    <td><input type="text" value="{{ $Rate->Hourly_Rate ?? '' }}"  name="Hourly_Rate" class="form-control hourly-rate"></td>
+                    <td><input type="text" value="{{ $Rate->Hourly_Over_Time_Rate ?? '' }}"  name="Hourly_Over_Time_Rate" class="form-control hourly-overtime-rate"></td>
+                    <td><input type="text" value="{{ $Rate->Weekly_Salary ?? '' }}"  name="Weekly_Salary" class="form-control weekly-salary"></td>
+                    <td><input type="text" value="{{ $Rate->Annual_Rate ?? '' }}"  name="Annual_Rate" class="form-control annual-rate"></td>
+
+                    <input hidden type="text" value="Nan" name="Minimum_Weekly_Hours" class="form-control weekly-salary">
+
                 </tr>
             </tbody>
         </table>
@@ -248,14 +276,14 @@
         <table class="table">
             <thead>
                 <tr>
-                    <th>Pay Period</th>
+                    {{-- <th>Pay Period</th>
                     <th>From Calendar</th>
                     <th>To Calendar</th>
                     <th>Date</th>
                     <th>Login</th>
                     <th>Logout</th>
                     <th>Total Today</th>
-                    <th>Total Pay Period</th>
+                    <th>Total Pay Period</th> --}}
                 </tr>
             </thead>
             <tbody>

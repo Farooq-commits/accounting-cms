@@ -141,11 +141,12 @@
                 <div class="col-md-4 mb-4">
                     <input type="checkbox" value="1" {{$teamMember->Tax_Accountant ? 'checked'  : '' }}  name="Tax_Accountant" class="form-controll"> <span style="margin-left : 10px;">Tax-Accountant</span>
                 </div>
+
                 <div class="col-md-4 mb-4">
                     <td><input type="checkbox" value="1" {{$teamMember->Life_Insurance ? 'checked'  : '' }} name="Life_Insurance" class="form-controll"> <span style="margin-left : 10px;">Life Insurance</span> </td>
                 </div>
                 <div class="col-md-4 mb-4">
-                    <td><input type="checkbox" value="1" {{$teamMember->Non_Life_Insurance ? 'checked'  : '' }} name="Non_Life_Insurance" class="form-controll"> <span style="margin-left : 10px;">Non-Life Insurance</span></td>
+                    <td><input type="checkbox" value="1" {{$teamMember->Non_Life_Insurance ? 'checked'  : '' }} name="Non_Life_Insurance" class="form-controll"> <span style="margin-left : 10px;">Non-Life Insurance </span></td>
                 </div>
             </div>
 
@@ -191,6 +192,18 @@
                 </div>
                 <div class="col-md-4 mb-4">
                     <td><input class="form-controll" type="checkbox" value="1" {{$teamMember->Graphic_Designer ? 'checked'  : '' }} name="Graphic_Designer"><span style="margin-left : 10px;">Graphic Designer</span></td>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <input type="checkbox" value="1" {{$teamMember->Extra3 ? 'checked'  : '' }}  name="Extra3" class="form-controll"> <span style="margin-left : 10px;">Corporate Law</span>
+                </div>
+            
+                
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <input type="checkbox" value="1" {{$teamMember->Extra2 ? 'checked'  : '' }}  name="Extra2" class="form-controll"> <span style="margin-left : 10px;">Employee Benefits</span>
                 </div>
             </div>
             

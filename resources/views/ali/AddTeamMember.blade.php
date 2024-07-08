@@ -139,7 +139,9 @@
                         </div>
                         
                     </td>
-                    {{-- <td>Skills</td> --}}
+                    <td><input type="checkbox" value="1" name="Extra3" class="form-controll"> <span style="margin-left: 10px;">Corporate Law</span> </td>
+
+
                 </tr>
                 <tr>
                     <td>Start Date</td>
@@ -150,17 +152,20 @@
                 <tr>
                     <td>First Name</td>
                     <td> <input type="text" required  name="First_Name" class="form-control"></td>
-                    <td><input type="checkbox" value="1" name="Life_Insurance" class="form-controll"> <span style="margin-left: 10px;">Life Insurance</span> </td>
+                    <td><input type="checkbox" value="1" name="Extra2" class="form-controll"> <span style="margin-left: 10px;">Employee Benefits</span></td>
+
+
                 </tr>
                 <tr>
                     <td>Middle Name</td>
                     <td> <input type="text" required name="Middle_Name" class="form-control"></td>
-                    <td><input type="checkbox" value="1" name="Non_Life_Insurance" class="form-controll"> <span style="margin-left: 10px;">Non-Life Insurance</span></td>
+                    <td><input type="checkbox" value="1" name="Life_Insurance" class="form-controll"> <span style="margin-left: 10px;">Life Insurance</span> </td>
                 </tr>
                 <tr>
                     <td>Surname</td>
                     <td> <input type="text" required name="Surname" class="form-control"></td>
-                    <td><input type="checkbox" value="1" name="Wordpress" class="form-controll"> <span style="margin-left: 10px;">Wordpress</span></td>
+                    <td><input type="checkbox" value="1" name="Non_Life_Insurance" class="form-controll"> <span style="margin-left: 10px;"> Non_LifeInsurance </span></td>
+
                 </tr>
                 <tr>
                     <td>Company Name (if any)</td>
@@ -195,7 +200,9 @@
                 <tr>
                     <td>City</td>
                     <td> <input type="text" required name="City" class="form-control"></td>
-                    <td><input type="checkbox" value="1" name="Non_LifeInsurance" class="form-controll"> <span style="margin-left: 10px;">Non-Life Insurance</span></td>
+                    <td><input type="checkbox" value="1" name="Wordpress" class="form-controll"> <span style="margin-left: 10px;">Wordpress</span></td>
+
+                    {{-- <td></td> --}}
                 </tr>
                 <tr>
                     <td>Province</td>
@@ -212,16 +219,18 @@
                             <input class="form-check-input" type="checkbox" value="1" name="Social_Media" id="defaultCheck14">
                             <label class="form-check-label" for="defaultCheck14">Social Media</label>
                         </div>
-                        <div class="form-check">
-                            <input class="form-check-input" type="checkbox" value="1" name="Graphic_Designer" id="defaultCheck15">
-                            <label class="form-check-label" for="defaultCheck15">Graphic Designer</label>
-                        </div>
+                    
                     </td>
                 </tr>
                 <tr>
                     <td>Employee ID</td>
                     <td> <input type="number" required name="EmployeeID" class="form-control"></td>
-                    <td><p></p></td>
+                    {{-- <td><p>r</p></td> --}}
+                    <td> <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="1" name="Graphic_Designer" id="defaultCheck15">
+                            <label class="form-check-label" for="defaultCheck15">Graphic Designer</label>
+                        </div>
+                    </td>
                 </tr>
                 <tr>
                     <td>Employee Job Dept</td>
@@ -367,30 +376,39 @@
         <table class="table table-bordered">
             <thead>
                 <tr>
-                    <th>Weekly Salary</th>
-                    <th>Hourly Rate</th>
                     <th>Monthly Rate</th>
-                    <th>Overtime Payment</th>
-                    <th>Weekly Salary</th>
+                    <th> Weekly Hours</th>
+                    <th> Monthly Hours</th>
+                    <th>Hourly Rate</th>
+                    <th>Overtime Rate</th>
+                    <th>Weekly Rate</th>
                     <th>Annual Rate</th>
-                    <th>Hourly Overtime Rate</th>
-                    <th>Total Weekly Hours</th>
-                    <th>Total Monthly Hours</th>
-                    <th>Extra Hours</th>
+
+
+
+
+                    {{-- <th>Overtime Payment</th> --}}
+                    {{-- <th>Weekly Salary</th> --}}
+                    {{-- <th>Extra Hours</th> --}}
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td><input type="text" required name="Weekly_Salary" class="form-control weekly-salary"></td>
-                    <td><input type="text" required name="Hourly_Rate" class="form-control hourly-rate"></td>
                     <td><input type="text" required name="Monthly_Rate" class="form-control monthly-rate"></td>
-                    <td><input type="text" required name="Overtime Payment" class="form-control overtime-payment"></td>
-                    <td><input type="text" required name="Minimum_Weekly_Hours" class="form-control weekly-salary"></td>
-                    <td><input type="text" required name="Annual_Rate" class="form-control annual-rate"></td>
-                    <td><input type="text" required name="Hourly_Over_Time_Rate" class="form-control hourly-overtime-rate"></td>
                     <td><input type="text" required name="Total_Weekly_Hours" class="form-control total-weekly-hours"></td>
                     <td><input type="text" required name="Minimum_Monthly_Hours" class="form-control total-monthly-hours"></td>
-                    <td><input type="text" required name="Extra_Hours" class="form-control extra-hours"></td>
+                    <td><input type="text" required name="Hourly_Rate" class="form-control hourly-rate"></td>
+                    <td><input type="text" required name="Hourly_Over_Time_Rate" class="form-control hourly-overtime-rate"></td>
+                    <td><input type="text" required name="Weekly_Salary" class="form-control weekly-salary"></td>
+                    <td><input type="text" required name="Annual_Rate" class="form-control annual-rate"></td>
+
+                    {{-- <td></td> --}}
+                    {{-- <td></td> --}}
+                        <input hidden type="text" value="Nan" name="Minimum_Weekly_Hours" class="form-control weekly-salary">
+                        {{-- <input type="text" required name="Overtime Payment" class="form-control overtime-payment"> --}}
+                        {{-- <input type="text" required name="Extra_Hours" class="form-control extra-hours"> --}}
+                    
+                    {{-- <td></td> --}}
                 </tr>
             </tbody>
         </table>

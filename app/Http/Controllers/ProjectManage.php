@@ -161,6 +161,8 @@ class ProjectManage extends Controller
             'time_estimate' => 'string|nullable',
             'Start_time' => 'integer|nullable',
             'status' => 'required|string',
+            'total_time' => 'required|numeric',
+
         ]);
     
         // Find the task by its ID
@@ -182,7 +184,8 @@ class ProjectManage extends Controller
     
             TimeSheet::create([
                 'Date' => now()->toDateString(),
-                'Hours' => $hours,
+                // 'Hours' => $hours,
+                'Hours' => $task->total_time,
                 'Login' => $login,
                 'Logout' => $logout,
                 'member_id' => $task->user_id,
@@ -291,8 +294,13 @@ class ProjectManage extends Controller
     
     public function TaskSheet($id)
     {
-        $task = Task::where('user_id', $id)->get();
-        $item = Task::whereIn('status', ['Pending', 'Working'])
+        // $task = Task::where('user_id', $id)->get();
+        // $item = Task::whereIn('status', ['Pending', 'Working'])
+        // ->orderBy('created_at', 'asc')
+        // ->first();
+
+        $item = Task::where('user_id', $id)
+        ->whereIn('status', ['Pending', 'Working'])
         ->orderBy('created_at', 'asc')
         ->first();
 

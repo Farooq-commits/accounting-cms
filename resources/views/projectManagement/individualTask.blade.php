@@ -61,30 +61,35 @@
     </thead>
     <tbody>
 
-      <tr>
-          {{-- <td> <a href="{{ route('accounts.show',$item->id) }}"> {{ $item->name }}</a>  </td> --}}
+      @isset($item)
+        <tr>
+            {{-- <td> <a href="{{ route('accounts.show',$item->id) }}"> {{ $item->name }}</a>  </td> --}}
 
-          {{-- <td>
-            <a href="{{ URL::TO('Project/page', $item->id) }}">{{ $item->project_name }}</a>
-          </td> --}}
-          <td>{{ $item->task_name }}</td>
-          <td>{{ $item->project->project_name }}</td>
-          <td>{{ $item->created_at }}</td>
-          <td>{{ $item->DueDate }}</td>
-          <td>{{ $item->time_estimate }}</td>
-          <td>{{ $item->user->First_Name }} </td>
-          <td>{{ $item->Start_time }}</td>
-          <td>{{ $item->End_time }}</td>
-          <td>{{ $item->total_time }}</td>
-          <td>{{ $item->status }}</td>
-          <td>{{ $item->priority }}</td>
-          <td>{{ $item->Notes }}</td>
-          <td>
-              <!-- Button to trigger modal for account deletion -->
-              <a class="btn btn-sm btn-info px-2" href="{{ route('Task.Edit', $item->id) }}">Edit</a>
-              <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('Task.Delete', $item->id) }}')">Delete</button>
-          </td>
-      </tr>
+            {{-- <td>
+              <a href="{{ URL::TO('Project/page', $item->id) }}">{{ $item->project_name }}</a>
+            </td> --}}
+            <td>{{ $item->task_name ?? 'N/A' }}</td>
+            <td>{{ $item->project->project_name ?? 'N/A' }}</td>
+            <td>{{ $item->created_at ?? 'N/A' }}</td>
+            <td>{{ $item->DueDate ?? 'N/A' }}</td>
+            <td>{{ $item->time_estimate ?? 'N/A' }}</td>
+            <td>{{ $item->user->First_Name ?? 'N/A' }}</td>
+            <td>{{ $item->Start_time ?? 'N/A' }}</td>
+            <td>{{ $item->End_time ?? 'N/A' }}</td>
+            <td>{{ $item->total_time ?? 'N/A' }}</td>
+            <td>{{ $item->status ?? 'N/A' }}</td>
+            <td>{{ $item->priority ?? 'N/A' }}</td>
+            <td>{{ $item->Notes ?? 'N/A' }}</td>
+            <td>
+                <!-- Button to trigger modal for account deletion -->
+                <a class="btn btn-sm btn-info px-2" href="{{ route('Task.Edit', $item->id) }}">Edit</a>
+                <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('Task.Delete', $item->id) }}')">Delete</button>
+            </td>
+        </tr>
+    @else
+        <p>No task right now</p>
+    @endisset
+
   
 
         
