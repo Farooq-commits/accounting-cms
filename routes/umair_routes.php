@@ -24,12 +24,16 @@ use App\Http\Controllers\NonMedicalProposal;
 use App\Http\Controllers\GROUPHEALTHINSURANCE;
 use App\Http\Controllers\ChamberController;
 use App\Http\Controllers\FreelancerController;
+use App\Http\Controllers\LeadInfoController;
 
 
 
 
 
 // routes here
+
+Route::get('Lead/Info', [LeadInfoController::class, 'create'])->name('Lead-info.create');
+
 
 Route::get('Employee/Benefits', [TaxFormController::class, 'Employee'])->name('Employee-Benefits.create');
 Route::post('Employee/Benefits', [TaxFormController::class, 'EmployeeStore'])->name('Employee-Benefits.EmployeeStore');
