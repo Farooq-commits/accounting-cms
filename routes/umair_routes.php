@@ -33,6 +33,8 @@ use App\Http\Controllers\LeadInfoController;
 // routes here
 
 Route::get('Lead/Info', [LeadInfoController::class, 'create'])->name('Lead-info.create');
+Route::post('Lead/Info', [LeadInfoController::class, 'store'])->name('Lead-info.store');
+
 
 
 Route::get('Employee/Benefits', [TaxFormController::class, 'Employee'])->name('Employee-Benefits.create');

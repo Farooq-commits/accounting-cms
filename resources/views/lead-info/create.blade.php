@@ -3,7 +3,7 @@
 
     
  <div class="content-wrapper">
-<form action="{{ url('Quotes/4')}}" method="Get" enctype="multipart/form-data">
+<form action="{{ url('Lead/Info')}}" method="Post" enctype="multipart/form-data">
 @csrf
 
     <div class="card my-2" id="cloneILPContainer">
@@ -232,19 +232,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="ntn_registration_indv" value="NTN Registration INDV[250]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="ntn_registration_indv" value="NTN Registration INDV[250]">
                         <label class="form-check-label" for="ntn_registration_indv">
                             NTN Registration INDV
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="ntn_registration_self_employed" value="NTN registration Self Employed[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="ntn_registration_self_employed" value="NTN registration Self Employed[5000]">
                         <label class="form-check-label" for="ntn_registration_self_employed">
                             NTN registration Self Employed
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="password_recovery" value="Password Recovery[1000+]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="password_recovery" value="Password Recovery[1000+]">
                         <label class="form-check-label" for="password_recovery">
                             Password Recovery
                         </label>
@@ -254,19 +254,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="no_income" value="No Income[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="no_income" value="No Income[1000]">
                         <label class="form-check-label" for="no_income">
                             No Income
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="insurance_agent_new" value="Insurance Agent - New - To be trained - Commissions Only[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="insurance_agent_new" value="Insurance Agent - New - To be trained - Commissions Only[1000]">
                         <label class="form-check-label" for="insurance_agent_new">
                             Insurance Agent - New - To be trained - Commissions Only
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="insurance_agent_with_code" value="Insurance Agent - With Code - Commissions Only[2000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="insurance_agent_with_code" value="Insurance Agent - With Code - Commissions Only[2000]">
                         <label class="form-check-label" for="insurance_agent_with_code">
                             Insurance Agent - With Code - Commissions Only
                         </label>
@@ -276,19 +276,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="commission_plus_salary" value="Commission Plus Salary[3500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="commission_plus_salary" value="Commission Plus Salary[3500]">
                         <label class="form-check-label" for="commission_plus_salary">
                             Commission Plus Salary
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="commissions_plus_1_pension" value="Commissions Plus 1 Pension[3000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="commissions_plus_1_pension" value="Commissions Plus 1 Pension[3000]">
                         <label class="form-check-label" for="commissions_plus_1_pension">
                             Commissions Plus 1 Pension
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="commission_plus_self_employment" value="Commission Plus Self Emplyment[6000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="commission_plus_self_employment" value="Commission Plus Self Emplyment[6000]">
                         <label class="form-check-label" for="commission_plus_self_employment">
                             Commission Plus Self Emplyment
                         </label>
@@ -301,19 +301,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="pension_1_pension_only" value="Pension - 1 Pension Only[2000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="pension_1_pension_only" value="Pension - 1 Pension Only[2000]">
                         <label class="form-check-label" for="pension_1_pension_only">
                             Pension - 1 Pension Only
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="each_additional_pension" value="Each Additional Pension[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="each_additional_pension" value="Each Additional Pension[1000]">
                         <label class="form-check-label" for="each_additional_pension">
                             Each Additional Pension
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="pension_plus_salary" value="Pension Plus Salary[3500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="pension_plus_salary" value="Pension Plus Salary[3500]">
                         <label class="form-check-label" for="pension_plus_salary">
                             Pension Plus Salary
                         </label>
@@ -323,19 +323,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="pension_plus_self_employment" value="Pension Plus Self Employment[6000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="pension_plus_self_employment" value="Pension Plus Self Employment[6000]">
                         <label class="form-check-label" for="pension_plus_self_employment">
                             Pension Plus Self Employment
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="salaried_employee_salary_only" value="Salaried Employee Salary Only[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="salaried_employee_salary_only" value="Salaried Employee Salary Only[2500]">
                         <label class="form-check-label" for="salaried_employee_salary_only">
                             Salaried Employee Salary Only
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="salary_plus_self_employment" value="Salary Plus Self Employment[6000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="salary_plus_self_employment" value="Salary Plus Self Employment[6000]">
                         <label class="form-check-label" for="salary_plus_self_employment">
                             Salary Plus Self Employment
                         </label>
@@ -345,19 +345,19 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="rental_income_only" value="Rental Income ONLY[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="rental_income_only" value="Rental Income ONLY[2500]">
                         <label class="form-check-label" for="rental_income_only">
                             Rental Income ONLY
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="profit_from_debt_only" value="Profit from Debt ONLY[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="profit_from_debt_only" value="Profit from Debt ONLY[2500]">
                         <label class="form-check-label" for="profit_from_debt_only">
                             Profit from Debt ONLY
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="dividend_income_only" value="Dividend Income ONLY[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="dividend_income_only" value="Dividend Income ONLY[2500]">
                         <label class="form-check-label" for="dividend_income_only">
                             Dividend Income ONLY
                         </label>
@@ -370,25 +370,25 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="sole_proprietorship" value="Sole Proprietorship/Freelancer/Professional ONLY[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="sole_proprietorship" value="Sole Proprietorship/Freelancer/Professional ONLY[5000]">
                         <label class="form-check-label" for="sole_proprietorship">
                             Sole Proprietorship/Freelancer/Professional ONLY
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="amended_return" value="Amended Return[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="amended_return" value="Amended Return[5000]">
                         <label class="form-check-label" for="amended_return">
                             Amended Return
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_profit_on_debt" value="Add for Profit on Debt with Tax[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_profit_on_debt" value="Add for Profit on Debt with Tax[500]">
                         <label class="form-check-label" for="add_profit_on_debt">
                             Add for Profit on Debt with Tax
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_dividend_income" value="Add for Dividend Income with Tax[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_dividend_income" value="Add for Dividend Income with Tax[500]">
                         <label class="form-check-label" for="add_dividend_income">
                             Add for Dividend Income with Tax
                         </label>
@@ -398,25 +398,25 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_rental_income" value="Add for Rental Income with Tax[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_rental_income" value="Add for Rental Income with Tax[500]">
                         <label class="form-check-label" for="add_rental_income">
                             Add for Rental Income with Tax
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_capital_gains" value="Add for Capital Gains[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_capital_gains" value="Add for Capital Gains[500]">
                         <label class="form-check-label" for="add_capital_gains">
                             Add for Capital Gains
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_loan" value="Add for Loan[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_loan" value="Add for Loan[500]">
                         <label class="form-check-label" for="add_loan">
                             Add for Loan
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="add_bonds_certificates" value="Add for Bonds & Certificates[500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="add_bonds_certificates" value="Add for Bonds & Certificates[500]">
                         <label class="form-check-label" for="add_bonds_certificates">
                             Add for Bonds & Certificates
                         </label>
@@ -426,13 +426,13 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="challan" value="Challan[0]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="challan" value="Challan[0]">
                         <label class="form-check-label" for="challan">
                             Challan
                         </label>
                     </div>
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="wealth_statement" value="Wealth Statement w Tax[0]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="wealth_statement" value="Wealth Statement w Tax[0]">
                         <label class="form-check-label" for="wealth_statement">
                             Wealth Statement w Tax
                         </label>
@@ -449,7 +449,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="self_employed" value="Self Employed[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="self_employed" value="Self Employed[5000]">
                         <label class="form-check-label" for="self_employed">
                             Self Employed
                         </label>
@@ -459,7 +459,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="partnership_aop_company" value="Partnership/AOP/Company[10000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="partnership_aop_company" value="Partnership AOP Company[10000]">
                         <label class="form-check-label" for="partnership_aop_company">
                             Partnership/AOP/Company
                         </label>
@@ -475,7 +475,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="password_recovery" value="Password Recovery[1000+]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="password_recovery" value="Password Recovery[1000+]">
                         <label class="form-check-label" for="password_recovery">
                             Password Recovery
                         </label>
@@ -485,7 +485,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="quarterly_salary_withholding_tax_filing" value="Quarterly Salary Withholding Tax Filing[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="quarterly_salary_withholding_tax_filing" value="Quarterly Salary Withholding Tax Filing[5000]">
                         <label class="form-check-label" for="quarterly_salary_withholding_tax_filing">
                             Quarterly Salary Withholding Tax Filing
                         </label>
@@ -495,7 +495,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="gst_pst_registration" value="GST/PST Registration[10000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="gst_pst_registration" value="GST/PST Registration[10000]">
                         <label class="form-check-label" for="gst_pst_registration">
                             GST/PST Registration
                         </label>
@@ -505,7 +505,7 @@
             <div class="col-md-6">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="options" id="monthly_gst_pst_filing" value="Monthly GST/PST Filing[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="monthly_gst_pst_filing" value="Monthly GST/PST Filing[5000]">
                         <label class="form-check-label" for="monthly_gst_pst_filing">
                             Monthly GST/PST Filing
                         </label>
@@ -521,7 +521,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="fees" id="setup_fees" value="Set Up Fees[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="setup_fees" value="Set Up Fees[5000]">
                         <label class="form-check-label" for="setup_fees">
                             Set Up Fees
                         </label>
@@ -531,7 +531,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="fees" id="monthly_service_fees" value="Montly Service Fees[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="monthly_service_fees" value="Montly Service Fees[5000]">
                         <label class="form-check-label" for="monthly_service_fees">
                             Montly Service Fees
                         </label>
@@ -541,7 +541,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="fees" id="monthly_fees_per_transaction" value="Monthly Fees Per Transaction[100]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="monthly_fees_per_transaction" value="Monthly Fees Per Transaction[100]">
                         <label class="form-check-label" for="monthly_fees_per_transaction">
                             Monthly Fees Per Transaction
                         </label>
@@ -558,7 +558,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="business_setup_sole_proprietor" value="Business Set Up- Sole Proprietor[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="business_setup_sole_proprietor" value="Business Set Up- Sole Proprietor[5000]">
                         <label class="form-check-label" for="business_setup_sole_proprietor">
                             Business Set Up- Sole Proprietor
                         </label>
@@ -568,7 +568,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="business_setup_partnership_aop_company" value="Business Set Up Partnership/AOP/Company[20000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="business_setup_partnership_aop_company" value="Business Set Up Partnership/AOP/Company[20000]">
                         <label class="form-check-label" for="business_setup_partnership_aop_company">
                             Business Set Up Partnership/AOP/Company
                         </label>
@@ -578,7 +578,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="employee_benefits_withholding" value="Employee Benefits with Withholding per Employee Monthly">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="employee_benefits_withholding" value="Employee Benefits with Withholding per Employee Monthly">
                         <label class="form-check-label" for="employee_benefits_withholding">
                             Employee Benefits with Withholding per Employee Monthly
                         </label>
@@ -588,7 +588,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="pseb_pta_registration" value="PSEB/PTA Registration[20000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="pseb_pta_registration" value="PSEB/PTA Registration[20000]">
                         <label class="form-check-label" for="pseb_pta_registration">
                             PSEB/PTA Registration
                         </label>
@@ -598,7 +598,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="ipo_trademark_patent_copyright" value="IPO-Trademark/Patent/Copyright[50000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="ipo_trademark_patent_copyright" value="IPO-Trademark/Patent/Copyright[50000]">
                         <label class="form-check-label" for="ipo_trademark_patent_copyright">
                             IPO-Trademark/Patent/Copyright
                         </label>
@@ -608,7 +608,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="annual_secp_filing" value="Annual SECP Filing[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="annual_secp_filing" value="Annual SECP Filing[5000]">
                         <label class="form-check-label" for="annual_secp_filing">
                             Annual SECP Filing
                         </label>
@@ -624,7 +624,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="sole_proprietorship_freelancer_professional" value="Sole Proprietorship/Freelancer/Professional[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="sole_proprietorship_freelancer_professional" value="Sole Proprietorship Freelancer Professional[5000]">
                         <label class="form-check-label" for="sole_proprietorship_freelancer_professional">
                             Sole Proprietorship/Freelancer/Professional
                         </label>
@@ -634,13 +634,14 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="partnership_aop_company" value="Partnership/AOP//Company[10000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="partnership_aop_company" value="Partnership AOP Company[10000]">
                         <label class="form-check-label" for="partnership_aop_company">
                             Partnership/AOP//Company
                         </label>
                     </div>
                 </div>
             </div>
+
         </div>
 
          
@@ -651,7 +652,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="set_up_fee" value="Set Up Fee[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="set_up_fee" value="Set Up Fee[5000]">
                         <label class="form-check-label" for="set_up_fee">
                             Set Up Fee
                         </label>
@@ -661,7 +662,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="logo" value="Logo[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="logo" value="Logo[5000]">
                         <label class="form-check-label" for="logo">
                             Logo
                         </label>
@@ -671,7 +672,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="domain_name" value="Domain Name[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="domain_name" value="Domain Name[5000]">
                         <label class="form-check-label" for="domain_name">
                             Domain Name
                         </label>
@@ -683,7 +684,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="ssl" value="SSL[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="ssl" value="SSL[2500]">
                         <label class="form-check-label" for="ssl">
                             SSL
                         </label>
@@ -693,7 +694,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="privacy_protection" value="Privacy Protection[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="privacy_protection" value="Privacy Protection[2500]">
                         <label class="form-check-label" for="privacy_protection">
                             Privacy Protection
                         </label>
@@ -703,7 +704,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="hosting_monthly" value="Hosting-Monthly[2500]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="hosting_monthly" value="Hosting-Monthly[2500]">
                         <label class="form-check-label" for="hosting_monthly">
                             Hosting-Monthly
                         </label>
@@ -715,7 +716,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="social_media_icons" value="Social Media Icons[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="social_media_icons" value="Social Media Icons[1000]">
                         <label class="form-check-label" for="social_media_icons">
                             Social Media Icons
                         </label>
@@ -725,7 +726,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="chat_bot" value="Chat Bot[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="chat_bot" value="Chat Bot[5000]">
                         <label class="form-check-label" for="chat_bot">
                             Chat Bot
                         </label>
@@ -735,7 +736,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="favicon" value="Favicon[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="favicon" value="Favicon[1000]">
                         <label class="form-check-label" for="favicon">
                             Favicon
                         </label>
@@ -748,7 +749,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="google_search_console" value="Google Search Console[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="google_search_console" value="Google Search Console[1000]">
                         <label class="form-check-label" for="google_search_console">
                             Google Search Console
                         </label>
@@ -756,7 +757,7 @@
                 </div>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="google_analytics" value="Google Analytics[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="google_analytics" value="Google Analytics[1000]">
                         <label class="form-check-label" for="google_analytics">
                             Google Analytics
                         </label>
@@ -764,7 +765,7 @@
                 </div>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="facebook_pixel" value="Facebook Pixel[1000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="facebook_pixel" value="Facebook Pixel[1000]">
                         <label class="form-check-label" for="facebook_pixel">
                             Facebook Pixel
                         </label>
@@ -774,7 +775,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="customer_research" value="Each Customer Research & Analysis[5000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="customer_research" value="Each Customer Research & Analysis[5000]">
                         <label class="form-check-label" for="customer_research">
                             Each Customer Research & Analysis
                         </label>
@@ -782,7 +783,7 @@
                 </div>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="design_development" value="Design & Development Per Page[2500]">
+                        <input class="form-check-input" type="checkbox" name="design_development" id="design_development" value="Design & Development Per Page[2500]">
                         <label class="form-check-label" for="design_development">
                             Design & Development Per Page
                         </label>
@@ -800,7 +801,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="seo_content" value="SEO Optimized Content Per Page[2500]">
+                        <input class="form-check-input" type="checkbox" name="seo_content" id="seo_content" value="SEO Optimized Content Per Page[2500]">
                         <label class="form-check-label" for="seo_content">
                             SEO Optimized Content Per Page
                         </label>
@@ -816,7 +817,7 @@
                 </div>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="landing_page" value="Landing Page[10000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="landing_page" value="Landing Page[10000]">
                         <label class="form-check-label" for="landing_page">
                             Landing Page
                         </label>
@@ -829,7 +830,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="social_media_creation" value="Social Media Page Creation/Per Platform[2500]">
+                        <input class="form-check-input" type="checkbox" name="social_media_creation" id="social_media_creation" value="Social Media Page Creation/Per Platform[2500]">
                         <label class="form-check-label" for="social_media_creation">
                             Social Media Page Creation/Per Platform
                         </label>
@@ -842,7 +843,7 @@
                 <br>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="social_media_post" value="Each Social Media Post Creation & Posting[5000]">
+                        <input class="form-check-input" type="checkbox" name="social_media_post" id="social_media_post" value="Each Social Media Post Creation & Posting[5000]">
                         <label class="form-check-label" for="social_media_post">
                             Each Social Media Post Creation & Posting
                         </label>
@@ -856,7 +857,7 @@
                 </div>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="seo_blog" value="Each Posted SEO Optimized Blog per 100 words[1000]">
+                        <input class="form-check-input" type="checkbox" name="seo_blog" id="seo_blog" value="Each Posted SEO Optimized Blog per 100 words[1000]">
                         <label class="form-check-label" for="seo_blog">
                             Each Posted SEO Optimized Blog per 100 words
                         </label>
@@ -872,7 +873,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="non_paid_backlink" value="Each Non Paid BackLink[500]">
+                        <input class="form-check-input" type="checkbox" name="non_paid_backlink" id="non_paid_backlink" value="Each Non Paid BackLink[500]">
                         <label class="form-check-label" for="non_paid_backlink">
                             Each Non Paid BackLink
                         </label>
@@ -886,7 +887,7 @@
                 <br>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="facebook_ad_campaign" value="Monthly Facebook Social Media Paid Ad Campaign[20000]">
+                        <input class="form-check-input" type="checkbox" name="facebook_ad_campaign" id="facebook_ad_campaign" value="Monthly Facebook Social Media Paid Ad Campaign[20000]">
                         <label class="form-check-label" for="facebook_ad_campaign">
                             Monthly Facebook Social Media Paid Ad Campaign
                         </label>
@@ -901,7 +902,7 @@
                 <br>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="google_ppc" value="Google PPC Search Ad Monthly Fee[25000]">
+                        <input class="form-check-input" type="checkbox" name="service[]" id="google_ppc" value="Google PPC Search Ad Monthly Fee[25000]">
                         <label class="form-check-label" for="google_ppc">
                             Google PPC Search Ad Monthly Fee
                         </label>
@@ -912,7 +913,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="monthly_seo" value="Monthly SEO Per Page[2500]">
+                        <input class="form-check-input" type="checkbox" name="monthly_seo" id="monthly_seo" value="Monthly SEO Per Page[2500]">
                         <label class="form-check-label" for="monthly_seo">
                             Monthly SEO Per Page
                         </label>
@@ -927,7 +928,7 @@
                 <br>
                 <div class="form-group">
                     <div class="form-check">
-                        <input class="form-check-input" type="radio" name="services" id="monthly_maintenance" value="Monthly Website Maintenance Per Page[2000]">
+                        <input class="form-check-input" type="checkbox" name="monthly_maintenance" id="monthly_maintenance" value="Monthly Website Maintenance Per Page[2000]">
                         <label class="form-check-label" for="monthly_maintenance">
                             Monthly Website Maintenance Per Page
                         </label>
