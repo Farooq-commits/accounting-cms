@@ -672,14 +672,14 @@
 
           @can('lead info')
           <li class="nav-item menu-items">
-            <a class="nav-link" data-toggle="collapse" href="#auth399" aria-expanded="false" aria-controls="auth399">
+            <a class="nav-link" data-toggle="collapse" href="#auth3991" aria-expanded="false" aria-controls="auth3991">
               <span class="menu-icon">
                 <i class="mdi mdi-security"></i>
               </span>
               <span class="menu-title">Lead Info</span>
               <i class="menu-arrow"></i>
             </a>
-            <div class="collapse" id="auth399">
+            <div class="collapse" id="auth3991">
               <ul class="nav flex-column sub-menu">
                 <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Lead/Info') }}"> Add Lead </a></li>
                 <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Lead/Info/list') }}"> Lead List </a></li>
