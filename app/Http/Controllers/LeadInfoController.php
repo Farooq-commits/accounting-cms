@@ -14,15 +14,45 @@ class LeadInfoController extends Controller
     public function create(){
         return view('lead-info.create');
     }
-    
-    // public function store(Request $request){
-    //     dd($request);
 
-    //     return view('lead-info.create');
-    // }
+    public function index()
+    {
+        $leads = LeadInfo::select('id', 'affiliate', 'cnic', 'phone', 'email', 'business_name')
+                         ->orderBy('created_at', 'desc')
+                        //  ->limit(5)
+                         ->get();
+    
+        return view('lead-info.index', compact('leads'));
+    }
+
+    public function show($id)
+    {
+        // $lead = LeadInfo::findOrFail($id);
+        $lead = LeadInfo::with('services')->findOrFail($id);
+    
+        return view('lead-info.show', compact('lead'));
+    }
+
+    public function destroy($id)
+    {
+        // Find the lead info by id
+        $lead = LeadInfo::findOrFail($id);
+        
+        // Delete associated lead services
+        $lead->services()->delete();
+        
+        // Delete the lead info
+        $lead->delete();
+        
+        return redirect()->route('Lead-info.index')->with('message', 'Lead info and associated services deleted successfully.');
+    }
+    
+    
+
 
     public function store(Request $request)
 {
+    //     dd($request);
     // Validate the request data (optional, but recommended)
     $validatedData = $request->validate([
         'affiliate' => 'nullable|string',

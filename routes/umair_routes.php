@@ -34,6 +34,10 @@ use App\Http\Controllers\LeadInfoController;
 
 Route::get('Lead/Info', [LeadInfoController::class, 'create'])->name('Lead-info.create');
 Route::post('Lead/Info', [LeadInfoController::class, 'store'])->name('Lead-info.store');
+Route::get('Lead/Info/list', [LeadInfoController::class, 'index'])->name('Lead-info.index');
+Route::delete('Lead/Info/{id}', [LeadInfoController::class, 'destroy'])->name('Lead-info.destroy');
+Route::get('Lead/Info/{id}', [LeadInfoController::class, 'show'])->name('Lead-info.show');
+
 
 
 
