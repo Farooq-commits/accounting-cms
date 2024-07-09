@@ -14,22 +14,28 @@
 
     
          <div class="row">
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="affiliate">Affiliate</label>
-                    <input type="text" class="form-control" id="affiliate" name="affiliate">
+                    <input type="text" class="form-control" id="affiliate" name="affiliate" required>
+                    <div class="invalid-feedback" id="affiliate_error"></div>
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="cnic">CNIC</label>
-                    <input type="text" class="form-control" id="cnic" name="cnic">
+                    <input type="text" class="form-control" id="cnic" name="cnic" pattern="\d{5}-\d{7}-\d" title="CNIC should be in the format 12345-1234567-1" >
+                    <div class="invalid-feedback" id="cnic_error"></div>
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="ntn">NTN</label>
-                    <input type="text" class="form-control" id="ntn" name="ntn">
+                    <input type="text" class="form-control" id="ntn" name="ntn" >
+                    <div class="invalid-feedback" id="ntn_error"></div>
                 </div>
             </div>
         </div>
@@ -37,39 +43,49 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="phone">Phone</label>
-                    <input type="text" class="form-control" id="phone" name="phone">
+                    <input type="tel" class="form-control" id="phone" name="phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" required>
+                    <div class="invalid-feedback" id="phone_error"></div>
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" class="form-control" id="email" name="email">
+                    <input type="email" class="form-control" id="email" name="email" required>
+                    <div class="invalid-feedback" id="email_error"></div>
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="contact_name">Contact Name</label>
-                    <input type="text" class="form-control" id="contact_name" name="contact_name">
+                    <input type="text" class="form-control" id="contact_name" name="contact_name" required>
+                    <div class="invalid-feedback" id="contact_name_error"></div>
                 </div>
             </div>
+
         </div>
+
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="iris_username">IRIS Username</label>
-                    <input type="text" class="form-control" id="iris_username" name="iris_username">
+                    <input type="text" class="form-control" id="iris_username" name="iris_username" required>
+                    <div class="invalid-feedback" id="iris_username_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="iris_password">IRIS Password</label>
-                    <input type="password" class="form-control" id="iris_password" name="iris_password">
+                    <input type="password" class="form-control" id="iris_password" name="iris_password" required>
+                    <div class="invalid-feedback" id="iris_password_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pta_username">PTA Username</label>
-                    <input type="text" class="form-control" id="pta_username" name="pta_username">
+                    <input type="text" class="form-control" id="pta_username" name="pta_username" required>
+                    <div class="invalid-feedback" id="pta_username_error"></div>
                 </div>
             </div>
         </div>
@@ -77,29 +93,32 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pta_password">PTA Password</label>
-                    <input type="password" class="form-control" id="pta_password" name="pta_password">
+                    <input type="password" class="form-control" id="pta_password" name="pta_password" required>
+                    <div class="invalid-feedback" id="pta_password_error"></div>
                 </div>
             </div>
         </div>
-        
-
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="business_name">Business/Employer Name</label>
-                    <input type="text" class="form-control" id="business_name" name="business_name">
+                    <input type="text" class="form-control" id="business_name" name="business_name" required>
+                    <div class="invalid-feedback" id="business_name_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="business_phone">Business Phone</label>
-                    <input type="text" class="form-control" id="business_phone" name="business_phone">
+                    <input type="tel" class="form-control" id="business_phone" name="business_phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" required>
+                    <div class="invalid-feedback" id="business_phone_error"></div>
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="work_type">Type of Work/Business</label>
-                    <input type="text" class="form-control" id="work_type" name="work_type">
+                    <input type="text" class="form-control" id="work_type" name="work_type" required>
+                    <div class="invalid-feedback" id="work_type_error"></div>
                 </div>
             </div>
         </div>
@@ -107,19 +126,22 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="secp_username">SECP User Name</label>
-                    <input type="text" class="form-control" id="secp_username" name="secp_username">
+                    <input type="text" class="form-control" id="secp_username" name="secp_username" required>
+                    <div class="invalid-feedback" id="secp_username_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="secp_password">SECP Password</label>
-                    <input type="password" class="form-control" id="secp_password" name="secp_password">
+                    <input type="password" class="form-control" id="secp_password" name="secp_password" required>
+                    <div class="invalid-feedback" id="secp_password_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pseb_username">PSEB User Name</label>
-                    <input type="text" class="form-control" id="pseb_username" name="pseb_username">
+                    <input type="text" class="form-control" id="pseb_username" name="pseb_username" required>
+                    <div class="invalid-feedback" id="pseb_username_error"></div>
                 </div>
             </div>
         </div>
@@ -127,29 +149,31 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pseb_password">PSEB Password</label>
-                    <input type="password" class="form-control" id="pseb_password" name="pseb_password">
+                    <input type="password" class="form-control" id="pseb_password" name="pseb_password" required>
+                    <div class="invalid-feedback" id="pseb_password_error"></div>
                 </div>
             </div>
         </div>
-
-        
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="lead_date">Lead Date</label>
-                    <input type="date" class="form-control" id="lead_date" name="lead_date">
+                    <input type="date" class="form-control" id="lead_date" name="lead_date" required>
+                    <div class="invalid-feedback" id="lead_date_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="lead_source">Lead Source</label>
-                    <input type="text" class="form-control" id="lead_source" name="lead_source">
+                    <input type="text" class="form-control" id="lead_source" name="lead_source" required>
+                    <div class="invalid-feedback" id="lead_source_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="follow_up_datetime">Follow up Date/Time</label>
-                    <input type="datetime-local" class="form-control" id="follow_up_datetime" name="follow_up_datetime">
+                    <input type="datetime-local" class="form-control" id="follow_up_datetime" name="follow_up_datetime" required>
+                    <div class="invalid-feedback" id="follow_up_datetime_error"></div>
                 </div>
             </div>
         </div>
@@ -157,19 +181,22 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="follow_up_type">Type of Follow up</label>
-                    <input type="text" class="form-control" id="follow_up_type" name="follow_up_type">
+                    <input type="text" class="form-control" id="follow_up_type" name="follow_up_type" required>
+                    <div class="invalid-feedback" id="follow_up_type_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="retainer_payment">Retainer/Advance Payment</label>
-                    <input type="number" step="0.01" class="form-control" id="retainer_payment" name="retainer_payment">
+                    <input type="number" step="0.01" class="form-control" id="retainer_payment" name="retainer_payment" required>
+                    <div class="invalid-feedback" id="retainer_payment_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="payment_date">Date of Payment</label>
-                    <input type="date" class="form-control" id="payment_date" name="payment_date">
+                    <input type="date" class="form-control" id="payment_date" name="payment_date" required>
+                    <div class="invalid-feedback" id="payment_date_error"></div>
                 </div>
             </div>
         </div>
@@ -177,22 +204,26 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="invoice_date">Invoice Date</label>
-                    <input type="date" class="form-control" id="invoice_date" name="invoice_date">
+                    <input type="date" class="form-control" id="invoice_date" name="invoice_date" required>
+                    <div class="invalid-feedback" id="invoice_date_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="balance_due">Balance Due</label>
-                    <input type="number" step="0.01" class="form-control" id="balance_due" name="balance_due">
+                    <input type="number" step="0.01" class="form-control" id="balance_due" name="balance_due" required>
+                    <div class="invalid-feedback" id="balance_due_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="balance_due_date">Balance Due Date</label>
-                    <input type="date" class="form-control" id="balance_due_date" name="balance_due_date">
+                    <input type="date" class="form-control" id="balance_due_date" name="balance_due_date" required>
+                    <div class="invalid-feedback" id="balance_due_date_error"></div>
                 </div>
             </div>
         </div>
+        
         
         <br>
         <p class="card-description">Individual Services</p> 
@@ -924,6 +955,117 @@
 </form>
 <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
 
+<script>
+    $(document).ready(function() {
+    // $("form").on("submit", function(event) {
+    //     let isValid = true;
 
+    //     // Clear previous error messages
+    //     $(".invalid-feedback").text("");
+
+    //     // CNIC validation
+    //     const cnicPattern = /^\d{5}-\d{7}-\d{1}$/;
+    //     if (!cnicPattern.test($("#cnic").val())) {
+    //         $("#cnic_error").text("Please enter a valid CNIC in the format 12345-1234567-1.");
+    //         isValid = false;
+    //     }
+
+    //     // Phone validation
+    //     const phonePattern = /^\d{10,15}$/;
+    //     if (!phonePattern.test($("#phone").val())) {
+    //         $("#phone_error").text("Please enter a valid phone number (10-15 digits).");
+    //         isValid = false;
+    //     }
+
+    //     // Business Phone validation
+    //     if (!phonePattern.test($("#business_phone").val())) {
+    //         $("#business_phone_error").text("Please enter a valid phone number (10-15 digits).");
+    //         isValid = false;
+    //     }
+
+    //     // Email validation
+    //     const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    //     if (!emailPattern.test($("#email").val())) {
+    //         $("#email_error").text("Please enter a valid email address.");
+    //         isValid = false;
+    //     }
+
+    //     if (!isValid) {
+    //         event.preventDefault();
+    //     }
+    // });
+
+    //  specific fields 
+    $("#cnic").on("input", function() {
+        const cnicPattern = /^\d{5}-\d{7}-\d{1}$/;
+        const cnicValue = $(this).val();
+
+        if (cnicPattern.test(cnicValue)) {
+            $("#cnic_error").text("").hide();
+            $(this).removeClass("is-invalid").addClass("is-valid");
+        } else {
+            $("#cnic_error").text("Please enter a valid CNIC in the format 12345-1234567-1.").show();
+            $(this).removeClass("is-valid").addClass("is-invalid");
+        }
+    });
+
+    $("#ntn").on("input", function() {
+        const ntnPattern = /^\d{7}-\d{1}$/; // Adjust the pattern based on your NTN format requirements
+        const ntnValue = $(this).val();
+
+        if (ntnPattern.test(ntnValue)) {
+            $("#ntn_error").text("").hide();
+            $(this).removeClass("is-invalid").addClass("is-valid");
+        } else {
+            $("#ntn_error").text("Please enter a valid NTN in the format 1234567-1.").show();
+            $(this).removeClass("is-valid").addClass("is-invalid");
+        }
+    });
+
+    $("#phone").on("input", function() {
+        const phonePattern = /^\d{10,15}$/;
+        const phoneValue = $(this).val();
+
+        if (phonePattern.test(phoneValue)) {
+            $("#phone_error").text("").hide();
+            $(this).removeClass("is-invalid").addClass("is-valid");
+        } else {
+            $("#phone_error").text("Phone number should be 10-15 digits.").show();
+            $(this).removeClass("is-valid").addClass("is-invalid");
+        }
+    });
+
+    $("#email").on("input", function() {
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const emailValue = $(this).val();
+
+        if (emailPattern.test(emailValue)) {
+            $("#email_error").text("").hide();
+            $(this).removeClass("is-invalid").addClass("is-valid");
+        } else {
+            $("#email_error").text("Please enter a valid email address.").show();
+            $(this).removeClass("is-valid").addClass("is-invalid");
+        }
+    });
+
+    $("#business_phone").on("input", function() {
+                const phonePattern = /^\d{10,15}$/;
+                const phoneValue = $(this).val();
+
+                if (phonePattern.test(phoneValue)) {
+                    $("#business_phone_error").text("").hide();
+                    $(this).removeClass("is-invalid").addClass("is-valid");
+                } else {
+                    $("#business_phone_error").text("Phone number should be 10-15 digits.").show();
+                    $(this).removeClass("is-valid").addClass("is-invalid");
+                }
+            });
+
+
+
+
+});
+
+</script>
 
 @endsection
