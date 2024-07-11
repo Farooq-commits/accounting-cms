@@ -144,6 +144,8 @@ Route::post('Team-Member/Time-Sheet/Update/{id}', [TimeSheetController::class, '
 // ali Edit Update end
 
 Route::get('Team-Member/Pay-Sheet/{id}', [MemberPay::class, 'MembersPay'])->name('MemberPay.create');
+Route::get('Team-Member/Pay-Sheet2/{id}', [MemberPay::class, 'MembersPay2'])->name('MemberPay.create2');
+
 Route::get('Team-Member/Master-Pay', [MemberPay::class, 'MasterPay'])->name('MasterPay.create');
 Route::post('/pay-run', [PayRunController::class, 'store'])->name('pay-run.store');
 Route::delete('pay-Delete/{id}', [PayRunController::class, 'destroy'])->name('pay-run.destroy');

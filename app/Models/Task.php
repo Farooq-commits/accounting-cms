@@ -18,6 +18,9 @@ class Task extends Model
         'End_time',
         'Notes',
         'DueDate',
+        
+        'user_id',
+        'priority',
 
     ];
 

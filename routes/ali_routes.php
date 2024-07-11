@@ -64,6 +64,8 @@ Route::get('send-email/{email}', [Employee_Freelancer_ContractorInfo::class, 'se
 Route::get('Payslip-View/{id}', [payslip::class, 'payslip'])->name('payslip');
 
 Route::get('Pay-Run/{id}', [PayRun::class, 'payRun'])->name('PayRun');
+Route::get('Pay-Run2/{id}', [PayRun::class, 'payRun2'])->name('PayRun2');
+
 
 Route::get('Income-Tax-Return/{id}', [Income_Tax_ReturnController::class, 'index']);
 

@@ -299,8 +299,14 @@ class ProjectManage extends Controller
         // ->orderBy('created_at', 'asc')
         // ->first();
 
+        // $item = Task::where('user_id', $id)
+        // ->whereIn('status', ['Pending', 'Working'])
+        // ->orderBy('created_at', 'asc')
+        // ->first();
+        
         $item = Task::where('user_id', $id)
         ->whereIn('status', ['Pending', 'Working'])
+        ->orderBy('priority', 'desc')
         ->orderBy('created_at', 'asc')
         ->first();
 

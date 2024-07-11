@@ -639,9 +639,12 @@
               <li class="nav-item"> <a class="nav-link" href="{{ URL::to('task/sheet', $teamMemberId) }}"> Task Sheet </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('task/sheet-history', $teamMemberId) }}"> Task History </a></li>
               <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Team-Member/Time-Sheet', $teamMemberId) }}"> Time Sheet </a></li>
-              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Team-Member/Pay-Sheet', $teamMemberId) }}"> Pay Sheet </a></li>
-              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Pay-Run', $teamMemberId) }}"> Pay Run </a></li>
-              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('ViewTeamMember', $teamMemberId) }}"> Info Sheet </a></li>
+              {{-- <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Team-Member/Pay-Sheet', $teamMemberId) }}"> Pay Sheet </a></li> --}}
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Team-Member/Pay-Sheet2', $teamMemberId) }}"> Pay Sheet </a></li>
+              {{-- <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Pay-Run', $teamMemberId) }}"> Pay Run </a></li> --}}
+              <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Pay-Run2', $teamMemberId) }}"> Pay Run </a></li>
+
+              {{-- <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('ViewTeamMember', $teamMemberId) }}"> Info Sheet </a></li> --}}
 
 
 

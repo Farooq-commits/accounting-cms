@@ -22,4 +22,17 @@ class PayRun extends Controller
 
         return view('ali.payRun',compact('member','data','Pay'));
     }
+
+
+    public function payRun2($id){
+        $data = TimeSheet::all(); 
+        $member = AddTeam_Member::findOrFail($id);
+
+        $Pay = PayRuns::where('team_member_id',$id )
+        ->get();
+
+
+
+        return view('ali.payRun2',compact('member','data','Pay'));
+    }
 }
