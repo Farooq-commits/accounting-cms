@@ -13,10 +13,16 @@ class Kernel extends ConsoleKernel
      * @param  \Illuminate\Console\Scheduling\Schedule  $schedule
      * @return void
      */
+
+    protected $commands = [
+        Commands\taskTimeCheck::class
+    ];
+ 
     protected function schedule(Schedule $schedule)
     {
         // $schedule->command('inspire')->hourly();
-        $schedule->job(new \App\Jobs\CheckOverdueTasks)->everyMinute();
+        // $schedule->job(new \App\Jobs\CheckOverdueTasks)->everyMinute();
+        $schedule->command('app:task-time-check')->everyMinute();
     }
 
     /**
