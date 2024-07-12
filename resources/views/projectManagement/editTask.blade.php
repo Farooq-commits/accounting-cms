@@ -21,7 +21,7 @@
         </div>
     @endif
 
-        <h4 class="card-title">Add Task </h4>
+        <h4 class="card-title">Edit Task </h4>
          <p class="card-description">Task Info</p>
 
         
@@ -34,8 +34,8 @@
               
             
                 <div class="form-group">
-                    <label for="End_time">Employee End time (From 24 hours formate)</label>
-                    <input type="number" class="form-control" id="End_time" name="End_time" value="{{$task->End_time}}">
+                    <label for="End_time">Completed at</label>
+                    <input type="datetime-local" class="form-control" id="End_time" name="End_time" value="{{ old('End_time', $task->End_time) }}">
                 </div>
             
 
@@ -44,11 +44,13 @@
                 <div class="form-group">
                     <label for="status">Status</label>
                     <select class="form-control" id="status" name="status">
-                        <option value="Pending">Pending</option>
-                        <option value="Working">Working</option>
-                        <option value="Done">Done</option>
+                        <option value="Pending" {{ $task->status == 'Pending' ? 'selected' : '' }}>Pending</option>
+                        <option value="Working" {{ $task->status == 'Working' ? 'selected' : '' }}>Working</option>
+                        <option value="Done" {{ $task->status == 'Done' ? 'selected' : '' }}>Done</option>
+                        <option value="Over Time" {{ $task->status == 'Over Time' ? 'selected' : '' }}>Over Time</option>
                     </select>
                 </div>
+
 
                 <div class="form-group">
                     <label for="long_detail">Notes</label>
@@ -63,14 +65,14 @@
             <div class="col">
 
                 <div class="form-group">
-                    <label for="time_estimate">Time Estimate</label>
-                    <input type="text" class="form-control" id="time_estimate" name="time_estimate" value="{{$task->time_estimate}}">
+                    <label for="time_estimate">Time Estimate (in minutes)</label>
+                    <input type="number" class="form-control" id="time_estimate" name="time_estimate" value="{{$task->time_estimate}}">
                 </div>
 
 
                 <div class="form-group">
-                    <label for="Start_time">Employee Start time (From 24 hours formate) </label>
-                    <input type="number" class="form-control" id="Start_time" name="Start_time" value="{{$task->Start_time}}" >
+                    <label for="Start_time">Started at</label>
+                    <input type="datetime-local" class="form-control" id="Start_time" name="Start_time" value="{{ old('Start_time', $task->Start_time) }}">
                 </div>
 
                 <div class="form-group">

@@ -43,19 +43,19 @@
                     <table class="table table-bordered">
     <thead>
             <tr>
-              <th class="card-title">Task</th>
+              {{-- <th class="card-title">Task</th> --}}
               <th class="card-title">Project</th>
               <th class="card-title">Created At</th>
               <th class="card-title">Due Date</th>
 
               <th class="card-title">Estimated Time</th>
               <th class="card-title">Employe Name</th>
-              <th class="card-title">Employe Start time </th>
+              {{-- <th class="card-title">Employe Start time </th>
               <th class="card-title">Employe End time</th>
-              <th class="card-title">Total Time</th>
+              <th class="card-title">Total Time</th> --}}
               <th class="card-title">Status</th>
               <th class="card-title">Priority</th>
-              <th class="card-title">Notes</th>
+              {{-- <th class="card-title">Notes</th> --}}
               <th class="card-title">Action</th>
             </tr>
     </thead>
@@ -68,22 +68,26 @@
             {{-- <td>
               <a href="{{ URL::TO('Project/page', $item->id) }}">{{ $item->project_name }}</a>
             </td> --}}
-            <td>{{ $item->task_name ?? 'N/A' }}</td>
+
+            {{-- <td>{{ $item->task_name ?? 'N/A' }}</td> --}}
             <td>{{ $item->project->project_name ?? 'N/A' }}</td>
             <td>{{ $item->created_at ?? 'N/A' }}</td>
             <td>{{ $item->DueDate ?? 'N/A' }}</td>
             <td>{{ $item->time_estimate ?? 'N/A' }}</td>
             <td>{{ $item->user->First_Name ?? 'N/A' }}</td>
-            <td>{{ $item->Start_time ?? 'N/A' }}</td>
-            <td>{{ $item->End_time ?? 'N/A' }}</td>
-            <td>{{ $item->total_time ?? 'N/A' }}</td>
+            {{-- <td>{{ $item->Start_time ?? 'N/A' }}</td>
+            <td>{{ $item->End_time ?? 'N/A' }}</td> --}}
+            {{-- <td>{{ $item->total_time ?? 'N/A' }}</td> --}}
             <td>{{ $item->status ?? 'N/A' }}</td>
             <td>{{ $item->priority ?? 'N/A' }}</td>
-            <td>{{ $item->Notes ?? 'N/A' }}</td>
+            {{-- <td>{{ $item->Notes ?? 'N/A' }}</td> --}}
+
             <td>
                 <!-- Button to trigger modal for account deletion -->
-                <a class="btn btn-sm btn-info px-2" href="{{ route('Task.Edit', $item->id) }}">Edit</a>
-                <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('Task.Delete', $item->id) }}')">Delete</button>
+                {{-- <a class="btn btn-sm btn-info px-2" href="{{ route('Task.View', $item->id) }}">Work</a> --}}
+                <a class="btn btn-sm btn-info px-2" href="{{ route('Task.Edit', $item->id) }}">Start Work</a>
+
+                {{-- <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('Task.Delete', $item->id) }}')">Delete</button> --}}
             </td>
         </tr>
     @else

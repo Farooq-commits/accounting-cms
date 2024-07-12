@@ -68,8 +68,8 @@
             <div class="col">
 
                 <div class="form-group">
-                    <label for="time_estimate">Time Estimate</label>
-                    <input type="text" class="form-control" id="time_estimate" name="time_estimate">
+                    <label for="time_estimate">Time Estimate (in minutes)</label>
+                    <input type="number" class="form-control" id="time_estimate" name="time_estimate">
                 </div>
 
                 <div class="form-group">

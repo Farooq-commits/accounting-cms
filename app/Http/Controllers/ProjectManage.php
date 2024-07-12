@@ -114,7 +114,7 @@ class ProjectManage extends Controller
             'status' => 'required|string',
             'user_id' => 'required',
             'project_id' => 'required',
-            'time_estimate' => 'string',
+            'time_estimate' => 'integer',
             'priority' => 'string',
             'Notes' => 'string',
             'DueDate' => 'required',
@@ -148,6 +148,14 @@ class ProjectManage extends Controller
     public function TaskEdit($id){
 
         $task = Task::findOrFail($id);
+
+        if (empty($task->Start_time)) {
+            $task->Start_time = now();
+            $task->status = 'Working';
+            $task->save();
+        }
+
+
         return view('projectManagement.editTask', compact('task','id'));
     }
     
@@ -156,23 +164,34 @@ class ProjectManage extends Controller
         // Validate incoming request data
         $validatedData = $request->validate([
             'task_name' => 'required|string',
-            'End_time' => 'integer|nullable',
+            'End_time' => 'date|nullable',
+            'Start_time' => 'date|nullable',
             'Notes' => 'string|nullable',
-            'time_estimate' => 'string|nullable',
-            'Start_time' => 'integer|nullable',
+            'time_estimate' => 'integer|nullable',
             'status' => 'required|string',
             'total_time' => 'required|numeric',
-
         ]);
-    
+
         // Find the task by its ID
         $task = Task::findOrFail($id);
+
+        // Update the task with the validated data
+        $task->task_name = $validatedData['task_name'];
+        $task->End_time = $validatedData['End_time'] ? \Carbon\Carbon::parse($validatedData['End_time'])->toDateTimeString() : null;
+        $task->Start_time = $validatedData['Start_time'] ? \Carbon\Carbon::parse($validatedData['Start_time'])->toDateTimeString() : null;
+        $task->Notes = $validatedData['Notes'];
+        $task->time_estimate = $validatedData['time_estimate'];
+        $task->status = $validatedData['status'];
+        $task->total_time = $validatedData['total_time'];
+
+        // Save the task
     
         // Check if the status is being updated to 'done'
         $wasTaskDone = $task->status !== 'Done' && $validatedData['status'] === 'Done';
     
         // Update the task with validated data
-        $task->update($validatedData);
+        $task->save();
+       
     
         // If the task status is 'done', create a new timesheet entry
         if ($wasTaskDone) {
@@ -319,6 +338,15 @@ class ProjectManage extends Controller
         $data = $task->where('status', 'Done');
 
         return view('projectManagement.histroyTask', compact('data'));
+    }
+
+    
+    public function TaskView($id)
+    {
+  
+        $data = Task::findOrFail($id);
+
+        return view('projectManagement.taskShow', compact('data'));
     }
 
 }

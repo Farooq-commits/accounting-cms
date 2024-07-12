@@ -122,6 +122,8 @@ Route::get('task/sheet-history/{id}', [ProjectManage::class, 'TaskHistory'])->na
 Route::get('task/history/', [ProjectManage::class, 'TaskHistorys'])->name('TaskHistorys');
 // task history done // Ali end
 
+Route::get('Task/View/{id}', [ProjectManage::class, 'TaskView'])->name('Task.View');
+
 
 Route::get('Project/task/add/', [ProjectManage::class, 'Task'])->name('Task.create');
 Route::post('Project/task/add/', [ProjectManage::class, 'TaskStore'])->name('Task.Store');

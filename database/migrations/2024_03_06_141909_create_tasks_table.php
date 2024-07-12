@@ -16,13 +16,16 @@ return new class extends Migration
             $table->foreign('project_id')->references('id')->on('projects')->onDelete('cascade');
             $table->foreign('user_id')->references('id')->on('add_team_members')->onDelete('cascade');
             $table->string('task_name');
-            $table->string('time_estimate')->nullable();
+            $table->integer('time_estimate')->nullable();
 
             $table->string('priority')->nullable();
 
             $table->string('DueDate')->nullable();
-            $table->string('Start_time')->nullable();
-            $table->string('End_time')->nullable();
+            // $table->string('Start_time')->nullable();
+            // $table->string('End_time')->nullable();
+            $table->timestamp('Start_time')->nullable();
+            $table->timestamp('End_time')->nullable();
+
             $table->string('total_time')->nullable();
             $table->text('Notes')->nullable();
 
