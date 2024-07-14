@@ -10,6 +10,9 @@ use App\Models\User;
 use App\Models\ProjectPerson;
 use App\Models\AddTeam_Member;
 use App\Models\TimeSheet;
+use App\Mail\TaskStored;
+use Illuminate\Support\Facades\Mail;
+
 
 // use App\Models\TestCustomer;
 
@@ -136,8 +139,17 @@ class ProjectManage extends Controller
         $task->user_id = $request->input('user_id');
         $task->project_id = $request->input('project_id');
 
+        $teamMemberID =  $task->user_id;
+
         // Save the task to the database
         $task->save();
+
+        $team = AddTeam_Member::findOrFail($teamMemberID);
+
+        
+        Mail::to($team['Email'])->send(new TaskStored($task));
+        // Mail::to($validatedData['email'])->send(new UserSubmitted($validatedData));
+
 
         // Redirect or return a response as needed
         return redirect()

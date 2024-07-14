@@ -6,6 +6,10 @@ use Illuminate\Console\Command;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\Log;
 use App\Models\Task;
+use App\Mail\TaskOverTime;
+use Illuminate\Support\Facades\Mail;
+use App\Models\AddTeam_Member;
+
 
 
 class taskTimeCheck extends Command
@@ -45,6 +49,14 @@ class taskTimeCheck extends Command
                     $task->status = 'Over Time';
                     $task->save();
                     Log::info("Task ID {$task->id} marked as Overdue.");
+
+                    $teamMemberID = $task->user_id;
+                    $team = AddTeam_Member::findOrFail($teamMemberID);
+                    $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
+                    Mail::to($team['Email'])->cc($recipients)->send(new TaskOverTime($task));
+                    // Mail::to($recipients)->send(new TaskOverTime($task));
+
+                    // Mail::to('notforhome55@gmail.com')->send(new TaskOverTime($task));
                 }
             }
 

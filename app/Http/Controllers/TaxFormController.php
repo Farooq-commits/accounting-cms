@@ -133,8 +133,6 @@ class TaxFormController extends Controller
         // Send the email to the indus's email
         $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
         Mail::to($recipients)->send(new AlertToUs($validatedData));
-
-
  
         
 

@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\LeadInfo;
 use App\Models\LeadService;
+use App\Mail\LeadStored;
+use Illuminate\Support\Facades\Mail;
 
 
 
@@ -110,6 +112,9 @@ class LeadInfoController extends Controller
             echo "Invalid format for service: $service<br>";
         }
     }
+
+    $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
+    Mail::to($recipients)->send(new LeadStored($validatedData));
 
     // Redirect or return a view (optional)
     return redirect()->route('Lead-info.create')->with('message', 'Lead info and services saved successfully.');
