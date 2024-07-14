@@ -6,19 +6,29 @@
 <form action="{{ url('Lead/Info')}}" method="Post" enctype="multipart/form-data">
 @csrf
 
-    <div class="card my-2" id="cloneILPContainer">
+@if ($errors->any())
+<div class="col-md-12">
+    <div class="alert alert-danger">
+        <ul>
+            @foreach ($errors->all() as $error)
+                <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+</div>
+@endif
+
+<div class="card" id="Step1" >
     <div class="card-body">
-
         <h4 class="card-title">Lead Info </h4>
-         <p class="card-description">Client Details</p>
+        <p class="card-description">Client Details</p>
 
-    
-         <div class="row">
+        <div class="row">
 
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="affiliate">Affiliate</label>
-                    <input type="text" class="form-control" id="affiliate" name="affiliate" required>
+                    <input type="text" class="form-control" id="affiliate" name="affiliate" >
                     <div class="invalid-feedback" id="affiliate_error"></div>
                 </div>
             </div>
@@ -39,11 +49,12 @@
                 </div>
             </div>
         </div>
+
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="phone">Phone</label>
-                    <input type="tel" class="form-control" id="phone" name="phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" required>
+                    <input type="tel" class="form-control" id="phone" name="phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" >
                     <div class="invalid-feedback" id="phone_error"></div>
                 </div>
             </div>
@@ -51,7 +62,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" class="form-control" id="email" name="email" required>
+                    <input type="email" class="form-control" id="email" name="email" >
                     <div class="invalid-feedback" id="email_error"></div>
                 </div>
             </div>
@@ -59,7 +70,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="contact_name">Contact Name</label>
-                    <input type="text" class="form-control" id="contact_name" name="contact_name" required>
+                    <input type="text" class="form-control" id="contact_name" name="contact_name" >
                     <div class="invalid-feedback" id="contact_name_error"></div>
                 </div>
             </div>
@@ -70,21 +81,21 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="iris_username">IRIS Username</label>
-                    <input type="text" class="form-control" id="iris_username" name="iris_username" required>
+                    <input type="text" class="form-control" id="iris_username" name="iris_username" >
                     <div class="invalid-feedback" id="iris_username_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="iris_password">IRIS Password</label>
-                    <input type="password" class="form-control" id="iris_password" name="iris_password" required>
+                    <input type="password" class="form-control" id="iris_password" name="iris_password" >
                     <div class="invalid-feedback" id="iris_password_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pta_username">PTA Username</label>
-                    <input type="text" class="form-control" id="pta_username" name="pta_username" required>
+                    <input type="text" class="form-control" id="pta_username" name="pta_username" >
                     <div class="invalid-feedback" id="pta_username_error"></div>
                 </div>
             </div>
@@ -93,23 +104,37 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pta_password">PTA Password</label>
-                    <input type="password" class="form-control" id="pta_password" name="pta_password" required>
+                    <input type="password" class="form-control" id="pta_password" name="pta_password" >
                     <div class="invalid-feedback" id="pta_password_error"></div>
                 </div>
             </div>
         </div>
+
+
+        <br>
+        <div class="col-12 grid-margin">
+            <button type="button" id="btn1" class="btn btn-primary mr-2">Next </button>
+            
+        </div>
+
+</div></div>
+
+<div class="card" id="Step2" style="display: none" >
+    <div class="card-body">
+        <h4 class="card-title">Step 2</h4>
+
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="business_name">Business/Employer Name</label>
-                    <input type="text" class="form-control" id="business_name" name="business_name" required>
+                    <input type="text" class="form-control" id="business_name" name="business_name" >
                     <div class="invalid-feedback" id="business_name_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="business_phone">Business Phone</label>
-                    <input type="tel" class="form-control" id="business_phone" name="business_phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" required>
+                    <input type="tel" class="form-control" id="business_phone" name="business_phone" pattern="^\d{10,15}$" title="Phone number should be 10-15 digits" >
                     <div class="invalid-feedback" id="business_phone_error"></div>
                 </div>
             </div>
@@ -117,7 +142,7 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="work_type">Type of Work/Business</label>
-                    <input type="text" class="form-control" id="work_type" name="work_type" required>
+                    <input type="text" class="form-control" id="work_type" name="work_type" >
                     <div class="invalid-feedback" id="work_type_error"></div>
                 </div>
             </div>
@@ -126,21 +151,21 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="secp_username">SECP User Name</label>
-                    <input type="text" class="form-control" id="secp_username" name="secp_username" required>
+                    <input type="text" class="form-control" id="secp_username" name="secp_username" >
                     <div class="invalid-feedback" id="secp_username_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="secp_password">SECP Password</label>
-                    <input type="password" class="form-control" id="secp_password" name="secp_password" required>
+                    <input type="password" class="form-control" id="secp_password" name="secp_password" >
                     <div class="invalid-feedback" id="secp_password_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pseb_username">PSEB User Name</label>
-                    <input type="text" class="form-control" id="pseb_username" name="pseb_username" required>
+                    <input type="text" class="form-control" id="pseb_username" name="pseb_username" >
                     <div class="invalid-feedback" id="pseb_username_error"></div>
                 </div>
             </div>
@@ -149,30 +174,45 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="pseb_password">PSEB Password</label>
-                    <input type="password" class="form-control" id="pseb_password" name="pseb_password" required>
+                    <input type="password" class="form-control" id="pseb_password" name="pseb_password" >
                     <div class="invalid-feedback" id="pseb_password_error"></div>
                 </div>
             </div>
         </div>
+
+
+        <br>
+        <div class="col-12 grid-margin">
+            <button type="button" id="btn12" class="btn btn-info mr-2">Back </button>
+            <button type="button" id="btn2" class="btn btn-primary mr-2">Next </button>
+
+        </div>
+
+</div></div>
+
+<div class="card" id="Step3" style="display: none">
+    <div class="card-body">
+        <h4 class="card-title">Step 3</h4>
+
         <div class="row">
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="lead_date">Lead Date</label>
-                    <input type="date" class="form-control" id="lead_date" name="lead_date" required>
+                    <input type="date" class="form-control" id="lead_date" name="lead_date" >
                     <div class="invalid-feedback" id="lead_date_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="lead_source">Lead Source</label>
-                    <input type="text" class="form-control" id="lead_source" name="lead_source" required>
+                    <input type="text" class="form-control" id="lead_source" name="lead_source" >
                     <div class="invalid-feedback" id="lead_source_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="follow_up_datetime">Follow up Date/Time</label>
-                    <input type="datetime-local" class="form-control" id="follow_up_datetime" name="follow_up_datetime" required>
+                    <input type="datetime-local" class="form-control" id="follow_up_datetime" name="follow_up_datetime" >
                     <div class="invalid-feedback" id="follow_up_datetime_error"></div>
                 </div>
             </div>
@@ -181,21 +221,21 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="follow_up_type">Type of Follow up</label>
-                    <input type="text" class="form-control" id="follow_up_type" name="follow_up_type" required>
+                    <input type="text" class="form-control" id="follow_up_type" name="follow_up_type" >
                     <div class="invalid-feedback" id="follow_up_type_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="retainer_payment">Retainer/Advance Payment</label>
-                    <input type="number" step="0.01" class="form-control" id="retainer_payment" name="retainer_payment" required>
+                    <input type="number" step="0.01" class="form-control" id="retainer_payment" name="retainer_payment" >
                     <div class="invalid-feedback" id="retainer_payment_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="payment_date">Date of Payment</label>
-                    <input type="date" class="form-control" id="payment_date" name="payment_date" required>
+                    <input type="date" class="form-control" id="payment_date" name="payment_date" >
                     <div class="invalid-feedback" id="payment_date_error"></div>
                 </div>
             </div>
@@ -204,28 +244,40 @@
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="invoice_date">Invoice Date</label>
-                    <input type="date" class="form-control" id="invoice_date" name="invoice_date" required>
+                    <input type="date" class="form-control" id="invoice_date" name="invoice_date" >
                     <div class="invalid-feedback" id="invoice_date_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="balance_due">Balance Due</label>
-                    <input type="number" step="0.01" class="form-control" id="balance_due" name="balance_due" required>
+                    <input type="number" step="0.01" class="form-control" id="balance_due" name="balance_due" >
                     <div class="invalid-feedback" id="balance_due_error"></div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="form-group">
                     <label for="balance_due_date">Balance Due Date</label>
-                    <input type="date" class="form-control" id="balance_due_date" name="balance_due_date" required>
+                    <input type="date" class="form-control" id="balance_due_date" name="balance_due_date" >
                     <div class="invalid-feedback" id="balance_due_date_error"></div>
                 </div>
             </div>
         </div>
-        
-        
+
+
         <br>
+                <div class="col-12 grid-margin">
+                    <button type="button" id="btn13" class="btn btn-info mr-2">Back </button>
+                    <button type="button" id="btn3" class="btn btn-primary mr-2">Next </button>
+                </div>
+</div></div>
+
+
+<div class="card" id="Step4" style="display: none">
+    <div class="card-body">
+        <h4 class="card-title">Step 4</h4>
+
+
         <p class="card-description">Individual Services</p> 
 
         <div class="row">
@@ -440,9 +492,19 @@
                 </div>
             </div>
         </div>
-        
-        
+
         <br>
+                <div class="col-12 grid-margin">
+                    <button type="button" id="btn14" class="btn btn-info mr-2">Back </button>
+                    <button type="button" id="btn4" class="btn btn-primary mr-2">Next </button>
+                </div>
+</div></div>
+
+<div class="card" id="Step5" style="display: none">
+    <div class="card-body">
+        <h4 class="card-title">Step 5</h4>
+
+
         <p class="card-description">Business Services (NTN Registration)</p> 
 
         <div class="row">
@@ -617,7 +679,19 @@
             </div>
         </div>
 
+
         <br>
+                <div class="col-12 grid-margin">
+                    <button type="button" id="btn15" class="btn btn-info mr-2">Back </button>
+                    <button type="button" id="btn5" class="btn btn-primary mr-2">Next </button>
+                </div>
+</div></div>
+
+
+<div class="card" id="Step6" style="display: none">
+    <div class="card-body">
+        <h4 class="card-title">Step 6</h4>
+
         <p class="card-description">Filing Annual Income Tax  Per Tax Year  </p> 
 
         <div class="row">
@@ -941,17 +1015,16 @@
                 </div>
             </div>
         </div>
-        
-
 
 <br>
 <div class="col-12 grid-margin">
-    <button type="submit" class="btn btn-primary mr-2" >Submit </button> 
- 
- </div>
-
-
+    <button type="button" id="btn16" class="btn btn-info mr-2">Back </button>
+    <button type="submit" id="btn6" class="btn btn-primary mr-2">Submit </button>
+</div>
 </div></div>
+
+
+
 
 </form>
 <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
@@ -1063,10 +1136,67 @@
             });
 
 
+            
 
 
 });
 
+</script>
+
+
+<script>
+    $(document).ready(function() {
+    $("#btn1").click(function() {
+        $("#Step1").hide();
+        $("#Step2").show();
+    });
+
+    $("#btn2").click(function() {
+        $("#Step2").hide();
+        $("#Step3").show();
+    });
+
+    $("#btn3").click(function() {
+        $("#Step3").hide();
+        $("#Step4").show();
+    });
+
+    $("#btn4").click(function() {
+        $("#Step4").hide();
+        $("#Step5").show();
+    });
+
+    $("#btn5").click(function() {
+        $("#Step5").hide();
+        $("#Step6").show();
+    });
+    // back condition
+    $("#btn12").click(function() {
+        $("#Step2").hide();
+        $("#Step1").show();
+    });
+    $("#btn13").click(function() {
+        $("#Step3").hide();
+        $("#Step2").show();
+    });
+
+    $("#btn14").click(function() {
+        $("#Step4").hide();
+        $("#Step3").show();
+    });
+
+    $("#btn15").click(function() {
+        $("#Step5").hide();
+        $("#Step4").show();
+    });
+
+    $("#btn16").click(function() {
+        $("#Step6").hide();
+        $("#Step5").show();
+    });
+
+
+});
 </script>
 
 @endsection
