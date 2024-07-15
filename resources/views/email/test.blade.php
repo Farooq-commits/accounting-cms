@@ -41,12 +41,24 @@
             text-align: center;
             margin-top: 20px;
         }
+
+        .social-icons {
+            margin-top: 10px;
+        }
+
+        .social-icons img {
+            width: 30px;
+            margin: 0 10px;
+        }
     </style>
 </head>
 
 <body>
     <div class="container">
-        
+        <div class="logo">
+            <img src="https://indus-bpo.com/wp-content/uploads/2024/05/logof.png" alt="Company Logo">
+        </div>
+
         <div class="message">
             <p>Dear {{ $mailData['name'] }},</p>
             <p>Thank you for providing your details to Indus BPO. </p>
@@ -128,6 +140,14 @@
             <p> <strong> Thank you for choosing Indus BPO Private Limited. </strong> </p>
         </div>
 
+        <div class="footer">
+            <p>Follow us on:</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com"><img src="https://static.vecteezy.com/system/resources/previews/018/930/476/original/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook"></a>
+                <a href="https://www.twitter.com"><img src="https://static.vecteezy.com/system/resources/previews/018/930/572/original/youtube-logo-youtube-icon-transparent-free-png.png" alt="Youtube"></a>
+                <a href="https://www.linkedin.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/circle-linkedin-512.png" alt="LinkedIn"></a>
+            </div>
+        </div>
     </div>
 </body>
 

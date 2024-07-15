@@ -71,6 +71,18 @@
             </div>
             @endif
 
+            @if ($errors->any())
+            <div class="col-md-12">
+                <div class="alert alert-danger">
+                    <ul>
+                        @foreach ($errors->all() as $error)
+                            <li>{{ $error }}</li>
+                        @endforeach
+                    </ul>
+                </div>
+            </div>
+        @endif
+
 
 <div class="row">
 
@@ -129,7 +141,7 @@
                     <td>
                         <div class="form-group">
                             <label for="salary_type">Salary Type:</label>
-                            <select class="form-control" name="salary_type">
+                            <select required class="form-control" name="salary_type">
                                 <option value="Salary">Salary</option>
                                 <option value="Salary plus Commission">Salary plus Commission</option>
                                 <option value="Commission Only">Commission Only</option>
@@ -158,7 +170,7 @@
                 </tr>
                 <tr>
                     <td>Middle Name</td>
-                    <td> <input type="text" required name="Middle_Name" class="form-control"></td>
+                    <td> <input type="text"  name="Middle_Name" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Life_Insurance" class="form-controll"> <span style="margin-left: 10px;">Life Insurance</span> </td>
                 </tr>
                 <tr>
@@ -169,17 +181,17 @@
                 </tr>
                 <tr>
                     <td>Company Name (if any)</td>
-                    <td> <input type="text" required name="Company_Name" class="form-control"></td>
+                    <td> <input type="text"  name="Company_Name" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="PHP_Laravel" class="form-controll"> <span style="margin-left: 10px;">PHP Laravel</span></td>
                 </tr>
                 <tr>
                     <td>CNIC / NTN</td>
-                    <td><input type="number" required name="CNIC_NTN" class="form-control"></td>
+                    <td><input type="number"  name="CNIC_NTN" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="MySQL" class="form-controll"> <span style="margin-left: 10px;">MySQL</span></td>
                 </tr>
                 <tr>
                     <td>Cell</td>
-                    <td><input type="number" required name="Cell" class="form-control"></td>
+                    <td><input type="number"  name="Cell" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="On_Page_SEO" class="form-controll"> <span style="margin-left: 10px;">On Page SEO</span></td>
                 </tr>
                 <tr>
@@ -189,24 +201,24 @@
                 </tr>
                 <tr>
                     <td>Address Line 1</td>
-                    <td> <input type="text" required name="Address_Line_1" class="form-control"></td>
+                    <td> <input type="text"  name="Address_Line_1" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Technical_SEO" class="form-controll"> <span style="margin-left: 10px;">Technical SEO</span></td>
                 </tr>
                 <tr>
                     <td>Address Line 2</td>
-                    <td> <input type="text" required name="Address_Line_2" class="form-control"></td>
+                    <td> <input type="text"  name="Address_Line_2" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="PPC" class="form-controll"> <span style="margin-left: 10px;">PPC</span></td>
                 </tr>
                 <tr>
                     <td>City</td>
-                    <td> <input type="text" required name="City" class="form-control"></td>
+                    <td> <input type="text"  name="City" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Wordpress" class="form-controll"> <span style="margin-left: 10px;">Wordpress</span></td>
 
                     {{-- <td></td> --}}
                 </tr>
                 <tr>
                     <td>Province</td>
-                    <td> <input type="text" required name="Province" class="form-control"></td>
+                    <td> <input type="text"  name="Province" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Content_Writer" class="form-controll"> <span style="margin-left: 10px;">Content Writer</span></td>
                 </tr>
                 <tr>
@@ -224,7 +236,7 @@
                 </tr>
                 <tr>
                     <td>Employee ID</td>
-                    <td> <input type="number" required name="EmployeeID" class="form-control"></td>
+                    <td> <input type="number"  name="EmployeeID" class="form-control"></td>
                     {{-- <td><p>r</p></td> --}}
                     <td> <div class="form-check">
                             <input class="form-check-input" type="checkbox" value="1" name="Graphic_Designer" id="defaultCheck15">
@@ -234,22 +246,22 @@
                 </tr>
                 <tr>
                     <td>Employee Job Dept</td>
-                    <td> <input type="text" required name="EmployeeJobDept" class="form-control"></td>
+                    <td> <input type="text"  name="EmployeeJobDept" class="form-control"></td>
                     <td><p></p></td>
                 </tr>
                 <tr>
                     <td>Employee Bank Name</td>
-                    <td> <input type="text" required name="EmployeeBankName" class="form-control"></td>
+                    <td> <input type="text"  name="EmployeeBankName" class="form-control"></td>
                     <td><p></p></td>
                 </tr>
                 <tr>
                     <td>Employee Bank Account Number</td>
-                    <td> <input type="number" required name="EmployeeAccount" class="form-control"></td>
+                    <td> <input type="number"  name="EmployeeAccount" class="form-control"></td>
                     <td><p></p></td>
                 </tr>
                 <tr>
                     <td>Employee IBAN</td>
-                    <td> <input type="number" required name="EmployeeIBAN" class="form-control"></td>
+                    <td> <input type="number"  name="EmployeeIBAN" class="form-control"></td>
                     <td><p></p></td>
                 </tr>
             </tbody>
