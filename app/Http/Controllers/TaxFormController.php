@@ -12,6 +12,7 @@ use App\Models\BusinessRegister;
 use App\Mail\UserSubmitted;
 use App\Mail\AlertToUs;
 use Illuminate\Support\Facades\Mail;
+use App\Models\Setting;
 
 
 use Illuminate\Http\Request;
@@ -129,11 +130,21 @@ class TaxFormController extends Controller
         $validatedData['id'] = $model->id;
 
         // Send the email to the user's email
-        Mail::to($validatedData['email'])->send(new UserSubmitted($validatedData));
         // Send the email to the indus's email
         $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
-        Mail::to($recipients)->send(new AlertToUs($validatedData));
  
+        $newTaskAlertEnabled = Setting::where('name', 'tax_lead_admin_alert')->value('enabled');
+        $newTaskAlertEnabled2 = Setting::where('name', 'tax_lead_customer_alert')->value('enabled');
+
+        if ($newTaskAlertEnabled2) {
+            // Send email notification
+            Mail::to($validatedData['email'])->send(new UserSubmitted($validatedData));
+        }
+
+        if ($newTaskAlertEnabled) {
+            // Send email notification
+            Mail::to($recipients)->send(new AlertToUs($validatedData));
+        }
         
 
         // Store the assets data

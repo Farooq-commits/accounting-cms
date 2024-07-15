@@ -12,6 +12,7 @@ use App\Models\AddTeam_Member;
 use App\Models\TimeSheet;
 use App\Mail\TaskStored;
 use Illuminate\Support\Facades\Mail;
+use App\Models\Setting;
 
 
 // use App\Models\TestCustomer;
@@ -146,8 +147,13 @@ class ProjectManage extends Controller
 
         $team = AddTeam_Member::findOrFail($teamMemberID);
 
-        
-        Mail::to($team['Email'])->send(new TaskStored($task));
+        $newTaskAlertEnabled = Setting::where('name', 'new_task_alert')->value('enabled');
+
+        if ($newTaskAlertEnabled) {
+            // Send email notification
+            Mail::to($team['Email'])->send(new TaskStored($task));
+        }
+
         // Mail::to($validatedData['email'])->send(new UserSubmitted($validatedData));
 
 

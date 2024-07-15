@@ -25,12 +25,17 @@ use App\Http\Controllers\GROUPHEALTHINSURANCE;
 use App\Http\Controllers\ChamberController;
 use App\Http\Controllers\FreelancerController;
 use App\Http\Controllers\LeadInfoController;
+use App\Http\Controllers\SettingsController;
+
 
 
 
 
 
 // routes here
+Route::get('Settings/email', [SettingsController::class, 'index'])->name('settings.index');
+Route::post('Settings/email', [SettingsController::class, 'update'])->name('settings.update');
+
 
 Route::get('Lead/Info', [LeadInfoController::class, 'create'])->name('Lead-info.create');
 Route::post('Lead/Info', [LeadInfoController::class, 'store'])->name('Lead-info.store');

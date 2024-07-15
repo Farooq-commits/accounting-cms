@@ -942,6 +942,25 @@
           </li>
           @endcan
 
+          @can('settings')
+          <li class="nav-item menu-items">
+            <a class="nav-link" data-toggle="collapse" href="#auth1235" aria-expanded="false" aria-controls="auth1235">
+              <span class="menu-icon">
+                <i class="mdi mdi-security"></i>
+              </span>
+              <span class="menu-title">Settngs</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="auth1235">
+              <ul class="nav flex-column sub-menu">
+  
+                <li class="nav-item"> <a class="nav-link" href="{{ URL::TO('Settings/email') }}"> Email Alerts </a></li>  
+
+              </ul>
+            </div>
+          </li>
+          @endcan
+
 
           {{-- new Reminder --}}
           @if ($isAuth)

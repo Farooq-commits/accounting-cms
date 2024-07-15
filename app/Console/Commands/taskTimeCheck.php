@@ -53,10 +53,16 @@ class taskTimeCheck extends Command
                     $teamMemberID = $task->user_id;
                     $team = AddTeam_Member::findOrFail($teamMemberID);
                     $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
-                    Mail::to($team['Email'])->cc($recipients)->send(new TaskOverTime($task));
                     // Mail::to($recipients)->send(new TaskOverTime($task));
 
-                    // Mail::to('notforhome55@gmail.com')->send(new TaskOverTime($task));
+                    
+                    $newTaskAlertEnabled = Setting::where('name', 'task_over_time_alert')->value('enabled');
+
+                    if ($newTaskAlertEnabled) {
+                        // Send email notification
+                        Mail::to($team['Email'])->cc($recipients)->send(new TaskOverTime($task));
+                    }
+
                 }
             }
 
