@@ -143,9 +143,11 @@
         <div class="footer">
             <p>Follow us on:</p>
             <div class="social-icons">
-                <a href="https://www.facebook.com"><img src="https://static.vecteezy.com/system/resources/previews/018/930/476/original/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook"></a>
-                <a href="https://www.twitter.com"><img src="https://static.vecteezy.com/system/resources/previews/018/930/572/original/youtube-logo-youtube-icon-transparent-free-png.png" alt="Youtube"></a>
-                <a href="https://www.linkedin.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/circle-linkedin-512.png" alt="LinkedIn"></a>
+                <a href="https://www.facebook.com/IndusBPO"><img src="https://i.pinimg.com/736x/42/75/49/427549f6f22470ff93ca714479d180c2.jpg" alt="Facebook"></a>
+                <a href="https://www.youtube.com/@indus-bpo-Pakistan"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy07E1xBxHdzePAzFFa27PkpfIPhf7oFXzxw&s" alt="Youtube"></a>
+                <a href="https://www.linkedin.com/company/indus-bpo/"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/circle-linkedin-512.png" alt="LinkedIn"></a>
+                <a href="https://www.linkedin.com/company/indus-bpo/"><img src="https://images.vexels.com/media/users/3/137380/isolated/lists/1b2ca367caa7eff8b45c09ec09b44c16-instagram-icon-logo.png" alt="Instagram"></a>
+
             </div>
         </div>
     </div>
