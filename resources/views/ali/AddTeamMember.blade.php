@@ -102,7 +102,7 @@
     </div> --}}
 
     <div class="form-group col">
-        <label for="user_id">Link User</label>
+        <label for="user_id">Link User *</label>
         <select class="form-control" id="user_id" name="user_id">
             @foreach ($user as $User)
             <option value="{{ $User->id }}" >{{ $User->name}}</option>
