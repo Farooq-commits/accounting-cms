@@ -156,13 +156,13 @@
 
                 </tr>
                 <tr>
-                    <td>Start Date</td>
+                    <td>Start Date *</td>
                     <td><input type="date" required name="start_date" class="form-control">
                     </td>
                     <td><input type="checkbox" value="1" name="Tax_Accountant" class="form-controll"> <span style="margin-left: 10px;">Tax-Accountant</span> </td>
                 </tr>
                 <tr>
-                    <td>First Name</td>
+                    <td>First Name *</td>
                     <td> <input type="text" required  name="First_Name" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Extra2" class="form-controll"> <span style="margin-left: 10px;">Employee Benefits</span></td>
 
@@ -195,7 +195,7 @@
                     <td><input type="checkbox" value="1" name="On_Page_SEO" class="form-controll"> <span style="margin-left: 10px;">On Page SEO</span></td>
                 </tr>
                 <tr>
-                    <td>Email</td>
+                    <td>Email *</td>
                     <td> <input type="text" required name="Email" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Off_Page_SEO" class="form-controll"> <span style="margin-left: 10px;">Off Page SEO</span></td>
                 </tr>
@@ -388,8 +388,8 @@
         <table class="table table-bordered">
             <thead>
                 <tr>
-                    <th>Monthly Rate</th>
-                    <th> Weekly Hours</th>
+                    <th>Monthly Rate *</th>
+                    <th> Weekly Hours *</th>
                     <th> Monthly Hours</th>
                     <th>Hourly Rate</th>
                     <th>Overtime Rate</th>
