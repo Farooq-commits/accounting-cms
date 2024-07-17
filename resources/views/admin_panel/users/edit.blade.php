@@ -45,11 +45,11 @@
     </div>
 
     <div class="form-group">
-      <label for="exampleInputEmail1">Type</label>
+      <label for="exampleInputEmail1">User management access</label>
       <select class="form-control"  name="type">
-        <option value="Admin" {{ $user->type === 'Admin' ? 'selected' : '' }}>Admin</option>
-        <option value="Customer" {{ $user->type === 'Customer' ? 'selected' : '' }}>Customer</option>
-        <option value="Employee" {{ $user->type === 'Employee' ? 'selected' : '' }}>Employee</option>
+        <option value="Admin" {{ $user->type === 'Admin' ? 'selected' : '' }}>Yes</option>
+        {{-- <option value="Customer" {{ $user->type === 'Customer' ? 'selected' : '' }}>No</option> --}}
+        <option value="Employee" {{ $user->type === 'Employee' ? 'selected' : '' }}>No</option>
       </select>
       @if ($errors->has('type'))
       <span class="text-danger">{{ $errors->first('type') }}</span>

@@ -174,7 +174,7 @@
                     <td><input type="checkbox" value="1" name="Life_Insurance" class="form-controll"> <span style="margin-left: 10px;">Life Insurance</span> </td>
                 </tr>
                 <tr>
-                    <td>Surname</td>
+                    <td>Surname *</td>
                     <td> <input type="text" required name="Surname" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="Non_Life_Insurance" class="form-controll"> <span style="margin-left: 10px;"> Non_LifeInsurance </span></td>
 

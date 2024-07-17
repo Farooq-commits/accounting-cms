@@ -41,7 +41,7 @@
       <span class="text-danger">{{ $errors->first('email') }}</span>
      @endif
     </div>
-    <input type="hidden" name="type" value="random">
+    <input type="hidden" name="type" value="Employee">
  
     <div class="form-group">
       <label for="exampleInputPassword1">Password</label>
