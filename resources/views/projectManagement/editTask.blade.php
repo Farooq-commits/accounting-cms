@@ -41,15 +41,7 @@
 
              
 
-                <div class="form-group">
-                    <label for="status">Status</label>
-                    <select class="form-control" id="status" name="status">
-                        <option value="Pending" {{ $task->status == 'Pending' ? 'selected' : '' }}>Pending</option>
-                        <option value="Working" {{ $task->status == 'Working' ? 'selected' : '' }}>Working</option>
-                        <option value="Done" {{ $task->status == 'Done' ? 'selected' : '' }}>Done</option>
-                        <option value="Over Time" {{ $task->status == 'Over Time' ? 'selected' : '' }}>Over Time</option>
-                    </select>
-                </div>
+             
 
 
                 <div class="form-group">
@@ -75,11 +67,20 @@
                     <input type="datetime-local" class="form-control" id="Start_time" name="Start_time" value="{{ old('Start_time', $task->Start_time) }}">
                 </div>
 
-                <div class="form-group">
+                {{-- <div class="form-group">
                     <label for="total_time">Total Hours Spend</label>
                     <input required type="text" class="form-control" id="total_time" name="total_time" value="{{$task->total_time}}" >
-                </div>
+                </div> --}}
 
+                <div class="form-group">
+                    <label for="status">Status</label>
+                    <select class="form-control" id="status" name="status">
+                        <option value="Pending" {{ $task->status == 'Pending' ? 'selected' : '' }}>Pending</option>
+                        <option value="Working" {{ $task->status == 'Working' ? 'selected' : '' }}>Working</option>
+                        <option value="Done" {{ $task->status == 'Done' ? 'selected' : '' }}>Done</option>
+                        <option value="Over Time" {{ $task->status == 'Over Time' ? 'selected' : '' }}>Over Time</option>
+                    </select>
+                </div>
               
 
             

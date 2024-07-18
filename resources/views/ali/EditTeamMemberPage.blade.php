@@ -120,6 +120,8 @@
                             <label for="salary_type">Salary Type:</label>
                             <select class="form-control" name="salary_type">
                                 <option value="Salary" {{ $teamMember->salary_type === "Salary" ? 'selected' : '' }}>Salary</option>
+                                <option value="Intern" {{ $teamMember->salary_type === "Intern" ? 'selected' : '' }}>Intern</option>
+                                <option value="Trainee" {{ $teamMember->salary_type === "Trainee" ? 'selected' : '' }}>Trainee</option>
                                 <option value="Salary plus Commission" {{ $teamMember->salary_type === "Salary plus Commission" ? 'selected' : '' }}>Salary plus Commission</option>
                                 <option value="Commission Only" {{ $teamMember->salary_type === "Commission Only" ? 'selected' : '' }}>Commission Only</option>
                                 <option value="Flat Rate by Project" {{ $teamMember->salary_type === "Flat Rate by Project" ? 'selected' : '' }}>Flat Rate by Project</option>

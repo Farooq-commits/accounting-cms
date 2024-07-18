@@ -108,6 +108,10 @@ return new class extends Migration
             $table->string('capacity')->nullable();
             $table->decimal('share_percentage', 5, 2)->nullable();
 
+            
+            $table->string('TextYear')->nullable();
+
+
             $table->timestamps();
         });
     }

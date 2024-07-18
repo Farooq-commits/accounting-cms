@@ -70,7 +70,7 @@
                                   <th class="card-title">Date</th>
                                   <th class="card-title">Login</th>
                                   <th class="card-title">Logout</th>
-                                  <th class="card-title">Total Hours</th>
+                                  <th class="card-title">Total Minutes</th>
                                   <th class="card-title">Pay Value</th>
                                   <th class="card-title">Action</th>
                               </tr>
@@ -82,7 +82,7 @@
                   
                               @foreach($data as $item)
                                   @php
-                                      $payValue = $item->Hours * $member->rate->Hourly_Rate;
+                                      $payValue = ($item->Hours / 60) *$member->rate->Hourly_Rate;
                                       $totalPayValue += $payValue;
                                   @endphp
                                   <tr>

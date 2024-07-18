@@ -30,7 +30,8 @@
             <div class="col">
                 <div class="form-group">
                     <label for="Login">Login Time</label>
-                    <input type="number" class="form-control" id="Login" name="Login" value="{{$sheet->Login}}">
+                    <input type="datetime-local" class="form-control" id="Login" name="Login" value="{{ old('Login', $sheet->Login) }}">
+
                 </div>
            
             
@@ -48,11 +49,12 @@
                 <div class="col">
                     <div class="form-group">
                         <label for="Logout">Logout</label>
-                        <input type="number" class="form-control" id="Logout" name="Logout" value="{{$sheet->Logout}}">
+                        <input type="datetime-local" class="form-control" id="Logout" name="Logout" value="{{ old('Logout', $sheet->Logout) }}">
+
                     </div>
 
                     <div class="form-group">
-                        <label for="Hours">Total Hours</label>
+                        <label for="Hours">Total Minutes</label>
                         <input type="number" class="form-control" id="Hours" name="Hours" value="{{$sheet->Hours}}">
                     </div>
             </div>

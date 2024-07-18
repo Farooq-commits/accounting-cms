@@ -119,6 +119,9 @@ class TaxFormController extends Controller
             'district' => 'nullable|string',
             'capacity' => 'nullable|string',
             'share_percentage' => 'nullable|numeric',
+            'TextYear' => 'nullable|string',
+
+            
 
 
 

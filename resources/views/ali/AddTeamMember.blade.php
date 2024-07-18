@@ -143,6 +143,8 @@
                             <label for="salary_type">Salary Type:</label>
                             <select required class="form-control" name="salary_type">
                                 <option value="Salary">Salary</option>
+                                <option value="Intern">Intern</option>
+                                <option value="Trainee">Trainee</option>
                                 <option value="Salary plus Commission">Salary plus Commission</option>
                                 <option value="Commission Only">Commission Only</option>
                                 <option value="Flat Rate by Project">Flat Rate by Project</option>
@@ -179,11 +181,13 @@
                     <td><input type="checkbox" value="1" name="Non_Life_Insurance" class="form-controll"> <span style="margin-left: 10px;"> Non_LifeInsurance </span></td>
 
                 </tr>
+
                 <tr>
                     <td>Company Name (if any)</td>
                     <td> <input type="text"  name="Company_Name" class="form-control"></td>
                     <td><input type="checkbox" value="1" name="PHP_Laravel" class="form-controll"> <span style="margin-left: 10px;">PHP Laravel</span></td>
                 </tr>
+
                 <tr>
                     <td>CNIC / NTN</td>
                     <td><input type="number"  name="CNIC_NTN" class="form-control"></td>

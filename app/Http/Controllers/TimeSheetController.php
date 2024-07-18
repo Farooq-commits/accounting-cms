@@ -28,10 +28,10 @@ class TimeSheetController extends Controller
     {
         // Validate incoming request data
         $validatedData = $request->validate([
-            'Login' => 'required|numeric',
-            'Logout' => 'required|numeric',
+            'Login' => 'required|',
+            'Logout' => 'required|',
             'Date' => 'required|date',
-            'Hours' => 'required|numeric',
+            'Hours' => 'required|',
         ]);
 
         // Create a new time sheet instance
@@ -39,6 +39,9 @@ class TimeSheetController extends Controller
 
         // Fill the time sheet instance with validated data
         $timeSheet->fill($validatedData);
+
+        $timeSheet->Login = $validatedData['Login'] ? \Carbon\Carbon::parse($validatedData['Login'])->toDateTimeString() : null;
+        $timeSheet->Logout = $validatedData['Logout'] ? \Carbon\Carbon::parse($validatedData['Logout'])->toDateTimeString() : null;
 
         // Assign the member ID
         $timeSheet->member_id = $id;
@@ -75,14 +78,21 @@ class TimeSheetController extends Controller
     
         // Validate incoming request data
         $validatedData = $request->validate([
-            'Login' => 'required|numeric',
-            'Logout' => 'required|numeric',
+            'Login' => 'required|',
+            'Logout' => 'required|',
             'Date' => 'required|date',
-            'Hours' => 'required|numeric',
+            'Hours' => 'required|',
         ]);
+
+        $updateRecord->fill($validatedData);
+
+        $updateRecord->Login = $validatedData['Login'] ? \Carbon\Carbon::parse($validatedData['Login'])->toDateTimeString() : null;
+        $updateRecord->Logout = $validatedData['Logout'] ? \Carbon\Carbon::parse($validatedData['Logout'])->toDateTimeString() : null;
+
+        // Assign the member ID
     
         // Update the fields of the existing time sheet record
-        $updateRecord->update($validatedData);
+        $updateRecord->update();
     
         // Redirect or return a response as needed
         return redirect()

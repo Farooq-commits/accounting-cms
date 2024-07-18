@@ -43,6 +43,16 @@
                         </div>
 
                         <div class="form-group">
+                            <label for="province">Text Year</label>
+                            <select name="TextYear" id="TextYear" class="form-control" >
+                                {{-- <option value="null" disabled selected>Select option</option> --}}
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+             
+                            </select>
+                        </div>
+
+                        <div class="form-group">
                             <label for="province">Service Provider</label>
                             <select name="partner_service_provider" id="partner_service_provider" class="form-control" >
                                 <option value="" disabled selected>Select Provider</option>
@@ -79,6 +89,8 @@
                             <input type="text" class="form-control" id="cnic" name="cnic">
                         </div>
 
+                           
+
 
                         <div class="form-group">
                             <label for="province">Are you a First Time Tax Filer?</label>
@@ -96,6 +108,7 @@
 
 
                 <div class="row" id="passSec" style="display: none">
+
                  <div class="col-md-6">
                     <div class="form-group">
                         <label for="province">Do you know you FBR /IRIS Password?</label>

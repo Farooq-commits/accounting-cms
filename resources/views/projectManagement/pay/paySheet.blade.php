@@ -229,20 +229,20 @@
                   <tr>
                     <td>{{ $member->First_Name }} {{ $member->Middle_Name }} {{ $member->Surname }}</td>
                     <td>{{ $member->CNIC_NTN }}</td>
-                    <td><input type="hidden" name="hours" value="{{ $Hours }}">{{ $Hours }}</td>
+                    <td><input type="hidden" name="hours" value="{{ $Hours/6 }}">{{ $Hours/6 }}</td>
                     <td><input type="hidden" name="hourly_rate" value="{{ $member->rate->Hourly_Rate }}">{{ $member->rate->Hourly_Rate }}</td>
                     @php
                     $baseSalary = 0;
-                    if($Hours >= $member->rate->Minimum_Monthly_Hours) {
+                    if($Hours/6 >= $member->rate->Minimum_Monthly_Hours) {
                         $baseSalary = $member->rate->Minimum_Monthly_Hours * $member->rate->Hourly_Rate;
                     } else {
-                        $baseSalary = $Hours * $member->rate->Hourly_Rate;
+                      $baseSalary = ($Hours/6) * $member->rate->Hourly_Rate;
                     }
                     @endphp
                     <td id="BaseSalary"><input type="hidden" name="base_salary" value="{{ $baseSalary }}">{{ $baseSalary }}</td>
             
                     @php
-                    $overTimeHours = max(0, $Hours - $member->rate->Minimum_Monthly_Hours);
+                    $overTimeHours = max(0, ($Hours/6) - $member->rate->Minimum_Monthly_Hours);
                     $overTimePay = $overTimeHours * $member->rate->Hourly_Over_Time_Rate;
                     @endphp
                     <td><input type="hidden" name="over_time_hours" value="{{ $overTimeHours }}">{{ $overTimeHours }}</td>

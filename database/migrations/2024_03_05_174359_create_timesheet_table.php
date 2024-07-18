@@ -14,10 +14,11 @@ return new class extends Migration
         Schema::create('timesheet', function (Blueprint $table) {
             $table->id();
 
-            $table->date('Date');
-            $table->integer('Hours');
-            $table->integer('Login');
-            $table->integer('Logout');
+            $table->date('Date')->notNull();
+            $table->integer('Hours')->notNull();
+            // $table->decimal('Hours', 8, 2)->notNull();
+            $table->timestamp('Login')->nullable();
+            $table->timestamp('Logout')->nullable();
             $table->unsignedBigInteger('member_id');
             $table->foreign('member_id')->references('id')->on('add_team_members')->onDelete('cascade');
 

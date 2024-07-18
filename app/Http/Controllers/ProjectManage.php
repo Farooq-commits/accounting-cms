@@ -187,7 +187,7 @@ class ProjectManage extends Controller
             'Notes' => 'string|nullable',
             'time_estimate' => 'integer|nullable',
             'status' => 'required|string',
-            'total_time' => 'required|numeric',
+            // 'total_time' => 'required|numeric',
         ]);
 
         // Find the task by its ID
@@ -200,16 +200,28 @@ class ProjectManage extends Controller
         $task->Notes = $validatedData['Notes'];
         $task->time_estimate = $validatedData['time_estimate'];
         $task->status = $validatedData['status'];
-        $task->total_time = $validatedData['total_time'];
+        // $task->total_time = $validatedData['total_time'];
+
+
+           // Calculate total time spent
+        if ($task->Start_time && $task->End_time) {
+            $startTime = \Carbon\Carbon::parse($task->Start_time);
+            $endTime = \Carbon\Carbon::parse($task->End_time);
+            $task->total_time = $startTime->diffInMinutes($endTime); // calculate in minutes
+        } else {
+            $task->total_time = null;
+        }
 
         // Save the task
     
         // Check if the status is being updated to 'done'
-        $wasTaskDone = $task->status !== 'Done' && $validatedData['status'] === 'Done';
+        // $wasTaskDone = $task->status !== 'Done' && $validatedData['status'] === 'Done';
+        $wasTaskDone =  $validatedData['status'] == 'Done';
     
+
         // Update the task with validated data
         $task->save();
-       
+        
     
         // If the task status is 'done', create a new timesheet entry
         if ($wasTaskDone) {
@@ -217,7 +229,8 @@ class ProjectManage extends Controller
             // $hours = $this->calculateHours($task->Start_time, $task->End_time);
             $login = $task->Start_time;
             $logout = $task->End_time;
-            $hours = $task->End_time;- $task->Start_time;;
+            // $hours = $task->End_time - $task->Start_time;
+            // return "nice 1";
     
             TimeSheet::create([
                 'Date' => now()->toDateString(),
@@ -228,6 +241,7 @@ class ProjectManage extends Controller
                 'member_id' => $task->user_id,
             ]);
         }
+        // return "nice 2";
     
         // Redirect or return a response as needed
         return redirect()->back()->with('message', 'Task updated successfully!');
