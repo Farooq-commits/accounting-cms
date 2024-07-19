@@ -46,7 +46,7 @@ class taskTimeCheck extends Command
             if ($task->Start_time) {
                 $timeEstimate = Carbon::parse($task->Start_time)->addMinutes($task->time_estimate);
                 if (now()->greaterThan($timeEstimate)) {
-                    $task->status = 'Over Time';
+                    $task->status = 'Time Out';
                     $task->save();
                     Log::info("Task ID {$task->id} marked as Overdue.");
 

@@ -292,7 +292,7 @@ class ProjectManage extends Controller
         $task = Task::where('project_id', $id)->get();
 
         $pending = $task->where('status', 'Pending');
-        $working = $task->where('status', 'Working');
+        $working = $task->where('status', 'Working', 'Time Out');
         $done = $task->where('status', 'Done');
 
 
@@ -356,7 +356,7 @@ class ProjectManage extends Controller
         // ->first();
         
         $item = Task::where('user_id', $id)
-        ->whereIn('status', ['Pending', 'Working'])
+        ->whereIn('status', ['Pending', 'Working','Time Out'])
         ->orderBy('priority', 'desc')
         ->orderBy('created_at', 'asc')
         ->first();
