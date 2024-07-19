@@ -114,6 +114,10 @@ Route::delete('Project/Delete/{id}', [ProjectManage::class, 'ProjectDelete'])->n
 Route::get('Project/Edit/{id}', [ProjectManage::class, 'EditProject'])->name('Project.edit');
 Route::post('Project/Update/{id}', [ProjectManage::class, 'UpdateProject'])->name('Project.update');
 
+Route::get('MemberError', function () {
+    return view('MemberError');
+})->name('MemberError');
+
 
 
 
