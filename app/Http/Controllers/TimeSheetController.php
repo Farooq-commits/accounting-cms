@@ -19,6 +19,15 @@ class TimeSheetController extends Controller
 
         return view('projectManagement/timeSheet.show', compact('id','data','member'));
     }
+
+    public function TimeSheet2($id){
+        
+        // $data = TimeSheet::all(); 
+        $data = TimeSheet::where('member_id', $id)->get();
+        $member = AddTeam_Member::findOrFail($id);
+
+        return view('projectManagement/timeSheet.show2', compact('id','data','member'));
+    }
     
     public function TimeSheetAdd($id){
         return view('projectManagement/timeSheet.add', compact('id'));

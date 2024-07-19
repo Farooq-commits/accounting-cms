@@ -5,7 +5,8 @@
   <!-- Body start  -->
 
       <!-- header -->
-      <div class="page-header">
+
+      {{-- <div class="page-header">
         <h3 class="page-title">  </h3>
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb"> 
@@ -15,7 +16,8 @@
                       Add New Log </button>
           </ol>
         </nav>
-      </div>
+      </div> --}}
+
       <!-- header end -->
 
      
@@ -72,7 +74,7 @@
                                   <th class="card-title">Logout</th>
                                   <th class="card-title">Total Minutes</th>
                                   <th class="card-title">Pay Value</th>
-                                  <th class="card-title">Action</th>
+                                  {{-- <th class="card-title">Action</th> --}}
                               </tr>
                           </thead>
                           <tbody>
@@ -92,8 +94,8 @@
                                       <td>{{ $item->Hours }}</td>
                                       <td>{{ $payValue }}</td>
                                       <td>
-                                          <a class="btn btn-sm btn-info px-2" href="{{ route('TimeSheet.Edit', $item->id) }}">Edit</a>
-                                          <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('TimeSheetAdd.Delete', $item->id) }}')">Delete</button>
+                                          {{-- <a class="btn btn-sm btn-info px-2" href="{{ route('TimeSheet.Edit', $item->id) }}">Edit</a> --}}
+                                          {{-- <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('TimeSheetAdd.Delete', $item->id) }}')">Delete</button> --}}
                                       </td>
                                   </tr>
                               @endforeach

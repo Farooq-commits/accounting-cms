@@ -146,6 +146,8 @@ Route::delete('Project/task/delete/{id}', [ProjectManage::class, 'TaskDelete'])-
 Route::get('get-task-details/{taskId}', [ProjectManage::class, 'TaskDetails'])->name('Task.Details');
 
 Route::get('Team-Member/Time-Sheet/{id}', [TimeSheetController::class, 'TimeSheet'])->name('TimeSheet.Show');
+Route::get('Team-Member/Time-Sheet2/{id}', [TimeSheetController::class, 'TimeSheet2'])->name('TimeSheet.Show2');
+
 Route::get('Team-Member/Time-Sheet/Add/{id}', [TimeSheetController::class, 'TimeSheetAdd'])->name('TimeSheetAdd.Create');
 Route::post('Team-Member/Time-Sheet/Store/{id}', [TimeSheetController::class, 'TimeSheetStore'])->name('TimeSheetStore.Create');
 Route::delete('Team-Member/Time-Sheet/Delete/{id}', [TimeSheetController::class, 'TimeSheetDelete'])->name('TimeSheetAdd.Delete');

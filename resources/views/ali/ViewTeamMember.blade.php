@@ -14,7 +14,7 @@
             <tbody>
                 <tr>
                     <td> <a href="{{url('task/sheet', $id)}}"><button type="button" class="btn btn-primary">Task Sheet</button></a></td>
-                    <td><a href="{{url('Team-Member/Time-Sheet', $id)}}" ><button type="button" class="btn btn-primary">Time Sheet</button></a></td>
+                    <td><a href="{{url('Team-Member/Time-Sheet2', $id)}}" ><button type="button" class="btn btn-primary">Time Sheet</button></a></td>
                     <td><a href="{{url('Team-Member/Pay-Sheet',$id)}}"><button type="button" class="btn btn-primary">Pay Sheet</button></a></td>
                     <td> <a href="{{url('task/sheet-history',$id)}}"><button type="button" class="btn btn-primary">Task History</button></a></td>
                     <td><a href=""><button type="button" class="btn btn-primary">Reminder</button></a></td>
