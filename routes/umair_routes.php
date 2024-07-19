@@ -111,6 +111,8 @@ Route::post('Project/Store', [ProjectManage::class, 'StoreProject'])->name('Proj
 Route::delete('Project/Delete/{id}', [ProjectManage::class, 'ProjectDelete'])->name('Project.Delete');
 
 
+Route::get('Project/Edit/{id}', [ProjectManage::class, 'EditProject'])->name('Project.edit');
+Route::post('Project/Update/{id}', [ProjectManage::class, 'UpdateProject'])->name('Project.update');
 
 
 

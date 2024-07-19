@@ -56,6 +56,7 @@
 
                 <td>
                     <!-- Button to trigger modal for account deletion -->
+                    <a class="btn btn-sm btn-info px-2" href="{{ route('Project.edit', $item->id) }}">Edit</a>
                     <button class="btn btn-sm btn-danger px-2" onclick="showForm('{{ route('Project.Delete', $item->id) }}')">Delete</button>
                 </td>
                 

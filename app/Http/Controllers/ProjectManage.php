@@ -89,6 +89,39 @@ class ProjectManage extends Controller
         return redirect()->back()->with('message', 'Project deleted successfully!');
     }
 
+    public function EditProject($id)
+    {
+        // Find the project by its ID
+        $project = Project::findOrFail($id);
+
+        // Return the edit view with the project data
+        return view('projectManagement.editProject', compact('project'));
+    }
+
+    public function UpdateProject(Request $request, $id)
+    {
+        // Validate incoming request data for project
+        $validatedProjectData = $request->validate([
+            'project_name' => 'required|string',
+            'project_template' => 'required|string',
+            'project_type' => 'required|string',
+            'phases' => 'required|string',
+            'status' => 'required|string',
+        ]);
+
+        // Find the project by its ID
+        $project = Project::findOrFail($id);
+
+        // Update the project instance with validated project data
+        $project->update($validatedProjectData);
+
+        // Redirect to the projects list with a success message
+        return redirect()
+            ->route('Projects.show')
+            ->with('message', 'Project updated successfully!');
+    }
+
+
     // show projects
     public function Projects()
     {
