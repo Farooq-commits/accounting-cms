@@ -79,6 +79,9 @@
                         <option value="Working" {{ $task->status == 'Working' ? 'selected' : '' }}>Working</option>
                         <option value="Done" {{ $task->status == 'Done' ? 'selected' : '' }}>Done</option>
                         <option value="Time Out" {{ $task->status == 'Time Out' ? 'selected' : '' }}>Time Out</option>
+                        <option value="Can't do" {{ $task->status == "Can't do" ? 'selected' : '' }}>Can't do</option>
+
+                        
                     </select>
                 </div>
               

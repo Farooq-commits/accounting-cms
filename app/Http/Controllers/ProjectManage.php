@@ -300,7 +300,8 @@ class ProjectManage extends Controller
         $pending = Task::where('status', 'Pending')
         // ->whereBetween('Date', [$dateFrom, $dateTo])
         ->get();
-        $working = Task::where('status', 'Working')->get();
+        $working = Task::whereIn('status', ['Working', 'Time Out'] )->get();
+       
 
 
 
@@ -325,8 +326,10 @@ class ProjectManage extends Controller
         $task = Task::where('project_id', $id)->get();
 
         $pending = $task->where('status', 'Pending');
-        $working = $task->where('status', 'Working', 'Time Out');
-        $done = $task->where('status', 'Done');
+        $working = $task->whereIn('status',['Working', 'Time Out'] );
+        $done = $task->whereIn('status', ['Done', "Can't do"]);
+     
+
 
 
         return view('projectManagement.projectPage', compact('data','id','pending','working','done'));
@@ -370,7 +373,10 @@ class ProjectManage extends Controller
     // task history done // Ali start
     public function TaskHistorys()
     {
-        $data = Task::where('status', 'done')->get(); 
+        $data = Task::where('status', 'Done')->get(); 
+        
+       
+
         return view('projectManagement.distributionDone', compact('data'));
     }
 // task history done // Ali end
@@ -400,7 +406,8 @@ class ProjectManage extends Controller
     public function TaskHistory($id)
     {
         $task = Task::where('user_id', $id)->get();
-        $data = $task->where('status', 'Done');
+        $data = $task->whereIn('status', ['Done', "Can't do"]);
+
 
         return view('projectManagement.histroyTask', compact('data'));
     }

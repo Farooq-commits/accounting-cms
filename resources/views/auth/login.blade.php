@@ -56,7 +56,8 @@
                   
                   <div class="row">
                   <!-- <p>Register As : </p> -->
-                  <a href="{{url('register')}}">Register</a>
+
+                  {{-- <a href="{{url('register')}}">Register</a> --}}
                   <!-- <a href="{{url('register/employee')}}">  Employee</a> -->
 
                   </div>
