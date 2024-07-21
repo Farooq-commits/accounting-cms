@@ -42,15 +42,7 @@
                             <input type="text" class="form-control" id="cell_number" name="cell_number">
                         </div>
 
-                        <div class="form-group">
-                            <label for="province">Text Year</label>
-                            <select name="TextYear" id="TextYear" class="form-control" >
-                                {{-- <option value="null" disabled selected>Select option</option> --}}
-                                <option value="2024">2024</option>
-                                <option value="2023">2023</option>
-             
-                            </select>
-                        </div>
+                      
 
                         <div class="form-group">
                             <label for="province">Service Provider</label>
@@ -61,6 +53,16 @@
                                 <option value="Ufone">Ufone</option>
                                 <option value="Warid">Warid</option>
                                 <option value="Zong">Zong</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="province">Text Year</label>
+                            <select name="TextYear" id="TextYear" class="form-control" >
+                                {{-- <option value="null" disabled selected>Select option</option> --}}
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+             
                             </select>
                         </div>
 

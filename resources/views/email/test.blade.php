@@ -65,6 +65,7 @@
             <p>Below are the main details your from submitted with:</p>
         
             <ul>
+                <li><strong>TextYear:</strong> {{ $mailData['TextYear'] }}</li>
                 <li><strong>Name:</strong> {{ $mailData['name'] }}</li>
                 <li><strong>Email:</strong> {{ $mailData['email'] }}</li>
                 <li><strong>Phone Number:</strong> {{ $mailData['cell_number'] }}</li>
