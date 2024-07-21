@@ -35,10 +35,10 @@
               <th class="card-title">Due Date</th>
 
               <th class="card-title">Estimated Time</th>
-              <th class="card-title">Employe Name</th>
+              <th class="card-title">Employee Name</th>
 
-              <th class="card-title">Employe Start time </th>
-              <th class="card-title">Employe End time</th>
+              <th class="card-title">Employee Start time </th>
+              <th class="card-title">Employee End time</th>
               <th class="card-title">Total hours</th>
               <th class="card-title">Status</th>
               <th class="card-title">Priority</th>
