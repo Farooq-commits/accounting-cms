@@ -75,12 +75,10 @@
                 <div class="form-group">
                     <label for="priority">Priority</label>
                     <select class="form-control" id="priority" name="priority">
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-
-                    </select>   
+                        @for ($i = 1; $i <= 20; $i++)
+                            <option value="{{ $i }}">{{ $i }}</option>
+                        @endfor
+                    </select>
                 </div>
 
                 <div class="form-group">
