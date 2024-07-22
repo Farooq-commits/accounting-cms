@@ -113,7 +113,7 @@ class LeadInfoController extends Controller
         }
     }
 
-    $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
+    $recipients = ['info@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
 
     $newTaskAlertEnabled = Setting::where('name', 'leadInfo_alert')->value('enabled');
 

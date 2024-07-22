@@ -52,7 +52,7 @@ class taskTimeCheck extends Command
 
                     $teamMemberID = $task->user_id;
                     $team = AddTeam_Member::findOrFail($teamMemberID);
-                    $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
+                    $recipients = ['info@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
                     // Mail::to($recipients)->send(new TaskOverTime($task));
 
                     

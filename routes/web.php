@@ -250,6 +250,8 @@ Route::get('/', function () {
 //     return view('dashboard');
 
 Route::get('/dashboard', function () {
+
+    
     // $totalCustomers = Customer::count(); 
     // $totalToDoTasks = Notes::where('todo_list', true)->count();
     // $totalRemainders = Notes::where('remainder', true)->count();

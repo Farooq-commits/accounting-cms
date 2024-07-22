@@ -134,7 +134,7 @@ class TaxFormController extends Controller
 
         // Send the email to the user's email
         // Send the email to the indus's email
-        $recipients = ['email@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
+        $recipients = ['info@indus-bpo.com', 'notforhome55@gmail.com', 'indusbpo2024@gmail.com'];
  
         $newTaskAlertEnabled = Setting::where('name', 'tax_lead_admin_alert')->value('enabled');
         $newTaskAlertEnabled2 = Setting::where('name', 'tax_lead_customer_alert')->value('enabled');
