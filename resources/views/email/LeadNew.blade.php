@@ -66,7 +66,7 @@
                 <li>Phone: {{ $leadData['phone'] }}</li>
                 <!-- Add other lead details here -->
             </ul>
-            <p>Visit CMS to see all details</p>
+            <p>Visit <a href="https://acc.indus-bpo.com">Indus BPO</a> to see all details</p>
 
                
             {{-- <p>To see all the details, click: <a href="{{ url('Tax/Form/' . $mailData['id']) }}">Form Details</a></p>        </div> --}}
