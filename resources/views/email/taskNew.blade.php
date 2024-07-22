@@ -61,7 +61,7 @@
 
         <div class="message">
             <p>New Task Created. </p>
-            <p>A new task has been created see the full details in CMS:</p>
+            {{-- <p>A new task has been created see the full details in CMS:</p> --}}
             <ul>
                 {{-- <li><strong>Task Name:</strong> {{ $task->task_name }}</li> --}}
                 <li><strong>Status:</strong> {{ $task->status }}</li>
@@ -73,6 +73,7 @@
                 <li><strong>Due Date:</strong> {{ $task->DueDate }}</li>
             </ul>
 
+            <p>Visit <a href="https://acc.indus-bpo.com">Indus BPO</a> to see all details</p>
                
             {{-- <p>To see all the details, click: <a href="{{ url('Tax/Form/' . $mailData['id']) }}">Form Details</a></p>        </div> --}}
 
