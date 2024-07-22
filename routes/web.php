@@ -41,6 +41,10 @@ use App\Http\Controllers\CommercialTrailer;
 use App\Http\Controllers\IndividualTaxFormController;
 use App\Http\Controllers\BusinessRegistrationformsController;
 // Ali controller work end
+use App\Models\Task;
+use App\Models\User;
+
+
 
 
 
@@ -273,8 +277,27 @@ Route::get('/dashboard', function () {
     // ->get();
 
     // return view('dashboard', compact('totalCustomers', 'totalToDoTasks', 'totalRemainders','taskList', 'remainders',));
-    return view('blank');
+    $user = Auth::user();
+    $roles = ['manager', 'admin', 'super-admin'];
+
+    if ($user->hasAnyRole($roles)) {
+        $tasks = Task::where('status', '!=', 'Done')
+            ->whereDate('DueDate', '<', now())
+            ->get();
+    } else {
+        $tasks = collect(); // Return an empty collection if the user doesn't have the required role
+    }
+
+    return view('blank', compact('tasks'));
 }
+
+// Route::get('/dashboard', function () {
+//     $tasks = Task::where('status', 'Pending')
+//                  ->whereDate('DueDate', '<', now())
+//                  ->get();
+
+//     return view('blank', compact('tasks'));
+// });
 
 
 )->middleware(['auth', 'verified'])->name('dashboard');

@@ -16,26 +16,39 @@
          {{-- due task card --}}
     <div class="row ">
      
+              
+              @if($tasks->isEmpty())
+                  {{-- <p>No overdue tasks.</p> --}}
+              @else
               <h4 class="card-title">Task Over Due</h4>
               <div class="table-responsive">
                 <table class="table table-bordered">
                     <thead>
                     <tr>
                       
-                      <th> Client Name </th>
-                      <th> Email </th>
-                      <th> ToDo  </th>
-                      <th> Reminder </th>
-                      <th> Action </th>
+                      <th class="card-title">Task Name</th>
+                      <th class="card-title">Assign To</th>
+                      <th class="card-title">Project</th>
+                      <th class="card-title">Due Date</th>
+                      <th class="card-title">Status</th>
                      
                     </tr>
                   </thead>
                   <tbody>
-
-
-              
-                  </tbody>
-                </table>
+                            @foreach($tasks as $task)
+                            <tr>
+                                <td>{{ $task->task_name }}</td>
+                                <td> {{ $task->user->First_Name }}</td>
+                                <td>{{ $task->project->project_name ?? 'N/A' }}</td>
+                                <td>{{ $task->DueDate }}</td>
+                                <td>{{ $task->status }}</td>
+                                
+                               
+                            </tr>
+                            @endforeach
+                        </tbody>
+                    </table>
+              @endif
               </div>
             </div>
          
